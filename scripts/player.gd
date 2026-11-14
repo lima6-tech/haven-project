@@ -1,44 +1,40 @@
 extends CharacterBody2D
 
-const SPEED = 120.0
 
-var can_move = true
-var ouch = false
+const SPEED = 130.0
+const JUMP_VELOCITY = -300.0
+var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
 
-#@onready var animation = $Animation
-@onready var collision = $Collision
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
-	var direction := Input.get_vector("press_left", "press_right", "press_up", "press_down")
+	# Add the gravity.
+	if not is_on_floor():
+		velocity.y += gravity * delta
+
+	# Handle jump.
+	if Input.is_action_just_pressed("jump") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+ 
+	# Get the input direction and handle the movement/deceleration.
+	var direction := Input.get_axis("move_left", "move_right")
 	
-	if direction != Vector2.ZERO and can_move:
-		velocity = direction * SPEED
-		print(velocity)
-
-		#if direction.x != 0:
-			#animation.flip_h = (direction.x > 0)
+	if direction > 0:
+		animated_sprite.flip_h = false
+	if direction < 0:
+		animated_sprite.flip_h = true
+	
+	if is_on_floor():
+		if direction == 0:
+			animated_sprite.play('idle')
+		else:
+			animated_sprite.play('run')
 	else:
-		# Decelerate smoothly to a stop on both axes
-		velocity = velocity.move_toward(Vector2.ZERO, SPEED)
-
-	# Animation states
-	#if not ouch:
-		#if velocity != Vector2.ZERO:
-#
-			#animation.play("Move")
-			#animation.speed_scale = 2
-		#else:
-			#animation.play("Move") # Adjust to an "Idle" animation if you have one
-			#animation.speed_scale = 1
-	#else:
-		#animation.play("Ouch")
+		animated_sprite.play('jump')
+			
+	if direction:
+		velocity.x = direction * SPEED
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
-
-#func get_hit() -> void:
-	#if can_move:
-		#ouch = true
-		#can_move = false
-		## Applies a slight knockback upward on the screen
-		#velocity = Vector2.UP * SPEED 
-		#collision.set_deferred("disabled", true)
