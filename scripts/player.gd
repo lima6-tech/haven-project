@@ -9,6 +9,7 @@ var GRAVITY = 1800
 
 var max_health = 3
 var health = 3
+var healthchange = 0
 
 enum state { JUMP, FALL, SLAM, DEAD }
 
@@ -90,9 +91,10 @@ func animate() -> void:
 func _on_hit(body: Node2D) -> void:
 	die()
 
-func take_damage() -> void:
-	health -= 1
-	
+func gain_health() -> void:
+	health += 1
+	healthchange = 1
+	Hud.updateHealth(health)
 	#var container = get_tree().root.find_child("HeartsContainer", true, false)
 	#if not container: return
 	#for i in range(container.get_child_count()):
@@ -100,7 +102,12 @@ func take_damage() -> void:
 		#heart.visible = i < max_health
 		#heart.region_rect = full_heart_rect if i < current_health else empty_heart_rect
 	
-
+func take_damage() -> void:
+	health -= 1
+	healthchange = -1
+	
+	Hud.updateHealth(health)
+	
 	
 	if health <= 0:
 		die()

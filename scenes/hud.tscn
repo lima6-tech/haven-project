@@ -37,7 +37,7 @@ script = ExtResource("1_5ysmq")
 [node name="Heart1" type="AnimatedSprite2D" parent="." unique_id=850771052]
 position = Vector2(64, 64)
 sprite_frames = SubResource("SpriteFrames_6fjch")
-animation = &"empty"
+animation = &"full"
 
 [node name="Heart2" type="AnimatedSprite2D" parent="." unique_id=1660221316]
 position = Vector2(128, 64)

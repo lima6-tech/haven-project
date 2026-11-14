@@ -4,6 +4,8 @@ extends CanvasLayer
 @onready var heart_2: AnimatedSprite2D = $Heart2
 @onready var heart_3: AnimatedSprite2D = $Heart3
 
+var current_health = 3
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -13,6 +15,10 @@ func _process(delta: float) -> void:
 	pass
 
 func updateHealth(health: int) -> void:
-	pass
+	
+	heart_1.play("full")
+	heart_2.play("full")
+	heart_3.play("full")
+		 
 
 	
