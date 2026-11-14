@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://drvqlgr6mcdtb"]
 
 [ext_resource type="Texture2D" uid="uid://b3rp82f3lkvm3" path="res://assets/sprites/platforms.png" id="1_mi635"]
+[ext_resource type="Script" uid="uid://ddbabclr0s27s" path="res://scripts/platform.gd" id="1_nlgqw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
 size = Vector2(32, 8)
 
-[node name="Platform" type="AnimatableBody2D" unique_id=1070544533]
+[node name="Platform" type="AnimatableBody2D" unique_id=1851938602]
+script = ExtResource("1_nlgqw")
+pointA = null
+pointB = null
+speed = null
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1148378324]
 texture = ExtResource("1_mi635")

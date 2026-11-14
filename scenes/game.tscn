@@ -8,44 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://croorhenr8q6c" path="res://scenes/slime.tscn" id="6_p57ef"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="7_u5sy4"]
 
-[sub_resource type="Animation" id="Animation_lnu2h"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(337, -11)]
-}
-
-[sub_resource type="Animation" id="Animation_lbhrr"]
-resource_name = "move"
-length = 1.5
-loop_mode = 2
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 1.5),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(337, -11), Vector2(431, -11)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_gee14"]
-_data = {
-&"RESET": SubResource("Animation_lnu2h"),
-&"move": SubResource("Animation_lbhrr")
-}
-
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
 distance = 2.0
 
@@ -62,16 +24,6 @@ position = Vector2(0, -5)
 zoom = Vector2(2, 2)
 limit_bottom = 120
 position_smoothing_enabled = true
-
-[node name="Platform" parent="." unique_id=1070544533 instance=ExtResource("3_lnu2h")]
-position = Vector2(1, -54)
-
-[node name="Platform2" parent="." unique_id=815021838 instance=ExtResource("3_lnu2h")]
-position = Vector2(337, -11)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Platform2" unique_id=1907122766]
-libraries/ = SubResource("AnimationLibrary_gee14")
-autoplay = &"move"
 
 [node name="Killzone" parent="." unique_id=1035503713 instance=ExtResource("5_iywne")]
 position = Vector2(79, 52)
@@ -114,3 +66,7 @@ position = Vector2(504, 16)
 
 [node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("7_u5sy4")]
 position = Vector2(137, -81)
+
+[node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("3_lnu2h")]
+position = Vector2(50, -33)
+speed = 50.0
