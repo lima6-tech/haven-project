@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cgns66wsiyg6q"]
+
+[ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="1_iiu7q"]
+[ext_resource type="Script" uid="uid://c02so81656g8k" path="res://scripts/breakable.gd" id="1_xnavs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(128, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xnavs"]
+size = Vector2(127.75, 31.25)
+
+[node name="breakable" type="StaticBody2D" unique_id=24737470]
+script = ExtResource("1_xnavs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2000925382]
+position = Vector2(0, 13)
+scale = Vector2(1, 0.2)
+texture = ExtResource("1_iiu7q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1156348023]
+position = Vector2(0, 13)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1860033636]
+position = Vector2(0, 5)
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1995362825]
+position = Vector2(0.125, 5.625)
+shape = SubResource("RectangleShape2D_xnavs")

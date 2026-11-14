@@ -16,10 +16,21 @@ config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 <<<<<<<Updatedupstreamrun/main_scene="uid://3rb0bp8r5rar"
 
+[autoload]
+
+Global="*uid://cfss2buyum8v6"
+Audio="*uid://dkmm2sevrvkh3"
+Hud="*uid://csauen1cdw4dh"
+Parallax2d="*uid://b1iemxran7rih"
+
 [display]
 
-window/size/viewport_width=640
-window/size/viewport_height=360
+window/size/viewport_width=1280
+window/size/viewport_height=640
+
+[global_group]
+
+player=""
 
 [input]
 

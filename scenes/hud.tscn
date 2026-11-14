@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://csauen1cdw4dh"]
+
+[ext_resource type="Script" uid="uid://btwhnxbay4vvk" path="res://scripts/hud.gd" id="1_5ysmq"]
+[ext_resource type="Texture2D" uid="uid://dbuu6bqnhefmw" path="res://assets/sprites/UI/Heart Full.png" id="1_oo0fn"]
+[ext_resource type="Texture2D" uid="uid://dnd0php5deywo" path="res://assets/sprites/UI/Heart Empty.png" id="2_5ysmq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ysmq"]
+atlas = ExtResource("2_5ysmq")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fi6k"]
+atlas = ExtResource("1_oo0fn")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ysmq")
+}],
+"loop": 1,
+"name": &"empty",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6fi6k")
+}],
+"loop": 1,
+"name": &"full",
+"speed": 5.0
+}]
+
+[node name="HUD" type="CanvasLayer" unique_id=467903024]
+script = ExtResource("1_5ysmq")
+
+[node name="Heart1" type="AnimatedSprite2D" parent="." unique_id=850771052]
+position = Vector2(64, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
+[node name="Heart2" type="AnimatedSprite2D" parent="." unique_id=1660221316]
+position = Vector2(128, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
+[node name="Heart3" type="AnimatedSprite2D" parent="." unique_id=2045454773]
+position = Vector2(192, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
