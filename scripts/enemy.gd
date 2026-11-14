@@ -23,7 +23,8 @@ var death_fling_h = 150.0
 
 @onready var animated_sprite = $AnimatedSprite2D
 @onready var ray_cast = $RayCast
-@onready var killzone = $Killzone
+@onready var area: Area2D = $Area2D
+@onready var collision: CollisionShape2D = $CollisionShape2D
 
 signal monster_died
 
@@ -88,20 +89,6 @@ func flash_white():
 	tween.tween_property(animated_sprite, "modulate", Color(10, 10, 10, 1), 0.05)
 	tween.tween_property(animated_sprite, "modulate", Color(1, 1, 1, 1), 0.05)
 
-#func spawn_hit_effects():
-	#var center_pos = global_position + Vector2(0, -12)
-	#var sides = [-1, 1] 
-	#for side in sides:
-		#for i in range(2):
-			#var slash = SLASH_SCENE.instantiate()
-			#get_parent().add_child(slash)
-			#
-			#var offset = Vector2(side * randf_range(5, 12), randf_range(-8, 8))
-			#slash.global_position = center_pos + offset
-			#
-			#if slash.has_method("setup_slash"):
-				#slash.setup_slash(offset, Color.WHITE)
-
 func die(fling_dir: int):
 	is_dead = true
 	velocity = Vector2(fling_dir * 150.0, -250.0)
@@ -117,8 +104,8 @@ func die(fling_dir: int):
 
 	#spawn_gems()
 
-	if killzone:
-		killzone.set_deferred("monitoring", false)
+	if area: area.set_deferred("monitoring", false)
+	if collision: collision.queue_free()
 
 #func spawn_gems():
 	#if gem_scene:

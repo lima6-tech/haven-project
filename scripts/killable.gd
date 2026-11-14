@@ -1,5 +1,7 @@
 extends Enemy
 
+@onready var area_2d: Area2D = $Area2D
+
 func _init():
 	speed = 60.0
 	health = 3
@@ -11,3 +13,10 @@ func handle_behavior(_delta):
 
 	velocity.x = direction * speed
 	animated_sprite.play("default")
+
+func _on_body_entered(body: Node2D) -> void:
+	print("enter")
+	if body is Player:
+		print("player")
+		if body.current_state == body.state.SLAM:
+			take_damage(1, body.position)
