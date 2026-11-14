@@ -79,14 +79,18 @@ func animate() -> void:
 		state.SLAM:
 			velocity.y = slam_velocity
 			animated_sprite.play("slam")
-
+		state.DEAD:
+			animated_sprite.play("die")
 
 func _on_hit(body: Node2D) -> void:
-	change_state(state.DEAD)
-	collision_shape_2d.queue_free()
-	Engine.time_scale = 0.5
-	timer.start()
+	die()
 
 func _on_timer_timeout() -> void:
 	Engine.time_scale = 1
 	get_tree().reload_current_scene()
+
+func die() -> void:
+	change_state(state.DEAD)
+	collision_shape_2d.queue_free()
+	Engine.time_scale = 0.5
+	timer.start()

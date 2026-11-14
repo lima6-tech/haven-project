@@ -46,6 +46,7 @@ size = Vector2(17, 11)
 size = Vector2(15, 8)
 
 [node name="Killable" type="CharacterBody2D" unique_id=1237715612]
+position = Vector2(0, -5)
 collision_layer = 8
 input_pickable = true
 script = ExtResource("1_5pu2j")
