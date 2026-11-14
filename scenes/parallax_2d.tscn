@@ -3,9 +3,11 @@
 [ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/Backdrop.png" id="1_8sr37"]
 
 [node name="Parallax2D" type="CanvasLayer" unique_id=644866813]
+layer = -1
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=966533505]
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=786410484]
-scale = Vector2(0.26, 0.25)
+position = Vector2(952, 656)
+scale = Vector2(0.8, 0.8)
 texture = ExtResource("1_8sr37")
