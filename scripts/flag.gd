@@ -4,6 +4,5 @@ extends Node2D
 @export var spring_velocity = -600
 
 func _on_body_entered(body: Node2D) -> void:
-	print("spring_enter")
 	if body is Player:
-		pass
+		print("player flag")
