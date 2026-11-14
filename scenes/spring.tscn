@@ -1,23 +1,20 @@
 [gd_scene format=3 uid="uid://balrqxq2dmvwd"]
 
-[ext_resource type="Texture2D" uid="uid://bth5i35laf2us" path="res://assets/sprites/world_tileset.png" id="1_6vrsj"]
+[ext_resource type="Texture2D" uid="uid://co2xqbcc318sw" path="res://assets/sprites/Mushroom.png" id="2_6vrsj"]
 [ext_resource type="Script" uid="uid://cgxtl41ptfnfg" path="res://scripts/spring.gd" id="2_f6w1c"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
-size = Vector2(17, 11)
+size = Vector2(64, 64)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_n6pvg"]
-size = Vector2(15, 8)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_iudvb"]
-atlas = ExtResource("1_6vrsj")
-region = Rect2(0, 112, 16, 16)
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6w1c"]
+atlas = ExtResource("2_6vrsj")
+region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_iudvb")
+"texture": SubResource("AtlasTexture_f6w1c")
 }],
 "loop": 1,
 "name": &"default",
@@ -33,15 +30,11 @@ collision_layer = 8
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=386538799]
-position = Vector2(0, -11)
+position = Vector2(0, -37)
 shape = SubResource("RectangleShape2D_pjw23")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117576651]
-position = Vector2(0, -4)
-shape = SubResource("RectangleShape2D_n6pvg")
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1471166315]
-position = Vector2(0, -8)
+position = Vector2(0, -30)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]

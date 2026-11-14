@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bth5i35laf2us"
-path="res://.godot/imported/world_tileset.png-61a32465f33c3d9d3bfecb75b6485009.ctex"
+uid="uid://co2xqbcc318sw"
+path="res://.godot/imported/Mushroom.png-da46c23aa4805bc2ce0060ce402ad5f6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/world_tileset.png"
-dest_files=["res://.godot/imported/world_tileset.png-61a32465f33c3d9d3bfecb75b6485009.ctex"]
+source_file="res://assets/sprites/Mushroom.png"
+dest_files=["res://.godot/imported/Mushroom.png-da46c23aa4805bc2ce0060ce402ad5f6.ctex"]
 
 [params]
 

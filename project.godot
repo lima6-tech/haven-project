@@ -19,6 +19,9 @@ config/icon="res://icon.svg"
 [autoload]
 
 Global="*uid://cfss2buyum8v6"
+Audio="*uid://dkmm2sevrvkh3"
+Hud="*uid://csauen1cdw4dh"
+Parallax2d="*uid://b1iemxran7rih"
 
 [display]
 

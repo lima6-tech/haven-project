@@ -2,13 +2,13 @@ class_name Player
 extends CharacterBody2D
 
 const SPEED = 300.0
-const JUMP_VELOCITY = -600.0
+const JUMP_VELOCITY = -800.0
 
 var slam_velocity = 1200
 var GRAVITY = 1800
 
-var max_health = 5
-var health = 5
+var max_health = 3
+var health = 3
 
 enum state { JUMP, FALL, SLAM, DEAD }
 
@@ -99,6 +99,8 @@ func take_damage() -> void:
 		#var heart = container.get_child(i)
 		#heart.visible = i < max_health
 		#heart.region_rect = full_heart_rect if i < current_health else empty_heart_rect
+	
+
 	
 	if health <= 0:
 		die()

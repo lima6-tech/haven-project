@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djh4dwmnfktfo"
-path="res://.godot/imported/Haven_Misc_(16x32) 2.png-3242a88ac37a7b8f1735f9121b703dcf.ctex"
+uid="uid://dnd0php5deywo"
+path="res://.godot/imported/Heart Empty.png-08d1b782e834d489d61d397d9b5fab77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Haven_Misc_(16x32) 2.png"
-dest_files=["res://.godot/imported/Haven_Misc_(16x32) 2.png-3242a88ac37a7b8f1735f9121b703dcf.ctex"]
+source_file="res://assets/sprites/UI/Heart Empty.png"
+dest_files=["res://.godot/imported/Heart Empty.png-08d1b782e834d489d61d397d9b5fab77.ctex"]
 
 [params]
 

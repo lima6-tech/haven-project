@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dion1275gnmw7"
-path="res://.godot/imported/Enemy_Killable.png-25fe1ca8489706377ac0e403f2b736db.ctex"
+uid="uid://dalcyh2c4rk8w"
+path="res://.godot/imported/Backdrop.png-b1e0e1d45cc2aea3cc8f1b35dff51aaf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Enemy_Killable.png"
-dest_files=["res://.godot/imported/Enemy_Killable.png-25fe1ca8489706377ac0e403f2b736db.ctex"]
+source_file="res://assets/sprites/Backdrop.png"
+dest_files=["res://.godot/imported/Backdrop.png-b1e0e1d45cc2aea3cc8f1b35dff51aaf.ctex"]
 
 [params]
 

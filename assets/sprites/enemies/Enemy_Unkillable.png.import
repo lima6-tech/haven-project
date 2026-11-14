@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvholik3v47nm"
-path="res://.godot/imported/slime_green.png-f6349164bf3a0f5189bb927b97af9c58.ctex"
+uid="uid://blk7upty4fyed"
+path="res://.godot/imported/Enemy_Unkillable.png-518ce7344cbddfa7bbd5079d05d74df4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/slime_green.png"
-dest_files=["res://.godot/imported/slime_green.png-f6349164bf3a0f5189bb927b97af9c58.ctex"]
+source_file="res://assets/sprites/enemies/Enemy_Unkillable.png"
+dest_files=["res://.godot/imported/Enemy_Unkillable.png-518ce7344cbddfa7bbd5079d05d74df4.ctex"]
 
 [params]
 
