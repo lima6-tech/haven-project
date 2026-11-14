@@ -5,7 +5,7 @@ const JUMP_VELOCITY = -300.0
 var slam_velocity = 900
 var GRAVITY = 800
 
-enum state { JUMP, FALL, SLAM }
+enum state { JUMP, FALL, SLAM, DEAD }
 
 @export var current_state: state = state.JUMP
 
@@ -36,6 +36,8 @@ func _physics_process(delta: float) -> void:
 
 			if is_on_floor():
 				bounce()
+		state.DEAD:
+			apply_gravity(delta)
 
 	move_and_slide()
 	
