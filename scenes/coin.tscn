@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bddqne408b2m2"]
 
 [ext_resource type="Script" path="res://scripts/coin.gd" id="1_i64fm"]
-[ext_resource type="Texture2D" uid="uid://djh4dwmnfktfo" path="res://assets/sprites/Misc.png" id="2_i64fm"]
+[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/Acorn.png" id="2_i64fm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_11l1o"]
 atlas = ExtResource("2_i64fm")
-region = Rect2(384, 128, 64, 64)
+region = Rect2(0, 0, 64, 65)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d14el"]
 atlas = ExtResource("2_i64fm")
-region = Rect2(448, 128, 64, 64)
+region = Rect2(64, 0, 64, 65)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1ikuy"]
 atlas = ExtResource("2_i64fm")
-region = Rect2(512, 128, 64, 64)
+region = Rect2(128, 0, 64, 65)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s5w7y"]
 animations = [{
@@ -26,9 +26,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1ikuy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_d14el")
 }],
 "loop": 1,
 "name": &"default",

@@ -7,8 +7,7 @@ class_name Enemy
 @export var recoil_timer_length = 0.1
 @export var gem_count: int = 1
 
-var gem_scene = preload("res://scenes/coin.tscn")
-#const SLASH_SCENE = preload("res://scenes/slash_mark.tscn")
+var coin_scene = preload("res://scenes/coin.tscn")
 
 var direction = 1
 var is_dead = false
@@ -102,19 +101,19 @@ func die(fling_dir: int):
 		animated_sprite.play("dead")
 		animated_sprite.stop()
 
-	spawn_gems()
+	spawn_coins()
 
 	if area: area.set_deferred("monitoring", false)
 	if collision: collision.queue_free()
 
-func spawn_gems():
-	if gem_scene:
+func spawn_coins():
+	if coin_scene:
 		for i in range(gem_count):
-			var gem = gem_scene.instantiate() 
+			var coin = coin_scene.instantiate() 
 
-			get_parent().add_child(gem) 
-			gem.global_position = global_position
+			get_parent().add_child(coin) 
+			coin.global_position = global_position
 
-			if gem is CharacterBody2D:
-				gem.is_popped = true 
-				gem.velocity = Vector2(randf_range(-50, 50), randf_range(-10, -50))
+			#if coin is CharacterBody2D:
+				#coin.is_popped = true 
+				#coin.velocity = Vector2(randf_range(-50, 50), randf_range(-10, -50))
