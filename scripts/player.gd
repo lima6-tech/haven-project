@@ -48,9 +48,9 @@ func _physics_process(delta: float) -> void:
 
 func horizontal_movement(direction: float) -> void:
 	if direction > 0:
-		animated_sprite.flip_h = false
-	elif direction < 0:
 		animated_sprite.flip_h = true
+	elif direction < 0:
+		animated_sprite.flip_h = false
 
 	if direction != 0:
 		velocity.x = direction * SPEED
@@ -72,7 +72,7 @@ func bounce() -> void:
 func animate() -> void:
 	match current_state:
 		state.JUMP:
-			animated_sprite.play("run")
+			animated_sprite.play("jump")
 		state.FALL:
 			animated_sprite.play("fall")
 		state.SLAM:

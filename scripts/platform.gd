@@ -10,7 +10,7 @@ var length: int = 32
 func _physics_process(delta: float) -> void:
 	position.x += speed * direction * delta
 
-	half_length = length / 2
+	var half_length = length / 2
 
 	if position.x + (length / 2) >= pointB: #right edge
 		position.x = pointB - (length / 2)  # Prevents overshooting and getting stuck
