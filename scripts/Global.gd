@@ -1,11 +1,7 @@
 extends Node
 
-var level_num = 1
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+var level = 0 
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _finish_level() -> void:
+	level += 1
+	get_tree().change_scene_to_file("res://scenes/levels/" + str(Global.level) + ".tscn")

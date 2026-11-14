@@ -1,38 +1,24 @@
 [gd_scene format=3 uid="uid://0joi718sgc4h"]
 
 [ext_resource type="Script" uid="uid://bp426mejcyytq" path="res://scripts/unkillable.gd" id="1_15phn"]
-[ext_resource type="Texture2D" uid="uid://c6323f7e2ykb7" path="res://assets/sprites/knight.png" id="2_15phn"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_15phn"]
-atlas = ExtResource("2_15phn")
-region = Rect2(0, 0, 32, 32)
+[ext_resource type="Texture2D" uid="uid://blk7upty4fyed" path="res://assets/sprites/Enemy_Unkillable.png" id="2_15phn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qfb0b"]
 atlas = ExtResource("2_15phn")
-region = Rect2(32, 0, 32, 32)
+region = Rect2(0, 0, 127, 128)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ghab0"]
 atlas = ExtResource("2_15phn")
-region = Rect2(64, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_885yx"]
-atlas = ExtResource("2_15phn")
-region = Rect2(96, 0, 32, 32)
+region = Rect2(127, 0, 127, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_15phn")
-}, {
-"duration": 1.0,
 "texture": SubResource("AtlasTexture_qfb0b")
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ghab0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_885yx")
 }],
 "loop": 1,
 "name": &"default",
@@ -40,10 +26,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
-size = Vector2(17, 11)
+size = Vector2(18, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n6pvg"]
-size = Vector2(15, 8)
+size = Vector2(16, 16)
 
 [node name="Unkillable" type="CharacterBody2D" unique_id=1237715612]
 position = Vector2(0, -4)
@@ -52,9 +38,11 @@ input_pickable = true
 script = ExtResource("1_15phn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1319105168]
-position = Vector2(0, -8)
+position = Vector2(0, -7)
+scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 autoplay = "default"
+flip_h = true
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929225934]
 position = Vector2(0, 5)
@@ -62,7 +50,7 @@ collision_layer = 8
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=386538799]
-position = Vector2(-0.5, -5.5)
+position = Vector2(-1, -12)
 shape = SubResource("RectangleShape2D_pjw23")
 
 [node name="RayCast" type="RayCast2D" parent="." unique_id=654955201]
@@ -70,6 +58,7 @@ position = Vector2(0, -1)
 target_position = Vector2(14, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117576651]
+position = Vector2(-1, -4)
 shape = SubResource("RectangleShape2D_n6pvg")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]

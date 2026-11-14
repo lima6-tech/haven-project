@@ -51,7 +51,7 @@ func handle_behavior(_delta):
 
 func _perform_flip():
 	direction *= -1
-	animated_sprite.flip_h = (direction == -1)
+	animated_sprite.flip_h = (direction == 1)
 
 	if ray_cast:
 		ray_cast.position.x = abs(ray_cast.position.x) * direction
