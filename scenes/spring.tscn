@@ -61,6 +61,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6vrsj"]
+size = Vector2(64, 40)
+
 [node name="Spring" type="Node2D" unique_id=1743413955]
 script = ExtResource("2_f6w1c")
 
@@ -80,5 +83,11 @@ animation = &"bounce"
 autoplay = "default"
 frame = 4
 frame_progress = 1.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=224713814]
+position = Vector2(0, -20)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=553275362]
+shape = SubResource("RectangleShape2D_6vrsj")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]

@@ -17,4 +17,4 @@ func handle_behavior(_delta):
 func _on_body_entered(body: Node2D) -> void:
 	print("enter")
 	if body is Player:
-		body.die()
+		body.take_damage()

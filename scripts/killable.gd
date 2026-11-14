@@ -3,7 +3,7 @@ extends Enemy
 @onready var area_2d: Area2D = $Area2D
 
 func _init():
-	speed = 60.0
+	speed = 80.0
 	health = 3
 	gem_count = 1
 
@@ -20,3 +20,5 @@ func _on_body_entered(body: Node2D) -> void:
 		print("player")
 		if body.current_state == body.state.SLAM:
 			take_damage(1, body.position)
+		else:
+			body.take_damage()

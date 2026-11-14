@@ -3,38 +3,66 @@
 [ext_resource type="Script" uid="uid://3im03jpia4ta" path="res://scripts/flag.gd" id="1_32e5v"]
 [ext_resource type="Texture2D" uid="uid://hvekgibj3m7e" path="res://assets/sprites/Dino_Flag.png" id="2_32e5v"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_q38m2"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_32e5v"]
 atlas = ExtResource("2_32e5v")
 region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q38m2"]
+atlas = ExtResource("2_32e5v")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjkec"]
+atlas = ExtResource("2_32e5v")
+region = Rect2(0, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5mf2"]
+atlas = ExtResource("2_32e5v")
+region = Rect2(128, 128, 128, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_jkyk4"]
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_32e5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q38m2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjkec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s5mf2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjkec")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_q38m2")
 }],
 "loop": 1,
 "name": &"default",
-"speed": 5.0
+"speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
-size = Vector2(64, 64)
+size = Vector2(128, 128)
 
 [node name="Flag" type="Node2D" unique_id=1901133592]
 script = ExtResource("1_32e5v")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1542347747]
-position = Vector2(0, -32)
-scale = Vector2(0.5, 0.5)
+position = Vector2(11, -56)
 sprite_frames = SubResource("SpriteFrames_jkyk4")
+autoplay = "default"
+frame_progress = 0.7174605
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929225934]
 collision_layer = 8
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=386538799]
-position = Vector2(0, -32)
+position = Vector2(0, -64)
 shape = SubResource("RectangleShape2D_pjw23")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
