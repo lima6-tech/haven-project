@@ -36,28 +36,12 @@ func _physics_process(delta: float) -> void:
 		state.SLAM:
 			velocity.x = 0
 			velocity.y = slam_velocity
-			# Floor/bounce check moved below move_and_slide() to check for breakable blocks
+			if is_on_floor():
+				bounce()
 		state.DEAD:
 			apply_gravity(delta)
 
 	move_and_slide()
-
-	# Check if the slam landed on a breakable block
-	if current_state == state.SLAM and is_on_floor():
-		var broke_block := false
-
-		for i in get_slide_collision_count():
-			var collision := get_slide_collision(i)
-			var collider := collision.get_collider()
-
-			# Normal y < -0.7 confirms the player landed on top of the block
-			if collision.get_normal().y < -0.7 and collider.is_in_group("breakable"):
-				collider.break_block()
-				broke_block = true
-
-		# Bounce only when hitting unbreakable ground
-		if not broke_block:
-			bounce()
 
 	animate()
 
