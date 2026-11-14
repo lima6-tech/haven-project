@@ -17,10 +17,9 @@ enum state { JUMP, FALL, SLAM, DEAD }
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 
-	if Input.is_action_just_pressed("press_down") and not is_on_floor():
+	if Input.is_action_just_pressed("press_down") and not is_on_floor() and current_state != state.DEAD:
 		change_state(state.SLAM) #can slam at any time
 
-	#if current_state = state.DEAD
 	match current_state:
 		state.JUMP:
 			apply_gravity(delta)
@@ -37,14 +36,29 @@ func _physics_process(delta: float) -> void:
 		state.SLAM:
 			velocity.x = 0
 			velocity.y = slam_velocity
-
-			if is_on_floor():
-				bounce()
+			# Floor/bounce check moved below move_and_slide() to check for breakable blocks
 		state.DEAD:
 			apply_gravity(delta)
 
 	move_and_slide()
-	
+
+	# Check if the slam landed on a breakable block
+	if current_state == state.SLAM and is_on_floor():
+		var broke_block := false
+
+		for i in get_slide_collision_count():
+			var collision := get_slide_collision(i)
+			var collider := collision.get_collider()
+
+			# Normal y < -0.7 confirms the player landed on top of the block
+			if collision.get_normal().y < -0.7 and collider.is_in_group("breakable"):
+				collider.break_block()
+				broke_block = true
+
+		# Bounce only when hitting unbreakable ground
+		if not broke_block:
+			bounce()
+
 	animate()
 
 func horizontal_movement(direction: float) -> void:

@@ -10,6 +10,6 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func break_block(	) -> void:
-	collision_shape.set_deffered("disabled", true)
+	collision_shape.set_deferred("disabled", true)
 	sprite.visible = false
 	queue_free()
