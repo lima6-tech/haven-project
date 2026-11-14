@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://croorhenr8q6c" path="res://scenes/slime.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="7_u5sy4"]
 
 [sub_resource type="Animation" id="Animation_lnu2h"]
 length = 0.001
@@ -106,3 +107,6 @@ position = Vector2(551, -173)
 
 [node name="Slime" parent="." unique_id=1270955932 instance=ExtResource("6_p57ef")]
 position = Vector2(504, 16)
+
+[node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("7_u5sy4")]
+position = Vector2(137, -81)

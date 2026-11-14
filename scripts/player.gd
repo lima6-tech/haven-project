@@ -1,32 +1,41 @@
 extends CharacterBody2D
 
-
 const SPEED = 130.0
 const JUMP_VELOCITY = -300.0
 var slam_velocity = 900
-var gravity = 800
+var GRAVITY = 800
+
+enum state { JUMP, FALL, SLAM }
+
+@export var current_state: state = state.JUMP
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	if not is_on_floor():
-		velocity.y += gravity * delta
-	else:
-		velocity.y = JUMP_VELOCITY
+	var direction := Input.get_axis("move_left", "move_right")
 
 	if Input.is_action_just_pressed("press_down") and not is_on_floor():
-		velocity.y = slam_velocity
+		change_state(state.SLAM)
 
-	# Get the input direction and handle the movement/deceleration.
-	var direction := Input.get_axis("move_left", "move_right")
-	
-	if direction > 0:
-		animated_sprite.flip_h = false
-	if direction < 0:
-		animated_sprite.flip_h = true
-	
-	animated_sprite.play('run')
+	match current_state:
+		state.JUMP:
+			apply_gravity(delta)
+			horizontal_movement(direction)
+
+			if velocity.y >= 0: #If the player stops going higher, fall
+				change_state(state.FALL)
+		state.FALL:
+			apply_gravity(delta)
+			horizontal_movement(direction)
+			
+			if is_on_floor():
+				bounce()
+		state.SLAM:
+			velocity.x = 0
+			velocity.y = slam_velocity
+
+			if is_on_floor():
+				bounce()
 
 	if direction:
 		velocity.x = direction * SPEED
@@ -34,3 +43,38 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+	
+	animate()
+
+func horizontal_movement(direction: float) -> void:
+	if direction > 0:
+		animated_sprite.flip_h = false
+	elif direction < 0:
+		animated_sprite.flip_h = true
+
+	if direction != 0:
+		velocity.x = direction * SPEED
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
+
+func change_state(new_state: state) -> void:
+	if current_state == new_state: return
+	current_state = new_state
+
+func apply_gravity(delta: float) -> void:
+	if not is_on_floor():
+		velocity.y += GRAVITY * delta
+
+func bounce() -> void:
+	velocity.y = JUMP_VELOCITY
+	change_state(state.JUMP)
+
+func animate() -> void:
+	match current_state:
+		state.JUMP:
+			animated_sprite.play("run")
+		state.FALL:
+			animated_sprite.play("fall")
+		state.SLAM:
+			velocity.y = slam_velocity
+			animated_sprite.play("slam")
