@@ -10,6 +10,8 @@ enum state { JUMP, FALL, SLAM, DEAD }
 @export var current_state: state = state.JUMP
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var timer = $Timer
+@onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
@@ -80,5 +82,10 @@ func animate() -> void:
 
 func _on_hit(body: Node2D) -> void:
 	change_state(state.DEAD)
+	collision_shape_2d.queue_free()
 	Engine.time_scale = 0.5
-	body.get_node('CollisionShape2D').queue_free()
+	timer.start()
+
+func _on_timer_timeout() -> void:
+	Engine.time_scale = 1
+	get_tree().reload_current_scene()

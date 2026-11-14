@@ -198,4 +198,8 @@ collision_mask = 4
 position = Vector2(0, -5)
 shape = SubResource("CircleShape2D_xrivr")
 
+[node name="Timer" type="Timer" parent="." unique_id=1663828936]
+wait_time = 0.5
+
 [connection signal="body_entered" from="Hurtbox" to="." method="_on_hit"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
