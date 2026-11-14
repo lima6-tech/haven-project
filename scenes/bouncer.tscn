@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://jtnqti3wwbrn"]
+[gd_scene format=3 uid="uid://dnsfydcui6qjn"]
 
 [ext_resource type="Script" uid="uid://xlc0axb73v32" path="res://scripts/bouncer.gd" id="1_38d00"]
 [ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="2_f4kas"]
