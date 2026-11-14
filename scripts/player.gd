@@ -1,10 +1,10 @@
 class_name Player
 extends CharacterBody2D
 
-const SPEED = 130.0
-const JUMP_VELOCITY = -300.0
-var slam_velocity = 900
-var GRAVITY = 800
+const SPEED = 300.0
+const JUMP_VELOCITY = -600.0
+var slam_velocity = 1200
+var GRAVITY = 1800
 
 enum state { JUMP, FALL, SLAM, DEAD }
 

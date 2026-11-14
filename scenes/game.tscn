@@ -3,7 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="3_lnu2h"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="7_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="8_gee14"]
@@ -21,14 +20,14 @@ stereo = true
 [node name="Game" type="Node2D" unique_id=1022860057]
 
 [node name="TileMapLayer" parent="." unique_id=1604808844 instance=ExtResource("1_u5sy4")]
-tile_map_data = PackedByteArray("AAD9////AAAAAAAAAAD+////AAAAAAAAAAD/////AAAAAAAAAAAAAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAAIAP//AAAAAAAAAAAJAP//AAAAAAAAAAAKAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAAAAAAAAAAFAP7/AAAAAAAAAAAFAP3/AAAAAAAAAAANAP//AAAAAAAAAAAOAP//AAAAAAAAAAAPAP//AAAAAAAAAAAQAP//AAAAAAAAAAARAP//AAAAAAAAAAARAP7/AAAAAAAAAAARAP3/AAAAAAAAAAARAPz/AAAAAAAAAAASAP//AAAAAAAAAAATAP//AAAAAAAAAAAUAP//AAAAAAAAAAAVAP//AAAAAAAAAAAWAP//AAAAAAAAAAAXAP//AAAAAAAAAAAYAP//AAAAAAAAAAAZAP//AAAAAAAAAAAZAP7/AAAAAAAAAAAZAP3/AAAAAAAAAAAZAPz/AAAAAAAAAAAZAPv/AAAAAAAAAAAaAPv/AAAAAAAAAAAaAPz/AAAAAAAAAAAaAP3/AAAAAAAAAAAaAP7/AAAAAAAAAAAaAP//AAAAAAAAAAAEAP7/AAAHAAUAAAD7////AQAAAAAAAQABAP//AAAAAAAAAAD8/wsACQAAAAAAAAAIAAsACQAAAAAAAAA=")
+tile_map_data = PackedByteArray("AAAAAP3/CQAAAAAAAAAAAP7/CQAAAAEAAAAAAP//CQAAAAEAAAAAAAAACQAAAAEAAAABAP3/CQABAAAAAAADAP3/CQABAAAAAAACAP3/CQABAAAAAAAEAP3/CQABAAAAAAAEAP7/CQACAAEAAAAEAP//CQACAAEAAAAEAAAACQACAAEAAAACAAAACQABAAEAAAABAAAACQABAAEAAAABAP//CQABAAEAAAABAP7/CQABAAEAAAACAP7/CQABAAEAAAACAP//CQABAAEAAAADAAAACQABAAEAAAADAP//CQABAAEAAAADAP7/CQABAAEAAAAKAP3/CQAAAAAAAAALAP3/CQABAAAAAAANAP3/CQABAAAAAAAOAP3/CQABAAAAAAAPAP3/CQABAAAAAAAQAP3/CQABAAAAAAARAP3/CQABAAAAAAASAP3/CQABAAAAAAAMAP3/CQABAAAAAAATAP3/CQABAAAAAAAUAP3/CQABAAAAAAAVAP3/CQABAAAAAAAWAPv/CQAAAAAAAAAWAPz/CQAAAAEAAAAXAPv/CQABAAAAAAAXAPz/CQABAAEAAAAYAPv/CQACAAAAAAAYAPz/CQACAAEAAAALAP7/CQABAAEAAAAMAP7/CQABAAEAAAANAP7/CQABAAEAAAAOAP7/CQABAAEAAAAPAP7/CQABAAEAAAAQAP7/CQABAAEAAAARAP7/CQABAAEAAAASAP7/CQABAAEAAAATAP7/CQABAAEAAAAUAP7/CQABAAEAAAAVAP7/CQABAAEAAAAWAP7/CQABAAEAAAAXAP7/CQABAAEAAAAXAP3/CQABAAEAAAAWAP3/CQABAAEAAAAYAP3/CQABAAEAAAAYAP7/CQABAAEAAAAXAP//CQABAAEAAAAKAP7/CQAAAAEAAAAKAP//CQAAAAEAAAALAP//CQABAAEAAAAMAP//CQABAAEAAAANAP//CQABAAEAAAAOAP//CQABAAEAAAAPAP//CQABAAEAAAAQAP//CQABAAEAAAARAP//CQABAAEAAAASAP//CQABAAEAAAATAP//CQABAAEAAAAUAP//CQABAAEAAAAVAP//CQABAAEAAAAWAP//CQABAAEAAAAYAP//CQABAAEAAAAZAP3/CQABAAAAAAAaAP3/CQABAAAAAAAbAP3/CQABAAAAAAAcAP3/CQABAAAAAAAdAP3/CQABAAAAAAAeAP3/CQABAAAAAAAfAP3/CQABAAAAAAAgAP3/CQACAAAAAAAgAP7/CQACAAEAAAAgAP//CQACAAEAAAAZAP//CQABAAEAAAAZAP7/CQABAAEAAAAaAP7/CQABAAEAAAAaAP//CQABAAEAAAAbAP//CQABAAEAAAAcAP//CQABAAEAAAAdAP//CQABAAEAAAAeAP//CQABAAEAAAAdAP7/CQABAAEAAAAcAP7/CQABAAEAAAAbAP7/CQABAAEAAAAeAP7/CQABAAEAAAAfAP7/CQABAAEAAAAfAP//CQABAAEAAAAaAPX/CQAAAAAAAAAaAPb/CQAAAAEAAAAaAPf/CQAAAAIAAAAbAPX/CQABAAAAAAAbAPb/CQABAAEAAAAbAPf/CQABAAIAAAAcAPX/CQACAAAAAAAcAPb/CQACAAEAAAAcAPf/CQACAAIAAAAUAPH/CQAAAAAAAAAUAPL/CQAAAAEAAAAUAPP/CQAAAAIAAAAVAPH/CQABAAAAAAAVAPL/CQABAAEAAAAVAPP/CQABAAIAAAAWAPH/CQACAAAAAAAWAPL/CQACAAEAAAAWAPP/CQACAAIAAAAKAPz/CQABAAAAAAALAPz/CQABAAAAAAAFAP3/CQABAAAAAAAGAP3/CQABAAAAAAAHAP3/CQABAAAAAAAIAP3/CQABAAAAAAAJAP3/CQABAAAAAAAEAPz/CQABAAAAAAA=")
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uwrxv")]
-position = Vector2(0, -98)
+position = Vector2(33, -217)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=2093090757]
 position = Vector2(0, -5)
-zoom = Vector2(8, 8)
+zoom = Vector2(2, 2)
 limit_left = -10000044
 limit_top = -9999953
 limit_right = 9999956
@@ -42,37 +41,8 @@ position = Vector2(79, 52)
 position = Vector2(-1, 13)
 shape = SubResource("WorldBoundaryShape2D_0tnpc")
 
-[node name="Coins" type="Node2D" parent="." unique_id=331251789]
-
-[node name="Coin" parent="Coins" unique_id=1032078497 instance=ExtResource("4_lbhrr")]
-position = Vector2(40, 4)
-
-[node name="Coin2" parent="Coins" unique_id=310377891 instance=ExtResource("4_lbhrr")]
-position = Vector2(183, 4)
-
-[node name="Coin3" parent="Coins" unique_id=1939526188 instance=ExtResource("4_lbhrr")]
-position = Vector2(199, 4)
-
-[node name="Coin4" parent="Coins" unique_id=64822669 instance=ExtResource("4_lbhrr")]
-position = Vector2(72, -107)
-
-[node name="Coin5" parent="Coins" unique_id=1168552845 instance=ExtResource("4_lbhrr")]
-position = Vector2(472, -27)
-
-[node name="Coin6" parent="Coins" unique_id=1098063813 instance=ExtResource("4_lbhrr")]
-position = Vector2(728, -87)
-
-[node name="Coin7" parent="Coins" unique_id=1156500524 instance=ExtResource("4_lbhrr")]
-position = Vector2(745, -87)
-
-[node name="Coin8" parent="Coins" unique_id=1852456023 instance=ExtResource("4_lbhrr")]
-position = Vector2(762, -87)
-
-[node name="Coin9" parent="Coins" unique_id=1513978877 instance=ExtResource("4_lbhrr")]
-position = Vector2(551, -173)
-
 [node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("7_u5sy4")]
-position = Vector2(128, -21)
+position = Vector2(866, -204)
 
 [node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("3_lnu2h")]
 position = Vector2(50, -33)
@@ -83,10 +53,10 @@ stream = SubResource("AudioStreamWAV_u5sy4")
 autoplay = true
 
 [node name="Spring" parent="." unique_id=2041848999 instance=ExtResource("8_gee14")]
-position = Vector2(87, -54)
+position = Vector2(692, -287)
 
 [node name="Unkillable" parent="." unique_id=1597794433 instance=ExtResource("9_0tnpc")]
-position = Vector2(352, -26)
+position = Vector2(1267, -215)
 
 [node name="Flag" parent="." unique_id=1901133592 instance=ExtResource("9_vtaks")]
-position = Vector2(281, -68)
+position = Vector2(1356, -1014)

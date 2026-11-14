@@ -26,10 +26,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
-size = Vector2(18, 22)
+size = Vector2(50, 46)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n6pvg"]
-size = Vector2(16, 16)
+size = Vector2(40, 40)
 
 [node name="Unkillable" type="CharacterBody2D" unique_id=1237715612]
 position = Vector2(0, -4)
@@ -38,8 +38,8 @@ input_pickable = true
 script = ExtResource("1_15phn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1319105168]
-position = Vector2(0, -7)
-scale = Vector2(0.2, 0.2)
+position = Vector2(0, -25)
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 autoplay = "default"
 flip_h = true
@@ -50,15 +50,15 @@ collision_layer = 8
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=386538799]
-position = Vector2(-1, -12)
+position = Vector2(0, -24)
 shape = SubResource("RectangleShape2D_pjw23")
 
 [node name="RayCast" type="RayCast2D" parent="." unique_id=654955201]
-position = Vector2(0, -1)
-target_position = Vector2(14, 0)
+position = Vector2(0, -16)
+target_position = Vector2(25, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117576651]
-position = Vector2(-1, -4)
+position = Vector2(0, -16)
 shape = SubResource("RectangleShape2D_n6pvg")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
