@@ -1,0 +1,11 @@
+[gd_scene format=4 uid="uid://dvhd1b38iw7k8"]
+
+[ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="1_6k4c4"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="2_mx7cr"]
+
+[node name="2" type="Node2D" unique_id=799254596]
+
+[node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_6k4c4")]
+
+[node name="TileMapLayer" parent="." unique_id=1604808844 instance=ExtResource("2_mx7cr")]
+tile_map_data = PackedByteArray("AAD9/wEACQABAAAAAAD+/wEACQABAAAAAAD//wEACQABAAAAAAAAAAEACQABAAAAAAABAAEACQABAAAAAAACAAEACQABAAAAAAADAAEACQABAAAAAAAEAAEACQABAAAAAAAFAAEACQABAAAAAAABAAAACQABAAQAAAA=")

@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://3rb0bp8r5rar"]
 
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_u5sy4"]
-[ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="1_uwrxv"]
-[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="3_lnu2h"]
-[ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="5_iywne"]
-[ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="7_u5sy4"]
-[ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="8_gee14"]
-[ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/unkillable.tscn" id="9_0tnpc"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="9_vtaks"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_ijh0y"]
+[ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ql3nd"]
+[ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="3_x6e36"]
+[ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="4_djhl7"]
+[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="5_kekgo"]
+[ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="6_576tg"]
+[ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/unkillable.tscn" id="7_dkf84"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="8_g3chb"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
 distance = 2.0
@@ -17,34 +17,33 @@ data = PackedByteArray("cW9hZgAzG3cCAKxEFAAQKAAAAAAAAAAAAAAAAOAAQAAAAAAAAAAAAAAA
 format = 3
 stereo = true
 
-[node name="Game" type="Node2D" unique_id=1022860057]
+[node name="1" type="Node2D" unique_id=1022860057]
 
-[node name="TileMapLayer" parent="." unique_id=1604808844 instance=ExtResource("1_u5sy4")]
+[node name="TileMapLayer" parent="." unique_id=1604808844 instance=ExtResource("1_ijh0y")]
 tile_map_data = PackedByteArray("AAAAAP3/CQAAAAAAAAAAAP7/CQAAAAEAAAAAAP//CQAAAAEAAAAAAAAACQAAAAEAAAABAP3/CQABAAAAAAADAP3/CQABAAAAAAACAP3/CQABAAAAAAAEAP3/CQABAAAAAAAEAP7/CQACAAEAAAAEAP//CQACAAEAAAAEAAAACQACAAEAAAACAAAACQABAAEAAAABAAAACQABAAEAAAABAP//CQABAAEAAAABAP7/CQABAAEAAAACAP7/CQABAAEAAAACAP//CQABAAEAAAADAAAACQABAAEAAAADAP//CQABAAEAAAADAP7/CQABAAEAAAAKAP3/CQAAAAAAAAALAP3/CQABAAAAAAANAP3/CQABAAAAAAAOAP3/CQABAAAAAAAPAP3/CQABAAAAAAAQAP3/CQABAAAAAAARAP3/CQABAAAAAAASAP3/CQABAAAAAAAMAP3/CQABAAAAAAATAP3/CQABAAAAAAAUAP3/CQABAAAAAAAVAP3/CQABAAAAAAAWAPv/CQAAAAAAAAAWAPz/CQAAAAEAAAAXAPv/CQABAAAAAAAXAPz/CQABAAEAAAAYAPv/CQACAAAAAAAYAPz/CQACAAEAAAALAP7/CQABAAEAAAAMAP7/CQABAAEAAAANAP7/CQABAAEAAAAOAP7/CQABAAEAAAAPAP7/CQABAAEAAAAQAP7/CQABAAEAAAARAP7/CQABAAEAAAASAP7/CQABAAEAAAATAP7/CQABAAEAAAAUAP7/CQABAAEAAAAVAP7/CQABAAEAAAAWAP7/CQABAAEAAAAXAP7/CQABAAEAAAAXAP3/CQABAAEAAAAWAP3/CQABAAEAAAAYAP3/CQABAAEAAAAYAP7/CQABAAEAAAAXAP//CQABAAEAAAAKAP7/CQAAAAEAAAAKAP//CQAAAAEAAAALAP//CQABAAEAAAAMAP//CQABAAEAAAANAP//CQABAAEAAAAOAP//CQABAAEAAAAPAP//CQABAAEAAAAQAP//CQABAAEAAAARAP//CQABAAEAAAASAP//CQABAAEAAAATAP//CQABAAEAAAAUAP//CQABAAEAAAAVAP//CQABAAEAAAAWAP//CQABAAEAAAAYAP//CQABAAEAAAAZAP3/CQABAAAAAAAaAP3/CQABAAAAAAAbAP3/CQABAAAAAAAcAP3/CQABAAAAAAAdAP3/CQABAAAAAAAeAP3/CQABAAAAAAAfAP3/CQABAAAAAAAgAP3/CQACAAAAAAAgAP7/CQACAAEAAAAgAP//CQACAAEAAAAZAP//CQABAAEAAAAZAP7/CQABAAEAAAAaAP7/CQABAAEAAAAaAP//CQABAAEAAAAbAP//CQABAAEAAAAcAP//CQABAAEAAAAdAP//CQABAAEAAAAeAP//CQABAAEAAAAdAP7/CQABAAEAAAAcAP7/CQABAAEAAAAbAP7/CQABAAEAAAAeAP7/CQABAAEAAAAfAP7/CQABAAEAAAAfAP//CQABAAEAAAAaAPX/CQAAAAAAAAAaAPb/CQAAAAEAAAAaAPf/CQAAAAIAAAAbAPX/CQABAAAAAAAbAPb/CQABAAEAAAAbAPf/CQABAAIAAAAcAPX/CQACAAAAAAAcAPb/CQACAAEAAAAcAPf/CQACAAIAAAAUAPH/CQAAAAAAAAAUAPL/CQAAAAEAAAAUAPP/CQAAAAIAAAAVAPH/CQABAAAAAAAVAPL/CQABAAEAAAAVAPP/CQABAAIAAAAWAPH/CQACAAAAAAAWAPL/CQACAAEAAAAWAPP/CQACAAIAAAAKAPz/CQABAAAAAAALAPz/CQABAAAAAAAFAP3/CQABAAAAAAAGAP3/CQABAAAAAAAHAP3/CQABAAAAAAAIAP3/CQABAAAAAAAJAP3/CQABAAAAAAAEAPz/CQABAAAAAAA=")
 
-[node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uwrxv")]
+[node name="Player" parent="." unique_id=295882371 instance=ExtResource("2_ql3nd")]
 position = Vector2(33, -217)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=2093090757]
 position = Vector2(0, -5)
-zoom = Vector2(2, 2)
 limit_left = -10000044
 limit_top = -9999953
 limit_right = 9999956
 limit_bottom = 167
 position_smoothing_enabled = true
 
-[node name="Killzone" parent="." unique_id=1035503713 instance=ExtResource("5_iywne")]
+[node name="Killzone" parent="." unique_id=1035503713 instance=ExtResource("3_x6e36")]
 position = Vector2(79, 52)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1007537989]
 position = Vector2(-1, 13)
 shape = SubResource("WorldBoundaryShape2D_0tnpc")
 
-[node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("7_u5sy4")]
+[node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("4_djhl7")]
 position = Vector2(866, -204)
 
-[node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("3_lnu2h")]
+[node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("5_kekgo")]
 position = Vector2(50, -33)
 speed = 50.0
 
@@ -52,11 +51,14 @@ speed = 50.0
 stream = SubResource("AudioStreamWAV_u5sy4")
 autoplay = true
 
-[node name="Spring" parent="." unique_id=2041848999 instance=ExtResource("8_gee14")]
+[node name="Spring" parent="." unique_id=2041848999 instance=ExtResource("6_576tg")]
 position = Vector2(692, -287)
 
-[node name="Unkillable" parent="." unique_id=1597794433 instance=ExtResource("9_0tnpc")]
+[node name="Unkillable" parent="." unique_id=1597794433 instance=ExtResource("7_dkf84")]
 position = Vector2(1267, -215)
 
-[node name="Flag" parent="." unique_id=1901133592 instance=ExtResource("9_vtaks")]
+[node name="Flag" parent="." unique_id=1901133592 instance=ExtResource("8_g3chb")]
 position = Vector2(1356, -1014)
+
+[node name="Flag2" parent="." unique_id=2006099399 instance=ExtResource("8_g3chb")]
+position = Vector2(756, -259)
