@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="5_iywne"]
-[ext_resource type="PackedScene" uid="uid://croorhenr8q6c" path="res://scenes/slime.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://dmnylrg32o6cl" path="res://scenes/slime.tscn" id="6_p57ef"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="7_u5sy4"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
@@ -73,12 +73,7 @@ position = Vector2(551, -173)
 position = Vector2(504, 16)
 
 [node name="Killable" parent="." unique_id=1237715612 instance=ExtResource("7_u5sy4")]
-position = Vector2(137, -81)
-speed = 60.0
-health = 3
-recoil = 200
-recoil_timer_length = 0.1
-gem_count = 1
+position = Vector2(128, -35)
 
 [node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("3_lnu2h")]
 position = Vector2(50, -33)

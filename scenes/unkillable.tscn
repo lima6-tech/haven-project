@@ -3,25 +3,28 @@
 [ext_resource type="Script" uid="uid://bp426mejcyytq" path="res://scripts/unkillable.gd" id="1_15phn"]
 [ext_resource type="Texture2D" uid="uid://c6323f7e2ykb7" path="res://assets/sprites/knight.png" id="2_15phn"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_qfb0b"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_15phn"]
 atlas = ExtResource("2_15phn")
 region = Rect2(0, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ghab0"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_qfb0b"]
 atlas = ExtResource("2_15phn")
 region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_885yx"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghab0"]
 atlas = ExtResource("2_15phn")
 region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_nuebl"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_885yx"]
 atlas = ExtResource("2_15phn")
 region = Rect2(96, 0, 32, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_f4kas"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15phn")
+}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qfb0b")
 }, {
@@ -30,9 +33,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_885yx")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_nuebl")
 }],
 "loop": 1,
 "name": &"default",
@@ -51,12 +51,10 @@ collision_layer = 8
 input_pickable = true
 script = ExtResource("1_15phn")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=259293392]
-position = Vector2(0, -8.5)
-scale = Vector2(1, 1.0416666)
-sprite_frames = SubResource("SpriteFrames_f4kas")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1319105168]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_6fjch")
 autoplay = "default"
-frame_progress = 0.94504344
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929225934]
 position = Vector2(0, 5)

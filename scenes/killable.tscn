@@ -1,38 +1,38 @@
 [gd_scene format=3 uid="uid://dyq34ko0iq8gm"]
 
 [ext_resource type="Script" uid="uid://nwbfhvb323bo" path="res://scripts/killable.gd" id="1_5pu2j"]
-[ext_resource type="Texture2D" uid="uid://dxitu5v6sv5bx" path="res://assets/sprites/slime_purple.png" id="2_be7xu"]
+[ext_resource type="Texture2D" uid="uid://dvholik3v47nm" path="res://assets/sprites/slime_green.png" id="2_xdu0k"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_jqy3o"]
-atlas = ExtResource("2_be7xu")
-region = Rect2(0, 24, 24, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pu2j"]
+atlas = ExtResource("2_xdu0k")
+region = Rect2(0, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_6ures"]
-atlas = ExtResource("2_be7xu")
-region = Rect2(24, 24, 24, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_be7xu"]
+atlas = ExtResource("2_xdu0k")
+region = Rect2(24, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_0u2pq"]
-atlas = ExtResource("2_be7xu")
-region = Rect2(48, 24, 24, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_4igx7"]
+atlas = ExtResource("2_xdu0k")
+region = Rect2(48, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_kfu62"]
-atlas = ExtResource("2_be7xu")
-region = Rect2(72, 24, 24, 24)
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0kv2"]
+atlas = ExtResource("2_xdu0k")
+region = Rect2(72, 0, 24, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_f4kas"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_jqy3o")
+"texture": SubResource("AtlasTexture_5pu2j")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_6ures")
+"texture": SubResource("AtlasTexture_be7xu")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0u2pq")
+"texture": SubResource("AtlasTexture_4igx7")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_kfu62")
+"texture": SubResource("AtlasTexture_y0kv2")
 }],
 "loop": 1,
 "name": &"default",
@@ -46,7 +46,6 @@ size = Vector2(17, 11)
 size = Vector2(15, 8)
 
 [node name="Killable" type="CharacterBody2D" unique_id=1237715612]
-position = Vector2(0, -4)
 collision_layer = 8
 input_pickable = true
 script = ExtResource("1_5pu2j")
