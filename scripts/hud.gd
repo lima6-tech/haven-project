@@ -15,6 +15,10 @@ func _process(delta: float) -> void:
 	pass
 
 func updateHealth(health: int) -> void:
+	#for i in Global.max_health:
+		#if health >= i:
+
+	
 	if health >= 1: 
 		heart_1.play("full") 
 	else:

@@ -7,7 +7,6 @@ const JUMP_VELOCITY = -800.0
 var slam_velocity = 1200
 var GRAVITY = 1800
 
-var max_health = 3
 var health = 3
 var healthchange = 0
 
@@ -20,7 +19,7 @@ enum state { JUMP, FALL, SLAM, DEAD }
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 
 func _ready() -> void:
-	health = max_health
+	health = Global.max_health
 	Hud.updateHealth(health)
 
 func _physics_process(delta: float) -> void:

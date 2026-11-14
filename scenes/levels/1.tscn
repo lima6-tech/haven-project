@@ -5,8 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="3_x6e36"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="4_djhl7"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="6_576tg"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="6_ijh0y"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/unkillable.tscn" id="7_dkf84"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="8_g3chb"]
+[ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="8_ql3nd"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
 distance = 2.0
@@ -19,6 +21,9 @@ tile_map_data = PackedByteArray("AAAAAP3/AwAAAAAAAAAAAP7/AwAAAAEAAAAAAP//AwAAAAE
 [node name="Level" type="Node2D" parent="." unique_id=1155984544]
 position = Vector2(756, -259)
 
+[node name="breakable" parent="Level" unique_id=24737470 instance=ExtResource("8_ql3nd")]
+position = Vector2(-788, 99)
+
 [node name="Killable" parent="Level" unique_id=1237715612 instance=ExtResource("4_djhl7")]
 position = Vector2(110, 55)
 
@@ -30,6 +35,11 @@ position = Vector2(511, 44)
 
 [node name="Flag" parent="Level" unique_id=2006099399 instance=ExtResource("8_g3chb")]
 position = Vector2(1004, -445)
+
+[node name="Coins" type="Node2D" parent="Level" unique_id=650006570]
+
+[node name="Coin" parent="Level" unique_id=1032078497 instance=ExtResource("6_ijh0y")]
+position = Vector2(-596, 27)
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("2_ql3nd")]
 position = Vector2(33, -217)
