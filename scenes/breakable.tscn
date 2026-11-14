@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cgns66wsiyg6q"]
 
 [ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="1_iiu7q"]
-[ext_resource type="Script" uid="uid://c02so81656g8k" path="res://scenes/breakable.gd" id="1_xnavs"]
+[ext_resource type="Script" uid="uid://c02so81656g8k" path="res://scripts/breakable.gd" id="1_xnavs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
 size = Vector2(62, 64)

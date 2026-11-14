@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c7du47m8v4tch"]
 
 [ext_resource type="Texture2D" uid="uid://bth5i35laf2us" path="res://assets/sprites/world_tileset.png" id="1_55lsm"]
+[ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="2_38yc0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_38yc0"]
 texture = ExtResource("1_55lsm")
@@ -256,12 +257,17 @@ texture = ExtResource("1_55lsm")
 3:15/0 = 0
 3:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_fofut"]
+resource_name = "breakable"
+scenes/1/scene = ExtResource("2_38yc0")
+
 [sub_resource type="TileSet" id="TileSet_xrivr"]
 physics_layer_0/collision_layer = 1
 physics_layer_0/collision_mask = 0
 physics_layer_1/collision_layer = 4
 physics_layer_1/collision_mask = 0
 sources/0 = SubResource("TileSetAtlasSource_38yc0")
+sources/1 = SubResource("TileSetScenesCollectionSource_fofut")
 
 [node name="TileMapLayer" type="TileMapLayer" unique_id=1604808844]
 tile_set = SubResource("TileSet_xrivr")
