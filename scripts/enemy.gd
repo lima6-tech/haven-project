@@ -111,7 +111,7 @@ func spawn_coins():
 		for i in range(gem_count):
 			var coin = coin_scene.instantiate() 
 
-			get_parent().add_child(coin) 
+			get_parent().call_deferred("add_child", coin)
 			coin.global_position = global_position
 
 			#if coin is CharacterBody2D:

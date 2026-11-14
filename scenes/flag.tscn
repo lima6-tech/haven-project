@@ -55,7 +55,7 @@ script = ExtResource("1_32e5v")
 position = Vector2(11, -56)
 sprite_frames = SubResource("SpriteFrames_jkyk4")
 autoplay = "default"
-frame_progress = 0.7174605
+frame_progress = 0.91938835
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929225934]
 collision_layer = 8

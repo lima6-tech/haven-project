@@ -2,10 +2,13 @@ class_name Player
 extends CharacterBody2D
 
 const SPEED = 300.0
+const ACCELERATION = 1400.0      # New: Smoothly increases up to max speed
+const AIR_DRAG = 450.0           # A little bit of low friction so momentum carries across bounces
 const JUMP_VELOCITY = -900.0
+const SLAM_BOUNCE_MULT = 1.25
 
-var slam_velocity = 1200
-var GRAVITY = 1800
+const SLAM_VELOCITY = 1200
+const GRAVITY = 1800
 
 var health = 3
 var healthchange = 0
@@ -31,49 +34,66 @@ func _physics_process(delta: float) -> void:
 	match current_state:
 		state.JUMP:
 			apply_gravity(delta)
-			horizontal_movement(direction)
+			horizontal_movement(direction, delta)
 
 			if velocity.y >= 0: #If the player stops going higher, fall
 				change_state(state.FALL)
 		state.FALL:
 			apply_gravity(delta)
-			horizontal_movement(direction)
+			horizontal_movement(direction, delta)
 
 			if is_on_floor():
 				bounce()
 		state.SLAM:
 			velocity.x = 0
-			velocity.y = slam_velocity
+			velocity.y = SLAM_VELOCITY
 			if is_on_floor():
-				bounce()
+				bounce(SLAM_BOUNCE_MULT)
+			elif is_on_wall(): #If the player slams onto the edge of a wall
+				change_state(state.FALL)
 		state.DEAD:
 			apply_gravity(delta)
 
+	# Save horizontal speed before colliding so we can bounce off walls
+	var pre_slide_vx := velocity.x
 	move_and_slide()
+
+	if is_on_wall() and current_state != state.SLAM:
+		print("bounce off")
+		velocity.x = -pre_slide_vx #* 0.8
 
 	animate()
 
-func horizontal_movement(direction: float) -> void:
+func horizontal_movement(direction: float, delta: float) -> void:
 	if direction > 0:
 		animated_sprite.flip_h = true
 	elif direction < 0:
 		animated_sprite.flip_h = false
 
 	if direction != 0:
-		velocity.x = direction * SPEED
+		velocity.x = move_toward(velocity.x, direction * SPEED, ACCELERATION * delta)
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = move_toward(velocity.x, 0.0, AIR_DRAG * delta)
 
 func change_state(new_state: state) -> void:
 	if current_state == new_state: return
 	current_state = new_state
 
 func apply_gravity(delta: float) -> void:
-	if not is_on_floor():
-		velocity.y += GRAVITY * delta
+	if is_on_floor(): return
 
-func bounce() -> void:
-	velocity.y = JUMP_VELOCITY
+	var gravity_scale := 1.0
+
+	if current_state != state.DEAD:
+		if abs(velocity.y) < 150.0: #lower than a certain velocity
+			gravity_scale = 0.6
+		elif velocity.y > 0.0: #falling
+			gravity_scale = 1.15
+
+	velocity.y += GRAVITY * gravity_scale * delta
+
+func bounce(multiplier: float = 1.0) -> void:
+	velocity.y = JUMP_VELOCITY * multiplier
 	change_state(state.JUMP)
 
 func animate() -> void:
@@ -83,7 +103,7 @@ func animate() -> void:
 		state.FALL:
 			animated_sprite.play("fall")
 		state.SLAM:
-			velocity.y = slam_velocity
+			velocity.y = SLAM_VELOCITY
 			animated_sprite.play("slam")
 		state.DEAD:
 			animated_sprite.play("die")
@@ -104,11 +124,12 @@ func take_damage() -> void:
 	
 	if health <= 0:
 		die()
-		
 
 func _on_timer_timeout() -> void:
+	await Fade.play("fade_out")
 	Engine.time_scale = 1
 	get_tree().reload_current_scene()
+	await Fade.play("fade_in")
 
 func die() -> void:
 	change_state(state.DEAD)
