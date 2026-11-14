@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://btwhnxbay4vvk" path="res://scripts/hud.gd" id="1_5ysmq"]
 [ext_resource type="Texture2D" uid="uid://dbuu6bqnhefmw" path="res://assets/sprites/UI/Heart Full.png" id="1_oo0fn"]
 [ext_resource type="Texture2D" uid="uid://dnd0php5deywo" path="res://assets/sprites/UI/Heart Empty.png" id="2_5ysmq"]
+[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="4_6fi6k"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5ysmq"]
 atlas = ExtResource("2_5ysmq")
@@ -31,6 +32,10 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="LabelSettings" id="LabelSettings_6fjch"]
+font = ExtResource("4_6fi6k")
+font_size = 64
+
 [node name="HUD" type="CanvasLayer" unique_id=467903024]
 script = ExtResource("1_5ysmq")
 
@@ -48,3 +53,12 @@ animation = &"full"
 position = Vector2(192, 64)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
+
+[node name="Label" type="Label" parent="." unique_id=677939086]
+offset_left = 1120.0
+offset_top = 16.0
+offset_right = 1213.0
+offset_bottom = 93.0
+text = "0/10"
+label_settings = SubResource("LabelSettings_6fjch")
+horizontal_alignment = 2

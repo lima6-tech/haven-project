@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bddqne408b2m2"]
 
-[ext_resource type="Script" path="res://scripts/coin.gd" id="1_i64fm"]
+[ext_resource type="Script" uid="uid://x6pvceyj33jj" path="res://scripts/coin.gd" id="1_i64fm"]
 [ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/Acorn.png" id="2_i64fm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i64fm"]
@@ -63,7 +63,7 @@ script = ExtResource("1_i64fm")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2006921980]
 sprite_frames = SubResource("SpriteFrames_s5w7y")
 autoplay = "default"
-frame_progress = 0.7458729
+frame_progress = 0.9613533
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=791103045]
 shape = SubResource("CircleShape2D_relgi")

@@ -4,21 +4,12 @@ extends CanvasLayer
 @onready var heart_2: AnimatedSprite2D = $Heart2
 @onready var heart_3: AnimatedSprite2D = $Heart3
 
+@onready var label: Label = $Label
+
 var current_health = 3
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
 func updateHealth(health: int) -> void:
-	#for i in Global.max_health:
-		#if health >= i:
 
-	
 	if health >= 1: 
 		heart_1.play("full") 
 	else:
@@ -31,3 +22,6 @@ func updateHealth(health: int) -> void:
 		heart_3.play("full")
 	else:
 		heart_3.play("empty") 
+
+func updateCoins() -> void:
+	label.text = str(Global.coins) + "/" + str(Global.total_coins)
