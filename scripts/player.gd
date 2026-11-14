@@ -15,7 +15,7 @@ func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 
 	if Input.is_action_just_pressed("press_down") and not is_on_floor():
-		change_state(state.SLAM)
+		change_state(state.SLAM) #can slam at any time
 
 	match current_state:
 		state.JUMP:
@@ -27,7 +27,7 @@ func _physics_process(delta: float) -> void:
 		state.FALL:
 			apply_gravity(delta)
 			horizontal_movement(direction)
-			
+
 			if is_on_floor():
 				bounce()
 		state.SLAM:
@@ -36,11 +36,6 @@ func _physics_process(delta: float) -> void:
 
 			if is_on_floor():
 				bounce()
-
-	if direction:
-		velocity.x = direction * SPEED
-	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
 	
