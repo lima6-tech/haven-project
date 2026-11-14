@@ -52,7 +52,7 @@ distance = 2.0
 [node name="Game" type="Node2D" unique_id=1022860057]
 
 [node name="TileMapLayer" parent="." unique_id=1604808844 instance=ExtResource("1_u5sy4")]
-tile_map_data = PackedByteArray("AAD9////AAAAAAAAAAD+////AAAAAAAAAAD/////AAAAAAAAAAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAA=")
+tile_map_data = PackedByteArray("AAD9////AAAAAAAAAAD+////AAAAAAAAAAD/////AAAAAAAAAAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAABAP7/AAAHAAUAAAA=")
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uwrxv")]
 position = Vector2(1, -26)

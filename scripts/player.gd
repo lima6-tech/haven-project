@@ -17,6 +17,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("press_down") and not is_on_floor():
 		change_state(state.SLAM) #can slam at any time
 
+	#if current_state = state.DEAD
 	match current_state:
 		state.JUMP:
 			apply_gravity(delta)
@@ -75,3 +76,9 @@ func animate() -> void:
 		state.SLAM:
 			velocity.y = slam_velocity
 			animated_sprite.play("slam")
+
+
+func _on_hit(body: Node2D) -> void:
+	change_state(state.DEAD)
+	Engine.time_scale = 0.5
+	body.get_node('CollisionShape2D').queue_free()
