@@ -3,8 +3,12 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -600.0
+
 var slam_velocity = 1200
 var GRAVITY = 1800
+
+var max_health = 5
+var health = 5
 
 enum state { JUMP, FALL, SLAM, DEAD }
 
@@ -13,6 +17,9 @@ enum state { JUMP, FALL, SLAM, DEAD }
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var timer = $Timer
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
+
+func _ready() -> void:
+	health = max_health
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
@@ -82,6 +89,21 @@ func animate() -> void:
 
 func _on_hit(body: Node2D) -> void:
 	die()
+
+func take_damage() -> void:
+	health -= 1
+	
+	#var container = get_tree().root.find_child("HeartsContainer", true, false)
+	#if not container: return
+	#for i in range(container.get_child_count()):
+		#var heart = container.get_child(i)
+		#heart.visible = i < max_health
+		#heart.region_rect = full_heart_rect if i < current_health else empty_heart_rect
+	
+	if health <= 0:
+		die()
+		
+
 
 func _on_timer_timeout() -> void:
 	Engine.time_scale = 1
