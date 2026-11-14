@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://drvqlgr6mcdtb"]
 
 [ext_resource type="Script" uid="uid://ddbabclr0s27s" path="res://scripts/platform.gd" id="1_nlgqw"]
-[ext_resource type="Texture2D" uid="uid://djh4dwmnfktfo" path="res://assets/sprites/Misc.png" id="2_nlgqw"]
+[ext_resource type="Texture2D" uid="uid://dx4phd6hc4dv1" path="res://assets/sprites/Tiles.png" id="2_nlgqw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
 size = Vector2(38, 7)
@@ -13,7 +13,7 @@ script = ExtResource("1_nlgqw")
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("2_nlgqw")
 region_enabled = true
-region_rect = Rect2(385, 32, 188, 35)
+region_rect = Rect2(320, 96, 188, 35)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=515951228]
 position = Vector2(0, -0.5)
