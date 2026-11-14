@@ -70,11 +70,8 @@ position = Vector2(-958, 140)
 [node name="Unkillable" parent="Level/Enemies" unique_id=1597794433 instance=ExtResource("7_dkf84")]
 position = Vector2(400, -120)
 
-[node name="Unkillable" parent="Level/Enemies/Unkillable" unique_id=2124013438 instance=ExtResource("7_dkf84")]
-position = Vector2(-392, -768)
-
 [node name="Killable2" parent="Level/Enemies" unique_id=70659 instance=ExtResource("4_djhl7")]
-position = Vector2(-152, -496)
+position = Vector2(-784, -240)
 
 [node name="Killable3" parent="Level/Enemies" unique_id=1588406365 instance=ExtResource("4_djhl7")]
 position = Vector2(-64, 16)
@@ -84,6 +81,9 @@ position = Vector2(1264, -432)
 
 [node name="Killable5" parent="Level/Enemies" unique_id=671796958 instance=ExtResource("4_djhl7")]
 position = Vector2(496, -120)
+
+[node name="Unkillable2" parent="Level/Enemies" unique_id=2124013438 instance=ExtResource("7_dkf84")]
+position = Vector2(8, -880)
 
 [node name="Spring2" parent="Level" unique_id=1743413955 instance=ExtResource("6_576tg")]
 position = Vector2(2412, -509)

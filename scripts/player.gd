@@ -2,8 +2,8 @@ class_name Player
 extends CharacterBody2D
 
 const SPEED = 300.0
-const ACCELERATION = 1400.0      # New: Smoothly increases up to max speed
-const AIR_DRAG = 450.0           # A little bit of low friction so momentum carries across bounces
+const ACCELERATION = 1200.0      # New: Smoothly increases up to max speed
+const AIR_DRAG = 600.0           # A little bit of low friction so momentum carries across bounces
 const JUMP_VELOCITY = -900.0
 const SLAM_BOUNCE_MULT = 1.25
 
@@ -60,7 +60,7 @@ func _physics_process(delta: float) -> void:
 
 	if is_on_wall() and current_state != state.SLAM:
 		print("bounce off")
-		velocity.x = -pre_slide_vx #* 0.8
+		velocity.x = -pre_slide_vx * 0.8
 
 	animate()
 

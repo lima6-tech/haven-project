@@ -69,7 +69,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6vrsj"]
-size = Vector2(64, 40)
+size = Vector2(64, 32)
 
 [node name="Spring" type="Node2D" unique_id=1743413955]
 script = ExtResource("2_f6w1c")
@@ -87,13 +87,14 @@ shape = SubResource("RectangleShape2D_pjw23")
 position = Vector2(0, -29)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 autoplay = "default"
-frame_progress = 0.7988057
+frame_progress = 0.8225132
 speed_scale = 0.45
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=224713814]
 position = Vector2(0, -20)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=553275362]
+position = Vector2(0, 4)
 shape = SubResource("RectangleShape2D_6vrsj")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]

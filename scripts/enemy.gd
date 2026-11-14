@@ -5,7 +5,7 @@ class_name Enemy
 @export var health: int = 3
 @export var recoil = 200
 @export var recoil_timer_length = 0.1
-@export var gem_count: int = 1
+@export var coin_count: int = 1
 
 var coin_scene = preload("res://scenes/coin.tscn")
 
@@ -108,7 +108,7 @@ func die(fling_dir: int):
 
 func spawn_coins():
 	if coin_scene:
-		for i in range(gem_count):
+		for i in range(coin_count):
 			var coin = coin_scene.instantiate() 
 
 			get_parent().call_deferred("add_child", coin)

@@ -2,12 +2,12 @@ extends Enemy
 
 @onready var area_2d: Area2D = $Area2D
 
-var slam_bonus = -1200
+var slam_bonus = -1000
 
 func _init():
 	speed = 80.0
 	health = 3
-	gem_count = 1
+	coin_count = 1
 
 func handle_behavior(_delta):
 	if is_on_wall() or ray_cast.is_colliding():
