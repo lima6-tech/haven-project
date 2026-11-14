@@ -30,6 +30,10 @@ region = Rect2(64, 128, 64, 64)
 atlas = ExtResource("2_6vrsj")
 region = Rect2(0, 0, 64, 64)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqx6w"]
+atlas = ExtResource("2_6vrsj")
+region = Rect2(64, 64, 64, 64)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
 animations = [{
 "frames": [{
@@ -55,6 +59,9 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_6vrsj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yqx6w")
 }],
 "loop": 1,
 "name": &"default",
@@ -76,9 +83,7 @@ shape = SubResource("RectangleShape2D_pjw23")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1471166315]
 position = Vector2(0, -29)
 sprite_frames = SubResource("SpriteFrames_6fjch")
-animation = &"bounce"
 autoplay = "default"
-frame = 4
-frame_progress = 1.0
+speed_scale = 0.45
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
