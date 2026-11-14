@@ -15,10 +15,15 @@ func _process(delta: float) -> void:
 	pass
 
 func updateHealth(health: int) -> void:
-	
-	heart_1.play("full")
-	heart_2.play("full")
-	heart_3.play("full")
-		 
-
-	
+	if health >= 1: 
+		heart_1.play("full") 
+	else:
+		heart_1.play("empty") 
+	if health >= 2:
+		heart_2.play("full") 
+	else:
+		heart_2.play("empty") 
+	if health >= 3: 
+		heart_3.play("full")
+	else:
+		heart_3.play("empty") 
