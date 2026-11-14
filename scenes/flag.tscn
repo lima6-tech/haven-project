@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bg444vsseweyw"]
+
+[ext_resource type="Script" uid="uid://3im03jpia4ta" path="res://scripts/flag.gd" id="1_32e5v"]
+[ext_resource type="Texture2D" uid="uid://grtn8liknf4h" path="res://assets/sprites/fruit.png" id="1_76ss4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32e5v"]
+atlas = ExtResource("1_76ss4")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q38m2"]
+atlas = ExtResource("1_76ss4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjkec"]
+atlas = ExtResource("1_76ss4")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jkyk4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32e5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q38m2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjkec")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
+size = Vector2(17, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n6pvg"]
+size = Vector2(15, 8)
+
+[node name="Flag" type="Node2D" unique_id=1901133592]
+script = ExtResource("1_32e5v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1542347747]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_jkyk4")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=929225934]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=386538799]
+position = Vector2(-0.5, -5.5)
+shape = SubResource("RectangleShape2D_pjw23")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117576651]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_n6pvg")
