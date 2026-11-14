@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b21hjeawacwst"
-path="res://.godot/imported/Haven_Misc_(16x32).png-fccf2cf875a8a2cbc7ffd31f8678445a.ctex"
+uid="uid://6q43ng1fea1w"
+path="res://.godot/imported/Haven_Misc_(16x32) (1).png-d5bcfd744ae5b268a7074efd8183bb09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Haven_Misc_(16x32).png"
-dest_files=["res://.godot/imported/Haven_Misc_(16x32).png-fccf2cf875a8a2cbc7ffd31f8678445a.ctex"]
+source_file="res://assets/sprites/Haven_Misc_(16x32) (1).png"
+dest_files=["res://.godot/imported/Haven_Misc_(16x32) (1).png-d5bcfd744ae5b268a7074efd8183bb09.ctex"]
 
 [params]
 

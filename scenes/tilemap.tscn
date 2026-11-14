@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bth5i35laf2us" path="res://assets/sprites/world_tileset.png" id="1_55lsm"]
 [ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="2_38yc0"]
+[ext_resource type="Texture2D" uid="uid://6q43ng1fea1w" path="res://assets/sprites/Haven_Misc_(16x32) (1).png" id="3_fofut"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_38yc0"]
 texture = ExtResource("1_55lsm")
@@ -255,6 +256,21 @@ texture = ExtResource("1_55lsm")
 resource_name = "breakable"
 scenes/1/scene = ExtResource("2_38yc0")
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i8yab"]
+texture = ExtResource("3_fofut")
+texture_region_size = Vector2i(64, 64)
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+4:1/0 = 0
+4:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+6:2/0 = 0
+0:0/size_in_atlas = Vector2i(3, 3)
+0:0/0 = 0
+
 [sub_resource type="TileSet" id="TileSet_xrivr"]
 physics_layer_0/collision_layer = 1
 physics_layer_0/collision_mask = 0
@@ -262,6 +278,7 @@ physics_layer_1/collision_layer = 4
 physics_layer_1/collision_mask = 0
 sources/0 = SubResource("TileSetAtlasSource_38yc0")
 sources/1 = SubResource("TileSetScenesCollectionSource_fofut")
+sources/8 = SubResource("TileSetAtlasSource_i8yab")
 
 [node name="TileMapLayer" type="TileMapLayer" unique_id=1604808844]
 tile_set = SubResource("TileSet_xrivr")
