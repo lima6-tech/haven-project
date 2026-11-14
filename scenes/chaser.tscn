@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://xn1k0gwmng7s"]
 
-[ext_resource type="Script" uid="uid://d3exwtgpups45" path="res://scripts/enemy.gd" id="1_md0e3"]
+[ext_resource type="Script" uid="uid://d3exwtgpups45" path="res://scripts/chaser.gd" id="1_md0e3"]
 [ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="2_4ra3w"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5uy6h"]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://jtnqti3wwbrn"]
+
+[ext_resource type="Script" uid="uid://xlc0axb73v32" path="res://scripts/bouncer.gd" id="1_38d00"]
+[ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="2_f4kas"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mswo1"]
+size = Vector2(32, 32)
+
+[node name="Bouncer" type="CharacterBody2D" unique_id=707678474]
+script = ExtResource("1_38d00")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2006540475]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_f4kas")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1359260372]
+shape = SubResource("RectangleShape2D_mswo1")
