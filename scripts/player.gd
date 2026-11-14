@@ -92,16 +92,9 @@ func _on_hit(body: Node2D) -> void:
 
 func take_damage() -> void:
 	health -= 1
-	
-	#var container = get_tree().root.find_child("HeartsContainer", true, false)
-	#if not container: return
-	#for i in range(container.get_child_count()):
-		#var heart = container.get_child(i)
-		#heart.visible = i < max_health
-		#heart.region_rect = full_heart_rect if i < current_health else empty_heart_rect
-	
 
-	
+	#Hud.updateHealth(health)
+
 	if health <= 0:
 		die()
 		
