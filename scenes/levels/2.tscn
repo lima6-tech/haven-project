@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/killzone.tscn" id="6_fnalb"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/killable.tscn" id="6_souht"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="8_wk5vn"]
+[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="9_kt1qv"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sipdq"]
 distance = 2.0
@@ -60,3 +61,8 @@ position = Vector2(2061, -229)
 
 [node name="Coin2" parent="." unique_id=415535310 instance=ExtResource("8_wk5vn")]
 position = Vector2(2969, -1017)
+
+[node name="Platform" parent="." unique_id=1851938602 instance=ExtResource("9_kt1qv")]
+position = Vector2(1100, -400)
+pointA = 900.0
+pointB = 1500.0

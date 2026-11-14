@@ -2,7 +2,7 @@ extends Node2D
 
 @onready var area_2d: Area2D = $Area2D
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
-@export var spring_velocity = -1600
+@export var spring_velocity = -1200
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is Player:
