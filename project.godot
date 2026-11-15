@@ -27,6 +27,7 @@ Audio="*uid://bd5scpngrwiem"
 Hud="*uid://csauen1cdw4dh"
 Parallax2d="*uid://b1iemxran7rih"
 Fade="*uid://c7od8s4n5gw0e"
+PauseMenu="*uid://dulo0ngvlnmey"
 
 [display]
 
@@ -37,6 +38,7 @@ window/stretch/mode="canvas_items"
 [global_group]
 
 player=""
+pause=""
 
 [input]
 

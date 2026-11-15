@@ -1,27 +1,27 @@
 extends CanvasLayer
 
-@onready var heart_1: AnimatedSprite2D = $Heart1
-@onready var heart_2: AnimatedSprite2D = $Heart2
-@onready var heart_3: AnimatedSprite2D = $Heart3
+@onready var heart_nodes: Array[AnimatedSprite2D] = [
+	$Heart1,
+	$Heart2,
+	$Heart3,
+	$Heart4,
+	$Heart5
+]
 
-@onready var label: Label = $Label
-
-var current_health = 3
-
-func updateHealth(health: int) -> void:
-
-	if health >= 1: 
-		heart_1.play("full") 
-	else:
-		heart_1.play("empty") 
-	if health >= 2:
-		heart_2.play("full") 
-	else:
-		heart_2.play("empty") 
-	if health >= 3: 
-		heart_3.play("full")
-	else:
-		heart_3.play("empty") 
+func _ready() -> void:
+	$Label.text = str(Global.coins)
+	update_hearts()
 
 func updateCoins() -> void:
-	label.text = str(Global.coins) + "/" + str(Global.total_coins)
+	$Label.text = str(Global.coins)
+
+func update_hearts() -> void:
+	for i in range(heart_nodes.size()):
+		if i < Global.max_hearts:
+			heart_nodes[i].visible = true
+			if i < Global.hearts:
+				heart_nodes[i].play("full")
+			else:
+				heart_nodes[i].play("empty")
+		else:
+			heart_nodes[i].visible = false

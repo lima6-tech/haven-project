@@ -10,7 +10,6 @@ const SLAM_BOUNCE_MULT = 1.25
 const SLAM_VELOCITY = 1200
 const GRAVITY = 1800
 
-var health = 3
 var healthchange = 0
 
 enum state { JUMP, FALL, SLAM, DEAD }
@@ -23,8 +22,8 @@ enum state { JUMP, FALL, SLAM, DEAD }
 @onready var hurtsfx: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 func _ready() -> void:
-	health = Global.max_health
-	Hud.updateHealth(health)
+	Global.hearts = Global.max_hearts
+	Hud.update_hearts()
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
@@ -113,19 +112,21 @@ func _on_hit(body: Node2D) -> void:
 	take_damage()
 
 func gain_health() -> void:
-	health += 1
+	Global.hearts  = min(Global.hearts + 1, Global.max_hearts)
 	healthchange = 1
-	Hud.updateHealth(health)
+	Hud.update_hearts()
 
 func take_damage() -> void:
-	health -= 1
+	if current_state == state.DEAD:
+		return
+
+	Global.hearts -= 1
 	healthchange = -1
-	
-	Hud.updateHealth(health)
-	
-	if health <= 0:
-		die()
+	Hud.update_hearts()
 	hurtsfx.play()
+
+	if Global.hearts <= 0:
+		die()
 
 func _on_timer_timeout() -> void:
 	await Fade.play("fade_out")

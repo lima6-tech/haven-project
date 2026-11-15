@@ -59,19 +59,36 @@ position = Vector2(192, 64)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
 
+[node name="Heart4" type="AnimatedSprite2D" parent="." unique_id=834480498]
+position = Vector2(256, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
+[node name="Heart5" type="AnimatedSprite2D" parent="." unique_id=175620742]
+position = Vector2(320, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
 [node name="Label" type="Label" parent="." unique_id=677939086]
-offset_left = 1040.0
-offset_top = 48.0
-offset_right = 1164.0
-offset_bottom = 125.0
-text = "0/10"
+offset_left = 1035.0
+offset_top = 28.0
+offset_right = 1189.0
+offset_bottom = 105.0
+text = "0/100"
 label_settings = SubResource("LabelSettings_6fjch")
 horizontal_alignment = 2
 
 [node name="acorn" type="TextureRect" parent="." unique_id=1811858933]
-offset_left = 976.0
-offset_top = -64.0
-offset_right = 1169.0
-offset_bottom = 64.0
+offset_left = 992.0
+offset_top = -80.0
+offset_right = 1185.0
+offset_bottom = 48.0
 scale = Vector2(1.505, 1.505)
 texture = SubResource("AtlasTexture_047uy")
+
+[node name="Button" type="Button" parent="." unique_id=1693412297 groups=["pause"]]
+offset_left = 1216.0
+offset_top = 664.0
+offset_right = 1271.0
+offset_bottom = 695.0
+text = "Pause"

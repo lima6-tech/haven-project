@@ -10,15 +10,16 @@ func _ready():
 	resume_button.pressed.connect(toggle_pause)
 	update_mute_icon()
 
-	var hud_pause_btn = get_tree().current_scene.find_child("PauseButton", true, false)
+	var hud_pause_btn = get_tree().get_first_node_in_group("pause")
 	if hud_pause_btn:
+		print("connected")
 		hud_pause_btn.pressed.connect(toggle_pause)
 
 func toggle_pause():
 	var new_pause_state = !get_tree().paused
 	get_tree().paused = new_pause_state
 	visible = new_pause_state
-	SFX.play("Click")
+	#SFX.play("Click")
 
 	var music_bus_index = AudioServer.get_bus_index("Music")
 
@@ -28,7 +29,7 @@ func toggle_pause():
 		AudioServer.set_bus_volume_db(music_bus_index, -9.0)
 
 func _on_mute_toggled():
-	SFX.play("Click")
+	#SFX.play("Click")
 	var is_muted = mute_button.button_pressed 
 	AudioServer.set_bus_mute(0, is_muted)
 	
@@ -40,5 +41,5 @@ func update_mute_icon():
 
 func _input(event):
 	if event.is_action_pressed("pause"):
-		SFX.play("Click")
+		#SFX.play("Click")
 		toggle_pause()
