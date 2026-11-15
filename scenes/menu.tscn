@@ -28,13 +28,16 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_mhnvy")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="foreground" type="Control" parent="." unique_id=223553336]
 anchors_preset = 0
-offset_left = -570.0
-offset_top = -408.0
-offset_right = -530.0
-offset_bottom = -368.0
+offset_left = 21.0
+offset_top = 2.0
+offset_right = 61.0
+offset_bottom = 42.0
+scale = Vector2(0.5, 0.5)
 mouse_filter = 2
 
 [node name="daven" type="TextureRect" parent="foreground" unique_id=1604220684]
