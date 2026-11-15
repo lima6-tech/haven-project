@@ -10,19 +10,16 @@ func _ready() -> void:
 func _on_settingsbutton_pressed() -> void:
 	settings_panel.visible = !settings_panel.visible
 
-func _on_easy_button_pressed() -> void:
+func _on_easy_pressed() -> void:
 	Global.set_difficulty(5)
-	Global.max_health = 5
 	settings_panel.visible = false
 
-func _on_medium_button_pressed() -> void:
+func _on_medium_pressed() -> void:
 	Global.set_difficulty(3)
-	Global.max_health = 3
 	settings_panel.visible = false
 
-func _on_hard_button_pressed() -> void:
+func _on_hard_pressed() -> void:
 	Global.set_difficulty(2)
-	Global.max_health = 2
 	settings_panel.visible = false
 
 func _on_playbutton_pressed() -> void:

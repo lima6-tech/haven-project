@@ -99,39 +99,39 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 63.0
-offset_top = 146.0
-offset_right = 383.0
-offset_bottom = 271.0
+offset_left = -642.0
+offset_top = -360.0
+offset_right = 639.0
+offset_bottom = 365.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="easy" type="TextureButton" parent="settingspanel" unique_id=2000953615]
 layout_mode = 0
-offset_left = -469.0
-offset_top = -235.0
-offset_right = -246.5
-offset_bottom = -30.0
+offset_left = 260.0
+offset_top = 313.0
+offset_right = 482.5
+offset_bottom = 518.0
 texture_normal = ExtResource("9_i42df")
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="medium" type="TextureButton" parent="settingspanel" unique_id=1997116324]
 layout_mode = 0
-offset_left = -163.0
-offset_top = -187.0
-offset_right = 59.5
-offset_bottom = -77.0
+offset_left = 566.0
+offset_top = 361.0
+offset_right = 788.5
+offset_bottom = 471.0
 texture_normal = ExtResource("10_7jp70")
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="hard" type="TextureButton" parent="settingspanel" unique_id=319768084]
 layout_mode = 0
-offset_left = 143.0
-offset_top = -187.0
-offset_right = 365.5
-offset_bottom = -77.0
+offset_left = 872.0
+offset_top = 361.0
+offset_right = 1094.5
+offset_bottom = 471.0
 texture_normal = ExtResource("11_mxgkd")
 ignore_texture_size = true
 stretch_mode = 5
