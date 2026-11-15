@@ -60,11 +60,11 @@ sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
 
 [node name="Label" type="Label" parent="." unique_id=677939086]
-offset_left = 1040.0
+offset_left = 1021.0
 offset_top = 48.0
-offset_right = 1164.0
+offset_right = 1175.0
 offset_bottom = 125.0
-text = "0/10"
+text = "0/100"
 label_settings = SubResource("LabelSettings_6fjch")
 horizontal_alignment = 2
 
