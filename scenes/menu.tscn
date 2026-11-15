@@ -7,9 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://ddnevvmyb1ip" path="res://assets/sprites/menu/foreground 1.png" id="3_70i5f"]
 [ext_resource type="Texture2D" uid="uid://b4tuoqlceajtb" path="res://assets/sprites/menu/play click.png" id="3_g3eks"]
 [ext_resource type="Texture2D" uid="uid://bam76gmqmvow3" path="res://assets/sprites/menu/play_hover.png" id="4_v86rl"]
-[ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="6_mj5lg"]
 [ext_resource type="Texture2D" uid="uid://dxlvj4pfgolv6" path="res://assets/sprites/menu/menu_dino.png" id="8_ufwb2"]
-[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="9_6cdou"]
 
 [node name="menu" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -89,14 +87,4 @@ offset_right = 2362.0
 offset_bottom = 1641.0
 texture = ExtResource("8_ufwb2")
 
-[node name="settingsbutton" type="TextureButton" parent="foreground" unique_id=1854042245]
-layout_mode = 0
-offset_left = 1384.0
-offset_top = 1220.0
-offset_right = 1704.0
-offset_bottom = 1345.0
-texture_normal = ExtResource("9_6cdou")
-texture_hover = ExtResource("6_mj5lg")
-
 [connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
-[connection signal="pressed" from="foreground/settingsbutton" to="." method="_on_settingsbutton_pressed"]
