@@ -11,9 +11,10 @@
 [node name="1" type="Node2D" unique_id=408521182]
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uiw71")]
-position = Vector2(-25, -132)
+position = Vector2(2570, -627)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=505269150]
+position = Vector2(0, -22)
 zoom = Vector2(2, 2)
 limit_left = -550
 limit_right = 5120

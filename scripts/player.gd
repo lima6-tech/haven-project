@@ -20,6 +20,7 @@ enum state { JUMP, FALL, SLAM, DEAD }
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var timer = $Timer
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
+@onready var hurtsfx: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 func _ready() -> void:
 	health = Global.max_health
@@ -124,6 +125,7 @@ func take_damage() -> void:
 	
 	if health <= 0:
 		die()
+	hurtsfx.play()
 
 func _on_timer_timeout() -> void:
 	await Fade.play("fade_out")
