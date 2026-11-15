@@ -4,4 +4,5 @@
 
 [resource]
 font = ExtResource("1_biktd")
-font_size = 32
+font_size = 128
+font_color = Color(0, 0, 0, 1)
