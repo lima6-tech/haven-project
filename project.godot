@@ -16,6 +16,10 @@ config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 <<<<<<<Updatedupstreamrun/main_scene="uid://3rb0bp8r5rar"
 
+[audio]
+
+buses/default_bus_layout="uid://cg2y5g6qel0ps"
+
 [autoload]
 
 Global="*uid://cfss2buyum8v6"

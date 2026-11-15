@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="6_mj5lg"]
 [ext_resource type="Texture2D" uid="uid://dxlvj4pfgolv6" path="res://assets/sprites/menu/menu_dino.png" id="8_ufwb2"]
 [ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="9_6cdou"]
+[ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="11_mj5lg"]
 
 [node name="menu" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -97,6 +98,15 @@ offset_right = 1704.0
 offset_bottom = 1345.0
 texture_normal = ExtResource("9_6cdou")
 texture_hover = ExtResource("6_mj5lg")
+
+[node name="Label" type="Label" parent="." unique_id=1791755069]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 368.0
+offset_right = 238.0
+offset_bottom = 407.0
+text = "Please keep me updated on what is happening in the google document"
+label_settings = ExtResource("11_mj5lg")
 
 [connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
 [connection signal="pressed" from="foreground/settingsbutton" to="." method="_on_settingsbutton_pressed"]
