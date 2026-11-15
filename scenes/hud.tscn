@@ -59,6 +59,16 @@ position = Vector2(192, 64)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
 
+[node name="Heart4" type="AnimatedSprite2D" parent="." unique_id=834480498]
+position = Vector2(256, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
+[node name="Heart5" type="AnimatedSprite2D" parent="." unique_id=175620742]
+position = Vector2(320, 64)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+animation = &"full"
+
 [node name="Label" type="Label" parent="." unique_id=677939086]
 offset_left = 1035.0
 offset_top = 28.0
