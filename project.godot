@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Haven_Project"
-run/main_scene="uid://3q8h4l7g2b4w"
+run/main_scene="uid://3rb0bp8r5rar"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 <<<<<<<Updatedupstreamrun/main_scene="uid://3rb0bp8r5rar"

@@ -3,6 +3,45 @@
 [ext_resource type="Script" uid="uid://c02so81656g8k" path="res://scripts/breakable.gd" id="1_xnavs"]
 [ext_resource type="Texture2D" uid="uid://cmodqfajgfwk3" path="res://assets/sprites/Breakable_Blocks.png" id="2_xnavs"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_xnavs"]
+atlas = ExtResource("2_xnavs")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u38ci"]
+atlas = ExtResource("2_xnavs")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwo4r"]
+atlas = ExtResource("2_xnavs")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xnavs")
+}],
+"loop": 1,
+"name": &"break0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u38ci")
+}],
+"loop": 1,
+"name": &"break1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kwo4r")
+}],
+"loop": 1,
+"name": &"break2",
+"speed": 5.0
+}]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
 size = Vector2(64, 64)
 
@@ -12,10 +51,9 @@ size = Vector2(64, 96)
 [node name="breakable" type="StaticBody2D" unique_id=24737470]
 script = ExtResource("1_xnavs")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2000925382]
-texture = ExtResource("2_xnavs")
-region_enabled = true
-region_rect = Rect2(0, 0, 64, 64)
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=417454929]
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"break2"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1156348023]
 shape = SubResource("RectangleShape2D_13qdw")
@@ -28,3 +66,5 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1995362825]
 position = Vector2(0, -21)
 shape = SubResource("RectangleShape2D_xnavs")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -93,13 +93,11 @@ position = Vector2(264, -200)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1394149866]
 scale = Vector2(2, 2)
-zoom = Vector2(2, 2)
 limit_left = 0
 limit_right = 3200
 limit_bottom = 0
 position_smoothing_enabled = true
-drag_horizontal_enabled = true
-drag_vertical_enabled = true
+position_smoothing_speed = 15.0
 
 [node name="Killzone" parent="." unique_id=1035503713 instance=ExtResource("3_x6e36")]
 position = Vector2(79, 52)
