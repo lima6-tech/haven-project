@@ -24,4 +24,4 @@ func updateHealth(health: int) -> void:
 		heart_3.play("empty") 
 
 func updateCoins() -> void:
-	label.text = str(Global.coins)
+	label.text = str(Global.coins) + "/" + str(Global.total_coins)

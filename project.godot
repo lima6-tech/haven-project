@@ -30,8 +30,8 @@ Fade="*uid://c7od8s4n5gw0e"
 
 [display]
 
-window/size/viewport_width=1180
-window/size/viewport_height=820
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 
 [global_group]
