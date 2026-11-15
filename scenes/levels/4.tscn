@@ -5,7 +5,6 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_3fgno"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="4_h6kj7"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="5_gtuic"]
-[ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="6_4hkvw"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_h6kj7"]
 font = ExtResource("3_3fgno")
@@ -31,14 +30,11 @@ drag_vertical_enabled = true
 [node name="Level" type="Node2D" parent="." unique_id=2129397863]
 
 [node name="Label" type="Label" parent="Level" unique_id=1711817328]
-offset_left = 1352.0
-offset_top = -376.0
-offset_right = 1675.0
-offset_bottom = -299.0
-text = "Platform level
-Recommend placing the center of the platform 
-where you want it to change direction - the code
-calculates this point as the point where the edge bounces off"
+offset_left = 1576.0
+offset_top = -426.0
+offset_right = 1899.0
+offset_bottom = -349.0
+text = "Be careful where you land!"
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Label2" type="Label" parent="Level" unique_id=306929015]
@@ -46,8 +42,7 @@ offset_left = 576.0
 offset_top = -376.0
 offset_right = 1256.0
 offset_bottom = -295.0
-text = "Also: super shroom - try slamming on it
-Click on the shroom in editor to play around with strength"
+text = "This is a super shroom. Slam on it to gain great height! "
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Spring" parent="Level" unique_id=1743413955 instance=ExtResource("4_h6kj7")]
@@ -65,6 +60,3 @@ pointB = 1472.0
 position = Vector2(1600, -176)
 pointA = 1472.0
 pointB = 2048.0
-
-[node name="breakable" parent="." unique_id=24737470 instance=ExtResource("6_4hkvw")]
-position = Vector2(928, -160)
