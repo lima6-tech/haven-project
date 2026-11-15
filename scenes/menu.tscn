@@ -72,10 +72,10 @@ expand_mode = 1
 
 [node name="playbutton" type="TextureButton" parent="foreground" unique_id=320027857]
 layout_mode = 0
-offset_left = 1357.0
-offset_top = 900.0
-offset_right = 1677.0
-offset_bottom = 1025.0
+offset_left = 1244.0
+offset_top = 888.0
+offset_right = 1884.0
+offset_bottom = 1138.0
 texture_normal = ExtResource("3_g3eks")
 texture_hover = ExtResource("4_v86rl")
 ignore_texture_size = true
