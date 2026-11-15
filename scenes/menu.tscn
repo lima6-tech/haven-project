@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://csormafq3kweu"]
 
+[ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu.gd" id="1_70i5f"]
 [ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/menu/menu_backdrop.png" id="1_mhnvy"]
 [ext_resource type="Texture2D" uid="uid://bmgecmxjclx0f" path="res://assets/sprites/menu/menu_title.png" id="2_4ytvr"]
 [ext_resource type="Texture2D" uid="uid://dfnmro03bdu4h" path="res://assets/sprites/menu/menu_daven.png" id="2_i6lef"]
@@ -17,20 +18,26 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_70i5f")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=40155378]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_mhnvy")
 
 [node name="foreground" type="Control" parent="." unique_id=223553336]
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = -570.0
+offset_top = -408.0
+offset_right = -530.0
+offset_bottom = -368.0
 mouse_filter = 2
 
-[node name="TextureRect" type="TextureRect" parent="foreground" unique_id=1604220684]
+[node name="daven" type="TextureRect" parent="foreground" unique_id=1604220684]
 layout_mode = 0
 offset_left = 160.0
 offset_top = 357.0
@@ -39,7 +46,7 @@ offset_bottom = 1357.0
 texture = ExtResource("2_i6lef")
 expand_mode = 1
 
-[node name="TextureRect2" type="TextureRect" parent="foreground" unique_id=314612092]
+[node name="foreground" type="TextureRect" parent="foreground" unique_id=314612092]
 layout_mode = 0
 offset_left = 637.0
 offset_top = 1253.0
@@ -48,7 +55,7 @@ offset_bottom = 1641.125
 texture = ExtResource("3_70i5f")
 expand_mode = 1
 
-[node name="TextureRect3" type="TextureRect" parent="foreground" unique_id=1139431115]
+[node name="title" type="TextureRect" parent="foreground" unique_id=1139431115]
 layout_mode = 0
 offset_left = 1007.0
 offset_top = 154.0
@@ -57,18 +64,17 @@ offset_bottom = 888.0
 texture = ExtResource("2_4ytvr")
 expand_mode = 1
 
-[node name="TextureButton" type="TextureButton" parent="foreground" unique_id=320027857]
+[node name="playbutton" type="TextureButton" parent="foreground" unique_id=320027857]
 layout_mode = 0
 offset_left = 1357.0
 offset_top = 900.0
-offset_right = 3917.0
-offset_bottom = 900.0
+offset_right = 1677.0
+offset_bottom = 1025.0
 texture_normal = ExtResource("3_g3eks")
-texture_pressed = ExtResource("6_mj5lg")
 texture_hover = ExtResource("4_v86rl")
 ignore_texture_size = true
 
-[node name="TextureRect4" type="TextureRect" parent="foreground" unique_id=1171003394]
+[node name="dino" type="TextureRect" parent="foreground" unique_id=1171003394]
 layout_mode = 0
 offset_left = 1573.0
 offset_top = 1032.0
@@ -76,10 +82,14 @@ offset_right = 2362.0
 offset_bottom = 1641.0
 texture = ExtResource("8_ufwb2")
 
-[node name="TextureButton2" type="TextureButton" parent="foreground" unique_id=1854042245]
+[node name="settingsbutton" type="TextureButton" parent="foreground" unique_id=1854042245]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 1384.0
+offset_top = 1220.0
+offset_right = 1704.0
+offset_bottom = 1345.0
 texture_normal = ExtResource("9_6cdou")
-texture_pressed = ExtResource("6_mj5lg")
 texture_hover = ExtResource("6_mj5lg")
+
+[connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
+[connection signal="pressed" from="foreground/settingsbutton" to="." method="_on_settingsbutton_pressed"]
