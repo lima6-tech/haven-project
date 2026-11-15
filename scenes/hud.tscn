@@ -70,17 +70,18 @@ sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
 
 [node name="Label" type="Label" parent="." unique_id=677939086]
-offset_left = 905.0
-offset_top = 42.0
-offset_right = 990.0
-offset_bottom = 119.0
-text = "0"
+offset_left = 1021.0
+offset_top = 48.0
+offset_right = 1175.0
+offset_bottom = 125.0
+text = "0/100"
 label_settings = SubResource("LabelSettings_6fjch")
+horizontal_alignment = 2
 
 [node name="acorn" type="TextureRect" parent="." unique_id=1811858933]
-offset_left = 787.0
-offset_top = -71.0
-offset_right = 980.0
-offset_bottom = 57.0
+offset_left = 976.0
+offset_top = -64.0
+offset_right = 1169.0
+offset_bottom = 64.0
 scale = Vector2(1.505, 1.505)
 texture = SubResource("AtlasTexture_047uy")

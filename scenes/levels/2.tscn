@@ -4,15 +4,11 @@
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ql3nd"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/enemies/killzone.tscn" id="3_x6e36"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/enemies/killable.tscn" id="4_djhl7"]
+[ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="5_kt1qv"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="6_576tg"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="6_ijh0y"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/enemies/unkillable.tscn" id="7_dkf84"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="8_g3chb"]
-[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="8_x6e36"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_djhl7"]
-font = ExtResource("8_x6e36")
-font_size = 32
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
 distance = 2.0
@@ -51,7 +47,7 @@ offset_top = -192.0
 offset_right = -741.0
 offset_bottom = -115.0
 text = "Watch out for those slimes!"
-label_settings = SubResource("LabelSettings_djhl7")
+label_settings = ExtResource("5_kt1qv")
 
 [node name="Label2" type="Label" parent="Level/Label" unique_id=990812118]
 offset_left = -393.0
@@ -59,7 +55,7 @@ offset_top = -299.0
 offset_right = -70.0
 offset_bottom = -222.0
 text = "Try slaming down on them!s"
-label_settings = SubResource("LabelSettings_djhl7")
+label_settings = ExtResource("5_kt1qv")
 
 [node name="Label2" type="Label" parent="Level/Label/Label2" unique_id=1403418041]
 layout_mode = 0
@@ -68,7 +64,7 @@ offset_top = -83.0
 offset_right = 956.0
 offset_bottom = -6.0
 text = "you can't kill this one!"
-label_settings = SubResource("LabelSettings_djhl7")
+label_settings = ExtResource("5_kt1qv")
 
 [node name="Enemies" type="Node2D" parent="Level" unique_id=1253113951]
 position = Vector2(1068, -85)

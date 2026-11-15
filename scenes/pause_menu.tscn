@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dulo0ngvlnmey"]
+
+[ext_resource type="Script" uid="uid://dmacqfaxnfdfm" path="res://scripts/pause_menu.gd" id="1_n87rw"]
+[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_myx47"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kukqi"]
+font = ExtResource("2_myx47")
+font_size = 128
+font_color = Color(0, 0, 0, 1)
+
+[node name="Pause_Menu" type="CanvasLayer" unique_id=1522327285]
+process_mode = 3
+script = ExtResource("1_n87rw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1933104910]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = 120.0
+offset_right = -148.0
+offset_bottom = -179.2243
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1, 0.9985104)
+color = Color(1, 1, 1, 0.78431374)
+
+[node name="Label" type="Label" parent="." unique_id=1589045271]
+offset_left = 424.0
+offset_top = 152.0
+offset_right = 808.0
+offset_bottom = 463.0
+theme_override_font_sizes/font_size = 64
+text = "Paused
+"
+label_settings = SubResource("LabelSettings_kukqi")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mute" type="TextureButton" parent="." unique_id=614858946]
+offset_left = 752.0
+offset_top = 400.0
+offset_right = 792.0
+offset_bottom = 440.00003
+scale = Vector2(5, 5)
+toggle_mode = true
+
+[node name="Resume" type="TextureButton" parent="." unique_id=19128141]
+offset_left = 432.0
+offset_top = 391.99997
+offset_right = 482.0
+offset_bottom = 431.99997
+scale = Vector2(5, 5)
