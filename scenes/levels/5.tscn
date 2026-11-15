@@ -40,7 +40,7 @@ text = "HELLO, I can work on the project right now what do you want me to do?
 
 Wait, why aren't you guys doing the audio + pause screen + menu
 
-Jason: you should know how to do the pause menu, copy from our old project"
+I did the pause menu"
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Platforms" type="Node2D" parent="Level" unique_id=1730148754]
