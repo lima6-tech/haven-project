@@ -41,11 +41,14 @@ calculates this point as the point where the edge bounces off"
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Label2" type="Label" parent="Level" unique_id=306929015]
-offset_left = 376.0
-offset_top = -376.0
-offset_right = 1224.0
-offset_bottom = -295.0
-text = "HELLO, I can work on the project right now what do you want me to do?"
+offset_left = 85.0
+offset_top = -840.0
+offset_right = 933.0
+offset_bottom = -675.0
+text = "HELLO, I can work on the project right now what do you want me to do?
+
+hiii ur dedicated 
+nothing much!! just make levels with me lol"
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Platforms" type="Node2D" parent="Level" unique_id=1730148754]
