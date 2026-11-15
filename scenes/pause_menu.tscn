@@ -2,10 +2,17 @@
 
 [ext_resource type="Script" uid="uid://dmacqfaxnfdfm" path="res://scripts/pause_menu.gd" id="1_n87rw"]
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_myx47"]
+[ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="3_5d2l8"]
+[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="4_7l7mv"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kukqi"]
 font = ExtResource("2_myx47")
 font_size = 128
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5d2l8"]
+font = ExtResource("2_myx47")
+font_size = 64
 font_color = Color(0, 0, 0, 1)
 
 [node name="Pause_Menu" type="CanvasLayer" unique_id=1522327285]
@@ -16,10 +23,7 @@ script = ExtResource("1_n87rw")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 128.0
-offset_top = 120.0
-offset_right = -148.0
-offset_bottom = -179.2243
+offset_bottom = 1.0740967
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1, 0.9985104)
@@ -42,12 +46,37 @@ offset_left = 752.0
 offset_top = 400.0
 offset_right = 792.0
 offset_bottom = 440.00003
-scale = Vector2(5, 5)
 toggle_mode = true
+texture_normal = ExtResource("3_5d2l8")
 
 [node name="Resume" type="TextureButton" parent="." unique_id=19128141]
 offset_left = 432.0
 offset_top = 391.99997
-offset_right = 482.0
-offset_bottom = 431.99997
-scale = Vector2(5, 5)
+offset_right = 752.0
+offset_bottom = 517.0
+texture_normal = ExtResource("4_7l7mv")
+
+[node name="Label2" type="Label" parent="." unique_id=1111224374]
+offset_left = 408.0
+offset_top = 336.0
+offset_right = 792.0
+offset_bottom = 647.0
+theme_override_font_sizes/font_size = 64
+text = "Resume
+"
+label_settings = SubResource("LabelSettings_5d2l8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Label2" unique_id=1124687973]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 8.0
+offset_right = 600.0
+offset_bottom = 319.0
+theme_override_font_sizes/font_size = 64
+text = "Mute
+"
+label_settings = SubResource("LabelSettings_5d2l8")
+horizontal_alignment = 1
+vertical_alignment = 1
