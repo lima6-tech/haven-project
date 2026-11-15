@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://dvhd1b38iw7k8"]
+[gd_scene format=4 uid="uid://3rb0bp8r5rar"]
 
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_ijh0y"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ql3nd"]
@@ -54,7 +54,7 @@ offset_left = -393.0
 offset_top = -299.0
 offset_right = -70.0
 offset_bottom = -222.0
-text = "Try slaming down on them!s"
+text = "Try slaming down on them!"
 label_settings = ExtResource("5_kt1qv")
 
 [node name="Label2" type="Label" parent="Level/Label/Label2" unique_id=1403418041]
