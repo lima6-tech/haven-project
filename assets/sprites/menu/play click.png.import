@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dalcyh2c4rk8w"
-path="res://.godot/imported/Backdrop.png-b1e0e1d45cc2aea3cc8f1b35dff51aaf.ctex"
+uid="uid://b4tuoqlceajtb"
+path="res://.godot/imported/play click.png-2c893d91afa5dfde343263e9fa865a18.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Backdrop.png"
-dest_files=["res://.godot/imported/Backdrop.png-b1e0e1d45cc2aea3cc8f1b35dff51aaf.ctex"]
+source_file="res://assets/sprites/menu/play click.png"
+dest_files=["res://.godot/imported/play click.png-2c893d91afa5dfde343263e9fa865a18.ctex"]
 
 [params]
 
