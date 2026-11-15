@@ -3,7 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_klc73"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ljm8n"]
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_p5xfs"]
-[ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="4_csx81"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="5_3nc6l"]
 [ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="6_rvt76"]
 
@@ -42,17 +41,12 @@ calculates this point as the point where the edge bounces off"
 label_settings = SubResource("LabelSettings_h6kj7")
 
 [node name="Label2" type="Label" parent="Level" unique_id=306929015]
-offset_left = 576.0
+offset_left = 376.0
 offset_top = -376.0
-offset_right = 1256.0
+offset_right = 1224.0
 offset_bottom = -295.0
-text = "Also: super shroom - try slamming on it
-Click on the shroom in editor to play around with strength"
+text = "HELLO, I can work on the project right now what do you want me to do?"
 label_settings = SubResource("LabelSettings_h6kj7")
-
-[node name="Spring" parent="Level" unique_id=1743413955 instance=ExtResource("4_csx81")]
-position = Vector2(704, -192)
-spring_velocity = -2400
 
 [node name="Platforms" type="Node2D" parent="Level" unique_id=1730148754]
 

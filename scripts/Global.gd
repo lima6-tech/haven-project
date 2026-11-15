@@ -1,6 +1,5 @@
 extends Node
 
-
 var level = 1 
 var max_health = 3
 var coins = 0
