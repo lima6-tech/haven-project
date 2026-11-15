@@ -1,6 +1,6 @@
 extends Control
 
-@onready var settings_panel: PanelContainer = $settingspanel
+@onready var settings_panel: Panel = $settingspanel
 
 func _ready() -> void:
 	Hud.visible = false

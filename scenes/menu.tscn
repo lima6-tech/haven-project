@@ -10,6 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="6_mj5lg"]
 [ext_resource type="Texture2D" uid="uid://dxlvj4pfgolv6" path="res://assets/sprites/menu/menu_dino.png" id="8_ufwb2"]
 [ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="9_6cdou"]
+[ext_resource type="Texture2D" uid="uid://1hfafradmrdk" path="res://assets/sprites/menu/easy.png" id="9_i42df"]
+[ext_resource type="Texture2D" uid="uid://dr3bvv41yycip" path="res://assets/sprites/menu/standard.png" id="10_7jp70"]
+[ext_resource type="Texture2D" uid="uid://b7yfvnww8bwwh" path="res://assets/sprites/menu/hard.png" id="11_mxgkd"]
 
 [node name="menu" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -89,7 +92,7 @@ offset_right = 2515.0
 offset_bottom = 1437.0
 texture = ExtResource("8_ufwb2")
 
-[node name="settingspanel" type="PanelContainer" parent="." unique_id=1087330321]
+[node name="settingspanel" type="Panel" parent="." unique_id=1790027454]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -103,32 +106,47 @@ offset_bottom = 271.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="settingspanel" unique_id=139122255]
-layout_mode = 2
+[node name="easy" type="TextureButton" parent="settingspanel" unique_id=2000953615]
+layout_mode = 0
+offset_left = -469.0
+offset_top = -235.0
+offset_right = -246.5
+offset_bottom = -30.0
+texture_normal = ExtResource("9_i42df")
+ignore_texture_size = true
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="settingspanel/VBoxContainer" unique_id=234733953]
-layout_mode = 2
+[node name="medium" type="TextureButton" parent="settingspanel" unique_id=1997116324]
+layout_mode = 0
+offset_left = -163.0
+offset_top = -187.0
+offset_right = 59.5
+offset_bottom = -77.0
+texture_normal = ExtResource("10_7jp70")
+ignore_texture_size = true
+stretch_mode = 5
 
-[node name="easy" type="TextureButton" parent="settingspanel/VBoxContainer" unique_id=2000953615]
-layout_mode = 2
-
-[node name="medium" type="TextureButton" parent="settingspanel/VBoxContainer" unique_id=1997116324]
-layout_mode = 2
-
-[node name="hard" type="TextureButton" parent="settingspanel/VBoxContainer" unique_id=319768084]
-layout_mode = 2
+[node name="hard" type="TextureButton" parent="settingspanel" unique_id=319768084]
+layout_mode = 0
+offset_left = 143.0
+offset_top = -187.0
+offset_right = 365.5
+offset_bottom = -77.0
+texture_normal = ExtResource("11_mxgkd")
+ignore_texture_size = true
+stretch_mode = 5
 
 [node name="settingsbutton" type="TextureButton" parent="." unique_id=155112520]
 layout_mode = 0
-offset_left = 430.0
-offset_top = 347.5
-offset_right = 750.0
-offset_bottom = 472.5
+offset_left = 880.0
+offset_top = 189.0
+offset_right = 1200.0
+offset_bottom = 314.0
 texture_normal = ExtResource("9_6cdou")
 texture_hover = ExtResource("6_mj5lg")
 
 [connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
-[connection signal="pressed" from="settingspanel/VBoxContainer/easy" to="." method="_on_easy_pressed"]
-[connection signal="pressed" from="settingspanel/VBoxContainer/medium" to="." method="_on_medium_pressed"]
-[connection signal="pressed" from="settingspanel/VBoxContainer/hard" to="." method="_on_hard_pressed"]
+[connection signal="pressed" from="settingspanel/easy" to="." method="_on_easy_pressed"]
+[connection signal="pressed" from="settingspanel/medium" to="." method="_on_medium_pressed"]
+[connection signal="pressed" from="settingspanel/hard" to="." method="_on_hard_pressed"]
 [connection signal="pressed" from="settingsbutton" to="." method="_on_settingsbutton_pressed"]
