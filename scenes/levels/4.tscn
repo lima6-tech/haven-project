@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_3fgno"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="4_h6kj7"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="5_gtuic"]
+[ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="6_4hkvw"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_h6kj7"]
 font = ExtResource("3_3fgno")
@@ -64,3 +65,6 @@ pointB = 1472.0
 position = Vector2(1600, -176)
 pointA = 1472.0
 pointB = 2048.0
+
+[node name="breakable" parent="." unique_id=24737470 instance=ExtResource("6_4hkvw")]
+position = Vector2(928, -160)
