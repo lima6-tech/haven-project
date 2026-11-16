@@ -1,7 +1,7 @@
 extends Node
 
 var sounds: Dictionary = {
-	#"popup": preload("res://assets/sounds/popup.wav"),
+	"hurt": preload("res://assets/sounds/hurt.wav"),
 	#"click": preload("res://assets/sounds/click.wav"),
 	#"score": preload("res://assets/sounds/score.wav"),
 	#"success": preload("res://assets/sounds/success.wav"),

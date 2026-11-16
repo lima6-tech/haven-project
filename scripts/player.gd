@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 const ACCELERATION = 1200.0      # New: Smoothly increases up to max speed
+
 const AIR_DRAG = 600.0           # A little bit of low friction so momentum carries across bounces
 const JUMP_VELOCITY = -900.0
 const SLAM_BOUNCE_MULT = 1.25
@@ -10,20 +11,19 @@ const SLAM_BOUNCE_MULT = 1.25
 const SLAM_VELOCITY = 1200
 const GRAVITY = 1800
 
-var healthchange = 0
+enum state { JUMP, FALL, SLAM, DEAD, IDLE }
 
-enum state { JUMP, FALL, SLAM, DEAD }
-
-@export var current_state: state = state.JUMP
+@export var current_state: state = state.IDLE
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var timer = $Timer
-@onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
-@onready var hurtsfx: AudioStreamPlayer2D = $AudioStreamPlayer2D
+@onready var collision: CollisionShape2D = $CollisionShape2D
+@onready var arrow: Sprite2D = $Arrow
 
 func _ready() -> void:
 	Global.hearts = Global.max_hearts
 	Hud.update_hearts()
+	animated_sprite.flip_h = true
 
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
@@ -53,13 +53,18 @@ func _physics_process(delta: float) -> void:
 				change_state(state.FALL)
 		state.DEAD:
 			apply_gravity(delta)
+		state.IDLE:
+			if Input.is_action_just_pressed("press_down"):
+				change_state(state.JUMP)
+			
+			apply_gravity(delta)
 
 	# Save horizontal speed before colliding so we can bounce off walls
 	var pre_slide_vx := velocity.x
+
 	move_and_slide()
 
 	if is_on_wall() and current_state != state.SLAM:
-		print("bounce off")
 		velocity.x = -pre_slide_vx * 0.8
 
 	animate()
@@ -107,13 +112,19 @@ func animate() -> void:
 			animated_sprite.play("slam")
 		state.DEAD:
 			animated_sprite.play("die")
+		state.IDLE:
+			animated_sprite.play("idle")
+	
+	if current_state == state.IDLE:
+		arrow.visible = true
+	else:
+		arrow.visible = false
 
 func _on_hit(body: Node2D) -> void:
 	take_damage()
 
 func gain_health() -> void:
 	Global.hearts  = min(Global.hearts + 1, Global.max_hearts)
-	healthchange = 1
 	Hud.update_hearts()
 
 func take_damage() -> void:
@@ -121,9 +132,8 @@ func take_damage() -> void:
 		return
 
 	Global.hearts -= 1
-	healthchange = -1
 	Hud.update_hearts()
-	hurtsfx.play()
+	Audio.play_sfx("hurt")
 
 	if Global.hearts <= 0:
 		die()
@@ -136,6 +146,6 @@ func _on_timer_timeout() -> void:
 
 func die() -> void:
 	change_state(state.DEAD)
-	collision_shape_2d.queue_free()
+	collision.queue_free()
 	Engine.time_scale = 0.5
 	timer.start()
