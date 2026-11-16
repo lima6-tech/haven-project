@@ -7,8 +7,6 @@ class_name Enemy
 @export var recoil_timer_length = 0.1
 @export var coin_count: int = 1
 
-var coin_scene = preload("res://scenes/coin.tscn")
-
 var direction = 1
 var is_dead = false
 var gravity = 900.0
@@ -101,19 +99,5 @@ func die(fling_dir: int):
 		animated_sprite.play("dead")
 		animated_sprite.stop()
 
-	spawn_coins()
-
 	if area: area.set_deferred("monitoring", false)
 	if collision: collision.queue_free()
-
-func spawn_coins():
-	if coin_scene:
-		for i in range(coin_count):
-			var coin = coin_scene.instantiate() 
-
-			get_parent().call_deferred("add_child", coin)
-			coin.global_position = global_position
-
-			#if coin is CharacterBody2D:
-				#coin.is_popped = true 
-				#coin.velocity = Vector2(randf_range(-50, 50), randf_range(-10, -50))

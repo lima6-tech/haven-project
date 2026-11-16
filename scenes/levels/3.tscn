@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="5_kt1qv"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/enemies/killzone.tscn" id="6_fnalb"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/enemies/killable.tscn" id="6_souht"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/coin.tscn" id="8_wk5vn"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="8_wk5vn"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="9_kt1qv"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sipdq"]

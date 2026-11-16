@@ -1,31 +1,31 @@
 [gd_scene format=3 uid="uid://bddqne408b2m2"]
 
-[ext_resource type="Script" uid="uid://x6pvceyj33jj" path="res://scripts/coin.gd" id="1_i64fm"]
-[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/Acorn.png" id="2_i64fm"]
-[ext_resource type="AudioStream" uid="uid://dncfdfssrrmo3" path="res://assets/sounds/pickup.wav" id="3_11l1o"]
+[ext_resource type="Script" uid="uid://x6pvceyj33jj" path="res://scripts/coin.gd" id="1_xwt5n"]
+[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/Acorn.png" id="2_3pykw"]
+[ext_resource type="AudioStream" uid="uid://dncfdfssrrmo3" path="res://assets/sounds/pickup.wav" id="3_1cqsa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i64fm"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_11l1o"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d14el"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1ikuy"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(128, 64, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wnlwo"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(64, 64, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jig8b"]
-atlas = ExtResource("2_i64fm")
+atlas = ExtResource("2_3pykw")
 region = Rect2(0, 64, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s5w7y"]
@@ -57,9 +57,9 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_relgi"]
 radius = 32.0
 
-[node name="Coin" type="Area2D" unique_id=1032078497]
+[node name="Acorn" type="Area2D" unique_id=1032078497]
 collision_mask = 2
-script = ExtResource("1_i64fm")
+script = ExtResource("1_xwt5n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2006921980]
 sprite_frames = SubResource("SpriteFrames_s5w7y")
@@ -70,7 +70,7 @@ frame_progress = 0.4320635
 shape = SubResource("CircleShape2D_relgi")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1142647405]
-stream = ExtResource("3_11l1o")
+stream = ExtResource("3_1cqsa")
 volume_db = 1.0
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
