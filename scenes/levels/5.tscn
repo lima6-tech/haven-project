@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="5_3nc6l"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="5_n313d"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="6_ljm8n"]
-[ext_resource type="PackedScene" uid="uid://cieumsmboktf6" path="res://scenes/killable.tscn" id="7_p5xfs"]
+[ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/enemies/killable.tscn" id="7_p5xfs"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/enemies/killzone.tscn" id="8_p5xfs"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_h6kj7"]

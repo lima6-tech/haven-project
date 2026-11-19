@@ -6,6 +6,7 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_cddsv"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="5_cddsv"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="6_sc0rx"]
+[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="7_kpjit"]
 
 [node name="1" type="Node2D" unique_id=408521182]
 
@@ -17,6 +18,15 @@ tile_map_data = PackedByteArray("AAACAP//AgANAAMAAAADAP//AgANAAMAAAAEAP//AgANAAM
 
 [node name="Level" type="Node2D" parent="." unique_id=981236932]
 position = Vector2(64, 0)
+
+[node name="Platform" parent="Level" unique_id=1851938602 node_paths=PackedStringArray("rect") instance=ExtResource("7_kpjit")]
+position = Vector2(920, -624)
+rect = NodePath("ColorRect2")
+
+[node name="ColorRect2" type="ColorRect" parent="Level/Platform" unique_id=1266812765]
+offset_left = -96.0
+offset_right = 384.0
+offset_bottom = 40.0
 
 [node name="Coin" parent="Level" unique_id=1032078497 instance=ExtResource("6_sc0rx")]
 position = Vector2(4744, -1472)
