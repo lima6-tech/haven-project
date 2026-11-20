@@ -22,6 +22,7 @@ enum state { JUMP, FALL, SLAM, DEAD, SLEEP, WIN }
 
 var victory_target: Vector2 = Vector2.ZERO
 var has_landed_win: bool = false
+var win_delay = 2
 
 func _ready() -> void:
 	Global.hearts = Global.max_hearts
@@ -70,6 +71,7 @@ func _physics_process(delta: float) -> void:
 					has_landed_win = true
 					global_position.x = victory_target.x
 					velocity = Vector2.ZERO
+					await get_tree().create_timer(win_delay).timeout
 					Global._finish_level()
 			else:
 				velocity = Vector2.ZERO
@@ -117,9 +119,12 @@ func bounce(multiplier: float = 1.0) -> void:
 	change_state(state.JUMP)
 
 func win_bounce(target_pos: Vector2, launch_vy: float) -> void:
-	if current_state in [state.SLEEP, state.WIN, state.DEAD]: return
+	if current_state in [state.SLEEP, state.WIN, state.DEAD]:
+		return
 
-	var victory_target = target_pos
+	victory_target = target_pos
+	has_landed_win = false
+
 	var dx := target_pos.x - global_position.x
 	var dy := target_pos.y - global_position.y
 
@@ -136,10 +141,11 @@ func win_bounce(target_pos: Vector2, launch_vy: float) -> void:
 	velocity.y = vy
 	velocity.x = dx / flight_time if flight_time > 0.0 else 0.0
 
+	# Matched to your horizontal_movement() convention (flip_h = true faces right)
 	if velocity.x > 0.0:
-		animated_sprite.flip_h = false
-	elif velocity.x < 0.0:
 		animated_sprite.flip_h = true
+	elif velocity.x < 0.0:
+		animated_sprite.flip_h = false
 
 	change_state(state.WIN)
 
