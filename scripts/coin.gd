@@ -9,6 +9,7 @@ func _on_body_entered(body: Node2D) -> void:
 	collision_shape.set_deferred("disabled", true)
 	Global.coins += 1
 	Hud.updateCoins()
+	Fade.play("white_flash")
 	sfxplayer.play()
 
 	await sfxplayer.finished

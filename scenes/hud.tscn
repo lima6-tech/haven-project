@@ -70,6 +70,7 @@ sprite_frames = SubResource("SpriteFrames_6fjch")
 animation = &"full"
 
 [node name="Label" type="Label" parent="." unique_id=677939086]
+visible = false
 offset_left = 1035.0
 offset_top = 28.0
 offset_right = 1189.0
@@ -79,6 +80,7 @@ label_settings = SubResource("LabelSettings_6fjch")
 horizontal_alignment = 2
 
 [node name="acorn" type="TextureRect" parent="." unique_id=1811858933]
+visible = false
 offset_left = 992.0
 offset_top = -80.0
 offset_right = 1185.0
@@ -87,8 +89,8 @@ scale = Vector2(1.505, 1.505)
 texture = SubResource("AtlasTexture_047uy")
 
 [node name="Button" type="Button" parent="." unique_id=1693412297 groups=["pause"]]
-offset_left = 1216.0
-offset_top = 664.0
+offset_left = 1176.0
+offset_top = 16.0
 offset_right = 1271.0
-offset_bottom = 695.0
+offset_bottom = 72.0
 text = "Pause"

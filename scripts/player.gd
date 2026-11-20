@@ -11,14 +11,17 @@ const SLAM_BOUNCE_MULT = 1.25
 const SLAM_VELOCITY = 1200
 const GRAVITY = 1800
 
-enum state { JUMP, FALL, SLAM, DEAD, IDLE }
+enum state { JUMP, FALL, SLAM, DEAD, SLEEP, WIN }
 
-@export var current_state: state = state.IDLE
+@export var current_state: state = state.SLEEP
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var timer = $Timer
 @onready var collision: CollisionShape2D = $CollisionShape2D
 @onready var arrow: Sprite2D = $Arrow
+
+var victory_target: Vector2 = Vector2.ZERO
+var has_landed_win: bool = false
 
 func _ready() -> void:
 	Global.hearts = Global.max_hearts
@@ -53,11 +56,23 @@ func _physics_process(delta: float) -> void:
 				change_state(state.FALL)
 		state.DEAD:
 			apply_gravity(delta)
-		state.IDLE:
+		state.SLEEP:
 			if Input.is_action_just_pressed("press_down"):
 				change_state(state.JUMP)
 			
 			apply_gravity(delta)
+		state.WIN:
+			if not has_landed_win:
+				# Use constant gravity so the calculated arc lands dead-center on the marker
+				velocity.y += GRAVITY * delta
+
+				if velocity.y > 0.0 and is_on_floor():
+					has_landed_win = true
+					global_position.x = victory_target.x
+					velocity = Vector2.ZERO
+					Global._finish_level()
+			else:
+				velocity = Vector2.ZERO
 
 	# Save horizontal speed before colliding so we can bounce off walls
 	var pre_slide_vx := velocity.x
@@ -101,6 +116,33 @@ func bounce(multiplier: float = 1.0) -> void:
 	velocity.y = JUMP_VELOCITY * multiplier
 	change_state(state.JUMP)
 
+func win_bounce(target_pos: Vector2, launch_vy: float) -> void:
+	if current_state in [state.SLEEP, state.WIN, state.DEAD]: return
+
+	var victory_target = target_pos
+	var dx := target_pos.x - global_position.x
+	var dy := target_pos.y - global_position.y
+
+	# Ensure launch_vy is strong enough to arc above the marker even if the marker is higher than the flag
+	var vy := launch_vy
+	if dy < 0.0:
+		var min_vy := -sqrt(2.0 * GRAVITY * (abs(dy) + 48.0))
+		vy = min(vy, min_vy)
+
+	# Solve y = vy*t + 0.5*g*t^2 for total flight time t
+	var discriminant := maxf(0.0, vy * vy + 2.0 * GRAVITY * dy)
+	var flight_time := (-vy + sqrt(discriminant)) / GRAVITY
+
+	velocity.y = vy
+	velocity.x = dx / flight_time if flight_time > 0.0 else 0.0
+
+	if velocity.x > 0.0:
+		animated_sprite.flip_h = false
+	elif velocity.x < 0.0:
+		animated_sprite.flip_h = true
+
+	change_state(state.WIN)
+
 func animate() -> void:
 	match current_state:
 		state.JUMP:
@@ -112,16 +154,18 @@ func animate() -> void:
 			animated_sprite.play("slam")
 		state.DEAD:
 			animated_sprite.play("die")
-		state.IDLE:
+		state.SLEEP:
+			animated_sprite.play("idle")
+		state.WIN:
 			animated_sprite.play("idle")
 	
-	if current_state == state.IDLE:
+	if current_state == state.SLEEP:
 		arrow.visible = true
 	else:
 		arrow.visible = false
 
 func _on_hit(body: Node2D) -> void:
-	take_damage()
+	die()
 
 func gain_health() -> void:
 	Global.hearts  = min(Global.hearts + 1, Global.max_hearts)
