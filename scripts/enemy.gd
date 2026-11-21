@@ -23,6 +23,10 @@ var death_fling_h = 150.0
 @onready var area: Area2D = $Area2D
 @onready var collision: CollisionShape2D = $CollisionShape2D
 
+@export var turn_at_ledges: bool = true
+@onready var floor_raycast: RayCast2D = $FloorCast
+@onready var cast_offset_x: float = abs(floor_raycast.position.x)
+
 signal monster_died
 
 func _physics_process(delta: float):
@@ -54,6 +58,9 @@ func _perform_flip():
 		ray_cast.position.x = abs(ray_cast.position.x) * direction
 		if ray_cast.target_position.x != 0:
 			ray_cast.target_position.x = abs(ray_cast.target_position.x) * direction
+
+	floor_raycast.position.x = cast_offset_x * direction
+	floor_raycast.force_raycast_update()
 
 	position.x += direction * 2.0
 

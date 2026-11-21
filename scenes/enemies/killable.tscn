@@ -74,5 +74,9 @@ position = Vector2(0, -18)
 scale = Vector2(2, 2)
 shape = SubResource("RectangleShape2D_5pu2j")
 
+[node name="FloorCast" type="RayCast2D" parent="." unique_id=1479966245]
+position = Vector2(24, 0)
+target_position = Vector2(0, 8)
+
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
