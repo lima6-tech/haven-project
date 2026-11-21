@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu.gd" id="1_p0wlc"]
 [ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/menu/menu_backdrop.png" id="2_2epne"]
-[ext_resource type="Texture2D" uid="uid://bpcmlbd3r7p4r" path="res://assets/sprites/Level Select/1.png" id="3_2epne"]
+[ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/level_button.tscn" id="3_2epne"]
 
 [node name="Level_select" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -34,11 +34,9 @@ layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1037568339]
+[node name="TextureButton2" parent="." unique_id=1642820629 instance=ExtResource("3_2epne")]
 layout_mode = 0
-offset_left = 16.0
-offset_top = 256.0
-offset_right = 458.0
-offset_bottom = 718.0
-scale = Vector2(0.5, 0.5)
-texture_normal = ExtResource("3_2epne")
+offset_left = 72.0
+offset_top = 80.0
+offset_right = 514.0
+offset_bottom = 542.0
