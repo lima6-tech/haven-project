@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b64ie12pfxouj"]
+
+[ext_resource type="Texture2D" uid="uid://bpcmlbd3r7p4r" path="res://assets/sprites/Level Select/1.png" id="1_i0sit"]
+[ext_resource type="Script" uid="uid://cltbh8cdsom1n" path="res://scripts/level_button.gd" id="2_o8246"]
+
+[node name="TextureButton" type="TextureButton" unique_id=1642820629]
+offset_left = -104.0
+offset_top = -112.0
+offset_right = 338.0
+offset_bottom = 350.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("1_i0sit")
+script = ExtResource("2_o8246")
