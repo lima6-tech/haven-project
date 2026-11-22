@@ -58,7 +58,6 @@ func _process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("press_down"):
 		if typewriter.is_typing:
-			print("typing") 
-			# here add dialogue skipping
+			typewriter.skip_typing()
 		else:
 			display_current_line()
