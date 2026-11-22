@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_myx47"]
 [ext_resource type="Texture2D" uid="uid://h4gyqhmnl6on" path="res://icon.svg" id="3_5d2l8"]
 [ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="4_7l7mv"]
+[ext_resource type="PackedScene" uid="uid://bu380x547kfn3" path="res://scenes/level_select.tscn" id="5_7l7mv"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kukqi"]
 font = ExtResource("2_myx47")
@@ -80,3 +81,13 @@ text = "Mute
 label_settings = SubResource("LabelSettings_5d2l8")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Level_select" parent="." unique_id=1912264662 instance=ExtResource("5_7l7mv")]
+visible = false
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1751179111]
+offset_left = 1051.0
+offset_top = 107.0
+offset_right = 1179.0
+offset_bottom = 235.0
+texture_normal = ExtResource("3_5d2l8")

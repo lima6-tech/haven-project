@@ -1,3 +1,35 @@
+extends TextureButton
+
+@export_group("State Textures")
+@export var locked_texture: Texture2D
+@export var current_texture: Texture2D
+@export var completed_texture: Texture2D
+@export var completed_acorn_texture: Texture2D
+var level_index = 0
+
+func _ready() -> void:
+	update_visuals()
+	
+func update_visuals() -> void:
+	var state := Global.get_button_state(level_index)
+
+	match state:
+		Global.ButtonState.LOCKED:
+			disabled = true
+			texture_normal = locked_texture
+
+		Global.ButtonState.CURRENT:
+			disabled = false
+			texture_normal = current_texture
+
+		Global.ButtonState.COMPLETED:
+			disabled = false
+			texture_normal = completed_texture
+
+		Global.ButtonState.COMPLETED_ACORN:
+			disabled = false
+			texture_normal = completed_acorn_texture
+
 #class_name LevelButton
 #extends TextureButton
 #

@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://bu380x547kfn3"]
 
 [ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu.gd" id="1_p0wlc"]
-[ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/menu/menu_backdrop.png" id="2_2epne"]
 [ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/level_button.tscn" id="3_2epne"]
 
-[node name="Level_select" type="Control" unique_id=1802180330]
+[node name="Level_select" type="Control" unique_id=1052490050]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,28 +12,21 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_p0wlc")
 
-[node name="Button" type="Button" parent="." unique_id=1251534261]
-layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=40155378]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("2_2epne")
-expand_mode = 1
-stretch_mode = 6
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=35615483]
-layout_mode = 0
-offset_right = 1280.0
-offset_bottom = 720.0
-
 [node name="TextureButton2" parent="." unique_id=1642820629 instance=ExtResource("3_2epne")]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 80.0
+offset_right = 514.0
+offset_bottom = 542.0
+
+[node name="TextureButton3" parent="." unique_id=2126269292 instance=ExtResource("3_2epne")]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 80.0
+offset_right = 514.0
+offset_bottom = 542.0
+
+[node name="TextureButton4" parent="." unique_id=1541849675 instance=ExtResource("3_2epne")]
 layout_mode = 0
 offset_left = 72.0
 offset_top = 80.0

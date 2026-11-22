@@ -1,4 +1,4 @@
-extends Control
+extends Panel
 
 @onready var settings_panel: Panel = $settingspanel
 
