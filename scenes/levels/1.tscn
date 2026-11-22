@@ -18,15 +18,15 @@ tile_map_data = PackedByteArray("AAACAP//AgANAAMAAAADAP//AgANAAMAAAAEAP//AgANAAM
 [node name="Level" type="Node2D" parent="." unique_id=981236932]
 position = Vector2(64, 0)
 
-[node name="Marker2D2" type="Marker2D" parent="Level" unique_id=61456136]
-position = Vector2(4064, -1216)
-
 [node name="Coin" parent="Level" unique_id=1032078497 instance=ExtResource("6_sc0rx")]
 position = Vector2(4672, -1728)
 
 [node name="Flag" parent="Level" unique_id=1901133592 node_paths=PackedStringArray("marker_2d") instance=ExtResource("5_cddsv")]
 position = Vector2(4296, -1216)
-marker_2d = NodePath("../Marker2D2")
+marker_2d = NodePath("Marker2D2")
+
+[node name="Marker2D2" type="Marker2D" parent="Level/Flag" unique_id=61456136]
+position = Vector2(-232, 0)
 
 [node name="label" type="Node2D" parent="Level" unique_id=1724658950]
 position = Vector2(359, -136)

@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://b64ie12pfxouj"]
 
-[ext_resource type="Texture2D" uid="uid://bpcmlbd3r7p4r" path="res://assets/sprites/Level Select/1.png" id="1_i0sit"]
 [ext_resource type="Script" uid="uid://cltbh8cdsom1n" path="res://scripts/level_button.gd" id="2_o8246"]
 [ext_resource type="Texture2D" uid="uid://bvteo3pf3fl3j" path="res://assets/sprites/level_select/Select_Closed_Locked.png" id="3_nfgsp"]
 [ext_resource type="Texture2D" uid="uid://qwvliqqt8cts" path="res://assets/sprites/level_select/Select_Open_Next.png" id="4_b0rp6"]
@@ -13,7 +12,7 @@ offset_top = -112.0
 offset_right = 338.0
 offset_bottom = 350.0
 scale = Vector2(0.5, 0.5)
-texture_normal = ExtResource("1_i0sit")
+texture_normal = ExtResource("4_b0rp6")
 script = ExtResource("2_o8246")
 locked_texture = ExtResource("3_nfgsp")
 current_texture = ExtResource("4_b0rp6")

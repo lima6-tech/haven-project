@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://bu380x547kfn3"]
 
-[ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu.gd" id="1_p0wlc"]
+[ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="1_2epne"]
+[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_p0wlc"]
 [ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/level_button.tscn" id="3_2epne"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2epne"]
+font = ExtResource("2_p0wlc")
+font_size = 256
 
 [node name="Level_select" type="Control" unique_id=1052490050]
 layout_mode = 3
@@ -10,25 +15,189 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_p0wlc")
 
-[node name="TextureButton2" parent="." unique_id=1642820629 instance=ExtResource("3_2epne")]
+[node name="Title" type="Label" parent="." unique_id=1290061114]
 layout_mode = 0
-offset_left = 72.0
-offset_top = 80.0
-offset_right = 514.0
-offset_bottom = 542.0
+offset_left = 304.0
+offset_top = 16.0
+offset_right = 921.0
+offset_bottom = 170.0
+text = "Haven forest"
+label_settings = ExtResource("1_2epne")
+horizontal_alignment = 1
 
-[node name="TextureButton3" parent="." unique_id=2126269292 instance=ExtResource("3_2epne")]
-layout_mode = 0
-offset_left = 72.0
-offset_top = 80.0
-offset_right = 514.0
-offset_bottom = 542.0
+[node name="Levels" type="Control" parent="." unique_id=177645345]
+anchors_preset = 0
+offset_left = 248.0
+offset_top = 272.0
+offset_right = 288.0
+offset_bottom = 312.0
 
-[node name="TextureButton4" parent="." unique_id=1541849675 instance=ExtResource("3_2epne")]
+[node name="HBoxContainer" type="HBoxContainer" parent="Levels" unique_id=1484614311]
 layout_mode = 0
-offset_left = 72.0
-offset_top = 80.0
-offset_right = 514.0
-offset_bottom = 542.0
+offset_left = -16.0
+offset_top = -96.0
+offset_right = 2996.0
+offset_bottom = 404.0
+scale = Vector2(0.25, 0.25)
+theme_override_constants/separation = 128
+metadata/_edit_group_ = true
+
+[node name="level_button" parent="Levels/HBoxContainer" unique_id=1642820629 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer/level_button" unique_id=1689930604]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button2" parent="Levels/HBoxContainer" unique_id=436807093 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 1
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer/level_button2" unique_id=502551820]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button3" parent="Levels/HBoxContainer" unique_id=2026780687 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 2
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer/level_button3" unique_id=1166286761]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button4" parent="Levels/HBoxContainer" unique_id=1161342726 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 3
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer/level_button4" unique_id=516790822]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button5" parent="Levels/HBoxContainer" unique_id=403263017 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 4
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer/level_button5" unique_id=1781646445]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Levels" unique_id=435891330]
+layout_mode = 0
+offset_left = -16.0
+offset_top = 72.0
+offset_right = 2996.0
+offset_bottom = 572.0
+scale = Vector2(0.25, 0.25)
+theme_override_constants/separation = 128
+metadata/_edit_group_ = true
+
+[node name="level_button6" parent="Levels/HBoxContainer2" unique_id=1219766516 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 5
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button6" unique_id=723680144]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button7" parent="Levels/HBoxContainer2" unique_id=622096641 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 6
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button7" unique_id=13034471]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button8" parent="Levels/HBoxContainer2" unique_id=1645343112 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 7
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button8" unique_id=1741581203]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button9" parent="Levels/HBoxContainer2" unique_id=604115036 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 8
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button9" unique_id=1064479460]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
+
+[node name="level_button10" parent="Levels/HBoxContainer2" unique_id=893507059 instance=ExtResource("3_2epne")]
+layout_mode = 2
+level_index = 9
+level_scene_path = "uid://3rb0bp8r5rar"
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button10" unique_id=1835267216]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 285.0
+offset_bottom = 468.0
+text = "1"
+label_settings = SubResource("LabelSettings_2epne")
