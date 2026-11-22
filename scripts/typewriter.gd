@@ -16,13 +16,6 @@ var single_beep_player: AudioStreamPlayer
 
 var voice_pool: Array[AudioStream] = [
 	#preload("res://assets/sounds/Voice/Voice1.wav"),
-	#preload("res://assets/sounds/Voice/Voice2.wav"),
-	#preload("res://assets/sounds/Voice/Voice3.wav"),
-	#preload("res://assets/sounds/Voice/Voice4.wav"),
-	#preload("res://assets/sounds/Voice/Voice5.wav"),
-	#preload("res://assets/sounds/Voice/Voice6.wav"),
-	#preload("res://assets/sounds/Voice/Voice7.wav"),
-	#preload("res://assets/sounds/Voice/Voice8.wav"),
 ]
 
 func _ready() -> void:
@@ -34,9 +27,6 @@ func _ready() -> void:
 func setup(label_node: Label):
 	# gets the lable it is updating
 	target_label = label_node
-
-func _play_type_sound() -> void:
-	pass
 
 func start_typing(text_to_type: String):
 	if not target_label:
@@ -71,6 +61,29 @@ func _process(delta):
 		is_typing = false
 		set_process(false)
 		typing_finished.emit()
+		_play_type_sound()
 	else:
 		while target_label.visible_characters < target_char_index:
 			target_label.visible_characters += 1
+
+func _play_type_sound() -> void:
+	if voice_pool.is_empty():
+		return
+	single_beep_player.stream = voice_pool.pick_random()
+	single_beep_player.play()
+
+func skip_typing() -> bool:
+	if not is_typing: return false
+
+	# finish up everything (same as process above)
+	is_typing = false
+	set_process(false)
+	target_label.visible_characters = full_text.length()
+
+	# cut out sound
+	if single_beep_player.playing:
+		single_beep_player.stop()
+
+	typing_finished.emit()
+	return true
+	

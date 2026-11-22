@@ -13,6 +13,8 @@ const GRAVITY = 1800
 
 enum state { JUMP, FALL, SLAM, DEAD, SLEEP, WIN }
 
+const WAKE_ACTIONS: Array[StringName] = ["move_left", "move_right", "press_down"]
+
 @export var current_state: state = state.SLEEP
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -58,9 +60,9 @@ func _physics_process(delta: float) -> void:
 		state.DEAD:
 			apply_gravity(delta)
 		state.SLEEP:
-			if Input.is_action_just_pressed("press_down"):
+			if WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
 				change_state(state.JUMP)
-			
+
 			apply_gravity(delta)
 		state.WIN:
 			if not has_landed_win:
