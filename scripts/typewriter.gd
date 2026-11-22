@@ -16,13 +16,6 @@ var single_beep_player: AudioStreamPlayer
 
 var voice_pool: Array[AudioStream] = [
 	#preload("res://assets/sounds/Voice/Voice1.wav"),
-	#preload("res://assets/sounds/Voice/Voice2.wav"),
-	#preload("res://assets/sounds/Voice/Voice3.wav"),
-	#preload("res://assets/sounds/Voice/Voice4.wav"),
-	#preload("res://assets/sounds/Voice/Voice5.wav"),
-	#preload("res://assets/sounds/Voice/Voice6.wav"),
-	#preload("res://assets/sounds/Voice/Voice7.wav"),
-	#preload("res://assets/sounds/Voice/Voice8.wav"),
 ]
 
 func _ready() -> void:

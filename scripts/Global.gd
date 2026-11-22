@@ -9,8 +9,6 @@ var collected_levels: Array[bool] = []
 var max_hearts: int = 3
 var hearts: int = 3
 
-var coins = 0
-
 func _ready() -> void:
 	reset_progress()
 
