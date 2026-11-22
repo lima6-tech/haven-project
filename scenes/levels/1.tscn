@@ -6,7 +6,6 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_cddsv"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="5_cddsv"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="6_sc0rx"]
-[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="7_kpjit"]
 
 [node name="1" type="Node2D" unique_id=408521182]
 
@@ -85,15 +84,6 @@ theme_override_constants/outline_size = 2
 theme_override_fonts/font = ExtResource("3_cddsv")
 text = "Slam to jump higher"
 horizontal_alignment = 1
-
-[node name="Platform" parent="Level" unique_id=1851938602 instance=ExtResource("7_kpjit")]
-position = Vector2(1456, -720)
-
-[node name="ColorRect" type="ColorRect" parent="Level/Platform" unique_id=13460043]
-offset_left = -224.0
-offset_top = 16.0
-offset_right = 240.0
-offset_bottom = 32.0
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uiw71")]
 position = Vector2(3552, -1272)
