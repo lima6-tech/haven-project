@@ -39,6 +39,7 @@ window/stretch/mode="canvas_items"
 
 player=""
 pause=""
+dialogue=""
 
 [input]
 

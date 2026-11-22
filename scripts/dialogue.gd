@@ -10,6 +10,8 @@ var dialogue_active: bool = false
 signal dialogue_finished
 
 func _ready() -> void:
+	print("ready")
+	
 	self.layer = 10
 
 	# creates a typewriter and connects the label and when it finishes typing signal
@@ -21,21 +23,20 @@ func _ready() -> void:
 	dialogue_active = false
 	$Control.visible = false
 
-	start_dialogue(["Hello there!", "Testing line two.", "Final line!"])
-
 	#dialog_shown_y = $Control.position.y
 	#dialog_hidden_y = dialog_shown_y + 300.0
 
 func start_dialogue(dialogue_lines: Array[String]) -> void:
 	if dialogue_lines.is_empty():
 		print("empty dialogue")
-		dialogue_finished.emit()
+		dialogue_finished.emit.call_deferred()
 		return
 
 	lines = dialogue_lines
 	line_index = 0
 	dialogue_active = true
 	$Control.visible = true
+	print("dialogue!")
 	display_current_line()
 
 func display_current_line() -> void:

@@ -24,6 +24,7 @@ position = Vector2(4672, -1728)
 [node name="Flag" parent="Level" unique_id=1901133592 node_paths=PackedStringArray("marker_2d") instance=ExtResource("5_cddsv")]
 position = Vector2(4296, -1216)
 marker_2d = NodePath("Marker2D2")
+end_dialogue = Array[String](["Orpheus: Hi there Daven! Thanks for finding me. ", "Daven: What are you doing in the forest?", "Orpheus: You know, just chilling here."])
 
 [node name="Marker2D2" type="Marker2D" parent="Level/Flag" unique_id=61456136]
 position = Vector2(-232, 0)

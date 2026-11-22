@@ -90,7 +90,7 @@ func _physics_process(delta: float) -> void:
 					has_landed_win = true
 					global_position.x = victory_target.x
 					velocity = Vector2.ZERO
-					await get_tree().create_timer(win_delay).timeout
+					await dialogue()
 					Global._finish_level()
 			else:
 				velocity = Vector2.ZERO
@@ -137,9 +137,11 @@ func bounce(multiplier: float = 1.0) -> void:
 	velocity.y = JUMP_VELOCITY * multiplier
 	change_state(state.JUMP)
 
-func win_bounce(target_pos: Vector2, launch_vy: float) -> void:
+func win_bounce(target_pos: Vector2, launch_vy: float, dialogue: Array[String]) -> void:
 	if current_state in [state.SLEEP, state.WIN, state.DEAD]:
 		return
+
+	pending_dialogue = dialogue
 
 	victory_target = target_pos
 	has_landed_win = false
@@ -160,11 +162,10 @@ func win_bounce(target_pos: Vector2, launch_vy: float) -> void:
 	velocity.y = vy
 	velocity.x = dx / flight_time if flight_time > 0.0 else 0.0
 
-	# Matched to your horizontal_movement() convention (flip_h = true faces right)
 	if velocity.x > 0.0:
-		animated_sprite.flip_h = true
-	elif velocity.x < 0.0:
 		animated_sprite.flip_h = false
+	elif velocity.x < 0.0:
+		animated_sprite.flip_h = true
 
 	change_state(state.WIN)
 
@@ -194,8 +195,9 @@ func _on_hit(body: Node2D) -> void:
 
 func dialogue() -> void:
 	var dialogue_box := get_tree().get_first_node_in_group("dialogue")
-
+	print("dialogue")
 	if dialogue_box != null and not pending_dialogue.is_empty():
+		print("found")
 		dialogue_box.start_dialogue(pending_dialogue)
 		await dialogue_box.dialogue_finished
 	else:
