@@ -2,7 +2,7 @@ extends Enemy
 
 @onready var area_2d: Area2D = $Area2D
 
-var slam_bonus = -1000
+const SLAM_BOUNCE_MULT = 1.25
 
 func _init():
 	speed = 80.0
@@ -26,6 +26,6 @@ func _on_body_entered(body: Node2D) -> void:
 		if body.current_state == body.state.SLAM:
 			take_damage(1, body.position)
 			body.current_state = body.state.JUMP
-			body.velocity.y = slam_bonus
+			body.velocity.y = body.JUMP_VELOCITY * SLAM_BOUNCE_MULT
 		else:
 			body.take_damage()

@@ -5,7 +5,6 @@ class_name Enemy
 @export var health: int = 3
 @export var recoil = 200
 @export var recoil_timer_length = 0.1
-@export var coin_count: int = 1
 
 var direction = 1
 var is_dead = false
