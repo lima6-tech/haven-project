@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_veeug"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_p4itv"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="3_qedpi"]
 [ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="3_veeug"]
 [ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="4_p4itv"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="5_p4itv"]
@@ -64,3 +65,8 @@ offset_right = 1273.0
 offset_bottom = -1053.0
 text = "This gap is too big to cross
 wait for the  platform to come over and stay on track!"
+
+[node name="Flag" parent="." unique_id=1901133592 instance=ExtResource("3_qedpi")]
+position = Vector2(4538, -1982)
+
+[node name="Marker2D2" type="Marker2D" parent="Flag" unique_id=1358253741]
