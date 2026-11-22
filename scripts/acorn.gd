@@ -10,7 +10,7 @@ func _on_body_entered(body: Node2D) -> void:
 
 	print("collected acorn")
 
-	Global.acorn_found_this_run = false
+	Global.acorn_found_this_run = true
 
 	Audio.play_sfx("collect")
 	Fade.play("white_flash")
