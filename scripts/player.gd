@@ -24,7 +24,8 @@ const WAKE_ACTIONS: Array[StringName] = ["move_left", "move_right", "press_down"
 
 var victory_target: Vector2 = Vector2.ZERO
 var has_landed_win: bool = false
-var win_delay = 2
+var win_delay: float = 2.00
+var pending_dialogue: Array[String] = []
 
 func _ready() -> void:
 	Global.hearts = Global.max_hearts
@@ -175,9 +176,14 @@ func animate() -> void:
 func _on_hit(body: Node2D) -> void:
 	die()
 
-func gain_health() -> void:
-	Global.hearts  = min(Global.hearts + 1, Global.max_hearts)
-	Hud.update_hearts()
+func dialogue() -> void:
+	var dialogue_box := get_tree().get_first_node_in_group("dialogue")
+
+	if dialogue_box != null and not pending_dialogue.is_empty():
+		dialogue_box.start_dialogue(pending_dialogue)
+		await dialogue_box.dialogue_finished
+	else:
+		await get_tree().create_timer(win_delay).timeout
 
 func take_damage() -> void:
 	if current_state == state.DEAD:

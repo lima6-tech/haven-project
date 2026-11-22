@@ -4,6 +4,8 @@ extends Node2D
 @export var spring_velocity = -600
 @export var marker_2d: Marker2D
 
+@export_multiline var end_dialogue: Array[String] = []
+
 func _ready() -> void:
 	print(marker_2d.global_position.x, marker_2d.global_position.y)
 
