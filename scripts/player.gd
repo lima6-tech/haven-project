@@ -12,7 +12,6 @@ const SLAM_VELOCITY = 1200
 const GRAVITY = 1800
 const DEATH_BOUNCE_VX = 220.0
 const DEATH_BOUNCE_VY = -500.0
-const DEATH_SINK_SPEED = 140.0
 
 var death_phase: int = 0 # 0 = bouncing backwards, 1 = sinking through floor
 var death_air_timer: float = 0.0
@@ -65,17 +64,7 @@ func _physics_process(delta: float) -> void:
 			elif is_on_wall(): #If the player slams onto the edge of a wall
 				change_state(state.FALL)
 		state.DEAD:
-			if death_phase == 0:
-				apply_gravity(delta)
-				death_air_timer += delta
-				collision.set_deferred("disabled", true)
-				
-				if velocity.y > 0.0 and is_on_floor() or death_air_timer > 0.8:
-					death_phase = 1
-					velocity = Vector2(0.0 , DEATH_SINK_SPEED)
-					timer.start()
-			else:
-				velocity = Vector2(0.0 , DEATH_SINK_SPEED)
+			apply_gravity(delta)
 		state.SLEEP:
 			if WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
 				change_state(state.JUMP)
@@ -225,10 +214,12 @@ func die() -> void:
 		return
 
 	change_state(state.DEAD)
-	death_phase = 0
-	death_air_timer = 0.0
+
+	collision.set_deferred("disabled", true)
 
 	var knockback_dir := -1.0 if animated_sprite.flip_h else 1.0
 	velocity = Vector2(knockback_dir * DEATH_BOUNCE_VX, DEATH_BOUNCE_VY)
 
 	Engine.time_scale = 0.5
+
+	timer.start()
