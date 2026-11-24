@@ -7,6 +7,10 @@ func _init():
 	health = 3
 
 func handle_behavior(_delta):
+	if is_on_floor():
+		if turn_at_ledges and not floor_raycast.is_colliding():
+			_perform_flip()
+
 	if is_on_wall() or ray_cast.is_colliding():
 		_perform_flip()
 
