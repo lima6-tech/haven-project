@@ -69,7 +69,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "2"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button3" parent="Levels/HBoxContainer" unique_id=2026780687 instance=ExtResource("3_2epne")]
@@ -84,7 +84,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "3"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button4" parent="Levels/HBoxContainer" unique_id=1161342726 instance=ExtResource("3_2epne")]
@@ -99,7 +99,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "4"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button5" parent="Levels/HBoxContainer" unique_id=403263017 instance=ExtResource("3_2epne")]
@@ -114,7 +114,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "5"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="Levels" unique_id=435891330]
@@ -139,7 +139,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "6"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button7" parent="Levels/HBoxContainer2" unique_id=622096641 instance=ExtResource("3_2epne")]
@@ -154,7 +154,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "7"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button8" parent="Levels/HBoxContainer2" unique_id=1645343112 instance=ExtResource("3_2epne")]
@@ -169,7 +169,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "8"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button9" parent="Levels/HBoxContainer2" unique_id=604115036 instance=ExtResource("3_2epne")]
@@ -184,7 +184,7 @@ offset_left = 192.0
 offset_top = 160.0
 offset_right = 285.0
 offset_bottom = 468.0
-text = "1"
+text = "9"
 label_settings = SubResource("LabelSettings_2epne")
 
 [node name="level_button10" parent="Levels/HBoxContainer2" unique_id=893507059 instance=ExtResource("3_2epne")]
@@ -195,9 +195,10 @@ metadata/_edit_group_ = true
 
 [node name="Label" type="Label" parent="Levels/HBoxContainer2/level_button10" unique_id=1835267216]
 layout_mode = 0
-offset_left = 192.0
+offset_left = 132.0
 offset_top = 160.0
-offset_right = 285.0
+offset_right = 347.0
 offset_bottom = 468.0
-text = "1"
+text = "10"
 label_settings = SubResource("LabelSettings_2epne")
+horizontal_alignment = 1

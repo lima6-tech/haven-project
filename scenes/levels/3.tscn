@@ -17,7 +17,7 @@ tile_map_data = PackedByteArray("AAADAP3/AgANAAIAAAACAP3/AgANAAIAAAAEAP3/AgANAAI
 position = Vector2(756, -259)
 
 [node name="Flag" parent="Level" unique_id=2006099399 node_paths=PackedStringArray("marker_2d") instance=ExtResource("5_kt1qv")]
-position = Vector2(116, -1469)
+position = Vector2(116, -1541)
 marker_2d = NodePath("Marker2D2")
 
 [node name="Marker2D2" type="Marker2D" parent="Level/Flag" unique_id=809193563]

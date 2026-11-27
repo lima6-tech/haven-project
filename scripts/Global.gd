@@ -13,6 +13,7 @@ var acorn_found_this_run: bool = false  # Set to true when the player picks up t
 var max_hearts: int = 3
 var hearts: int = 3
 
+const WAKE_ACTIONS: Array[StringName] = ["move_left", "move_right", "press_down"]
 
 func _ready() -> void:
 	reset_progress()
@@ -39,10 +40,10 @@ func get_button_state(level_index: int) -> ButtonState:
 		return ButtonState.COMPLETED
 
 	if level_index == current_level:
-		print("current")
+		print("current", level_index)
 		return ButtonState.CURRENT
 
-	print("locked")
+	print("level locked")
 	return ButtonState.LOCKED
 
 func _finish_level() -> void:

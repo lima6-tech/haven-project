@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dkmm2sevrvkh3" path="res://scenes/audio.tscn" id="1_mp0kl"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ql3nd"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="6_ijh0y"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/camera.tscn" id="6_mp0kl"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="8_g3chb"]
 
 [node name="4" type="Node2D" unique_id=1109285222]
@@ -29,15 +30,6 @@ position = Vector2(264, 0)
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("2_ql3nd")]
 position = Vector2(672, -1168)
 
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1789569962]
-zoom = Vector2(2, 2)
-limit_left = -5
+[node name="Camera2D" parent="Player" unique_id=1951382366 instance=ExtResource("6_mp0kl")]
 limit_top = -2400
 limit_right = 5600
-limit_bottom = 1
-position_smoothing_enabled = true
-position_smoothing_speed = 15.0
-drag_horizontal_enabled = true
-drag_vertical_enabled = true
-drag_top_margin = 0.6
-drag_bottom_margin = 0.15

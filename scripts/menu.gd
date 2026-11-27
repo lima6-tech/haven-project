@@ -1,4 +1,4 @@
-extends Panel
+extends Control
 
 @onready var settings_panel: Panel = $settingspanel
 
@@ -27,5 +27,11 @@ func _on_playbutton_pressed() -> void:
 	Hud.update_hearts()
 	Hud.visible = true
 	Parallax2d.visible = true
-	Global.level = 1
+	
+	await Fade.play("fade_out")
+
 	get_tree().change_scene_to_file("res://scenes/levels/1.tscn")
+
+	await Fade.play("fade_in")
+	
+	

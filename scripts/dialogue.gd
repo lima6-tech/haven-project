@@ -10,8 +10,6 @@ var dialogue_active: bool = false
 signal dialogue_finished
 
 func _ready() -> void:
-	print("ready")
-	
 	self.layer = 10
 
 	# creates a typewriter and connects the label and when it finishes typing signal
@@ -36,7 +34,6 @@ func start_dialogue(dialogue_lines: Array[String]) -> void:
 	line_index = 0
 	dialogue_active = true
 	$Control.visible = true
-	print("dialogue!")
 	display_current_line()
 
 func display_current_line() -> void:
@@ -57,7 +54,7 @@ func _on_line_finished() -> void:
 func _process(delta: float) -> void:
 	if dialogue_active == false: return
 	
-	if Input.is_action_just_pressed("press_down"):
+	if Global.WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
 		if typewriter.is_typing:
 			typewriter.skip_typing()
 		else:
