@@ -2,7 +2,7 @@ extends Enemy
 
 @onready var area_2d: Area2D = $Area2D
 
-const SLAM_BOUNCE_MULT = 1.25
+@export var SLAM_BOUNCE_MULT = 1.25
 
 func _init():
 	speed = 80.0
