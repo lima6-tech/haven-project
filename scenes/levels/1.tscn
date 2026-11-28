@@ -25,6 +25,7 @@ position = Vector2(4672, -1728)
 [node name="Flag" parent="Level" unique_id=1901133592 node_paths=PackedStringArray("marker_2d") instance=ExtResource("5_cddsv")]
 position = Vector2(4296, -1216)
 marker_2d = NodePath("Marker2D2")
+flipped = true
 end_dialogue = Array[String](["Orpheus: Hi there Daven! Thanks for finding me. ", "Daven: What are you doing in the forest?", "Orpheus: You know, just chilling here."])
 
 [node name="Marker2D2" type="Marker2D" parent="Level/Flag" unique_id=61456136]
@@ -60,20 +61,6 @@ theme_override_fonts/font = ExtResource("3_cddsv")
 text = "press ↓ or S in the air to slam"
 horizontal_alignment = 1
 
-[node name="Label5" type="Label" parent="Level/label" unique_id=1206366792]
-offset_left = 5340.0
-offset_top = -186.0
-offset_right = 5555.0
-offset_bottom = -143.0
-scale = Vector2(2, 2)
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 2
-theme_override_fonts/font = ExtResource("3_cddsv")
-text = "slam on the mushroom
- to spring up!"
-horizontal_alignment = 1
-
 [node name="Label8" type="Label" parent="Level/label" unique_id=1993374937]
 offset_left = 1601.0
 offset_top = -440.0
@@ -88,6 +75,6 @@ text = "Slam to jump higher"
 horizontal_alignment = 1
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("1_uiw71")]
-position = Vector2(3552, -1272)
+position = Vector2(640, -384)
 
 [node name="Camera2D" parent="Player" unique_id=1951382366 instance=ExtResource("7_kpjit")]

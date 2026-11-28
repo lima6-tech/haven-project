@@ -5,11 +5,11 @@ const SPEED = 300.0
 const ACCELERATION = 1200.0      # New: Smoothly increases up to max speed
 
 const AIR_DRAG = 600.0           # A little bit of low friction so momentum carries across bounces
-const JUMP_VELOCITY = -900.0
+const JUMP_VELOCITY = -1040
 const SLAM_BOUNCE_MULT = 1.25
-
 const SLAM_VELOCITY = 1200
-const GRAVITY = 1800
+const GRAVITY = 2400
+
 const DEATH_BOUNCE_VX = 220.0
 const DEATH_BOUNCE_VY = -500.0
 
@@ -116,7 +116,7 @@ func apply_gravity(delta: float) -> void:
 		if abs(velocity.y) < 150.0: #lower than a certain velocity
 			gravity_scale = 0.6
 		elif velocity.y > 0.0: #falling
-			gravity_scale = 1.15
+			gravity_scale = 1.3
 
 	velocity.y += GRAVITY * gravity_scale * delta
 
