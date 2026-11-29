@@ -96,7 +96,7 @@ label_settings = SubResource("LabelSettings_chg43")
 position = Vector2(-32, 40)
 sprite_frames = SubResource("SpriteFrames_6fjch")
 autoplay = "default"
-frame_progress = 0.65539116
+frame_progress = 0.30427706
 
 [node name="Levels" type="Control" parent="." unique_id=177645345]
 anchors_preset = 0

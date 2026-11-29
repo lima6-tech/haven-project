@@ -16,6 +16,8 @@ const DEATH_BOUNCE_VY = -500.0
 var death_phase: int = 0 # 0 = bouncing backwards, 1 = sinking through floor
 var death_air_timer: float = 0.0
 
+var can_move = true
+
 enum state { JUMP, FALL, SLAM, DEAD, SLEEP, WIN }
 
 @export var current_state: state = state.SLEEP
@@ -38,8 +40,9 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 
-	if Input.is_action_just_pressed("press_down") and not is_on_floor() and current_state != state.DEAD:
-		change_state(state.SLAM) #can slam at any time
+	if Input.is_action_just_pressed("press_down") and not is_on_floor():
+		if current_state != state.DEAD and current_state != state.WIN:
+			change_state(state.SLAM) #can slam at any time
 
 	match current_state:
 		state.JUMP:
@@ -75,6 +78,8 @@ func _physics_process(delta: float) -> void:
 				velocity.y += GRAVITY * delta
 
 				if velocity.y > 0.0 and is_on_floor():
+					Audio.play_sfx("bounce")
+					
 					has_landed_win = true
 					global_position.x = victory_target.x
 					velocity = Vector2.ZERO
