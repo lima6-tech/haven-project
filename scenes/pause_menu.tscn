@@ -81,9 +81,21 @@ label_settings = SubResource("LabelSettings_5d2l8")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1751179111]
-offset_left = 1051.0
-offset_top = 107.0
-offset_right = 1179.0
-offset_bottom = 235.0
+[node name="Home" type="TextureButton" parent="." unique_id=1751179111]
+offset_left = 71.0
+offset_top = 41.0
+offset_right = 199.0
+offset_bottom = 169.0
 texture_normal = ExtResource("3_5d2l8")
+
+[node name="Label" type="Label" parent="Home" unique_id=115143535]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 43.0
+offset_right = 65.0
+offset_bottom = 66.0
+scale = Vector2(2, 2)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "HOME"
+
+[connection signal="pressed" from="Home" to="." method="_on_home_pressed"]

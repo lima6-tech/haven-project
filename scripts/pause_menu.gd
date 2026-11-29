@@ -43,3 +43,8 @@ func _input(event):
 	if event.is_action_pressed("pause"):
 		#SFX.play("Click")
 		toggle_pause()
+
+
+func _on_home_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/menu.tscn")
+	toggle_pause()
