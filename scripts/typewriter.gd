@@ -15,7 +15,11 @@ var is_character_voice: bool = false
 var single_beep_player: AudioStreamPlayer
 
 var voice_pool: Array[AudioStream] = [
-	#preload("res://assets/sounds/Voice/Voice1.wav"),
+	preload("res://assets/sounds/Voice/Voice1.wav"),
+	preload("res://assets/sounds/Voice/Voice2.wav"),
+	preload("res://assets/sounds/Voice/Voice3.wav"),
+	preload("res://assets/sounds/Voice/Voice4.wav"),
+	preload("res://assets/sounds/Voice/Voice5.wav"),
 ]
 
 func _ready() -> void:
@@ -61,14 +65,16 @@ func _process(delta):
 		is_typing = false
 		set_process(false)
 		typing_finished.emit()
-		_play_type_sound()
 	else:
 		while target_label.visible_characters < target_char_index:
-			target_label.visible_characters += 1
+					var current_char: String = full_text[target_label.visible_characters]
+					target_label.visible_characters += 1
+					if current_char != " " and current_char != "\n": #play sound if not empty
+						_play_type_sound()
 
 func _play_type_sound() -> void:
-	if voice_pool.is_empty():
-		return
+	if voice_pool.is_empty(): return
+	single_beep_player.stop()
 	single_beep_player.stream = voice_pool.pick_random()
 	single_beep_player.play()
 

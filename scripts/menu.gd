@@ -31,7 +31,6 @@ func _on_playbutton_pressed() -> void:
 	await Fade.play("fade_out")
 
 	get_tree().change_scene_to_file("res://scenes/levels/1.tscn")
+	Audio.play_music("main")
 
 	await Fade.play("fade_in")
-	
-	

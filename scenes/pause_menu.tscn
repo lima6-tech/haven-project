@@ -118,7 +118,4 @@ scale = Vector2(2, 2)
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "HOME"
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=214915756]
-position = Vector2(640, 360)
-
 [connection signal="pressed" from="Home" to="." method="_on_home_pressed"]

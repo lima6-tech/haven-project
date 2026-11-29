@@ -121,6 +121,10 @@ func apply_gravity(delta: float) -> void:
 	velocity.y += GRAVITY * gravity_scale * delta
 
 func bounce(multiplier: float = 1.0) -> void:
+	if current_state == state.FALL:
+		Audio.play_sfx("bounce")
+	else:
+		Audio.play_sfx("slam")
 	velocity.y = JUMP_VELOCITY * multiplier
 	change_state(state.JUMP)
 
@@ -213,6 +217,7 @@ func die() -> void:
 
 	change_state(state.DEAD)
 
+	Audio.play_sfx("death")
 	collision.set_deferred("disabled", true)
 
 	var knockback_dir := -1.0 if animated_sprite.flip_h else 1.0

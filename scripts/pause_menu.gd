@@ -47,6 +47,7 @@ func toggle_pause() -> void:
 	# SFX.play("Click")
 
 	if is_paused:
+		print("paused")
 		_update_audio_ui()
 		AudioServer.set_bus_volume_db(_music_bus_idx, PAUSED_MUSIC_DB)
 	else:

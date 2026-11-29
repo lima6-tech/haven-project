@@ -2,19 +2,18 @@ extends Node
 
 var sounds: Dictionary = {
 	"hurt": preload("res://assets/sounds/hurt.wav"),
-	"collect": preload("res://assets/sounds/pickup.wav")
-	#"click": preload("res://assets/sounds/click.wav"),
-	#"score": preload("res://assets/sounds/score.wav"),
-	#"success": preload("res://assets/sounds/success.wav"),
-	#"beep1": preload("res://assets/sounds/beep1.wav"),
-	#"jump": preload("res://assets/sounds/jump.wav"),
-	#"lose": preload("res://assets/sounds/lose.wav"),
-	#"alert": preload("res://assets/sounds/alert.wav"),
-	#"spring": preload("res://assets/music/Spring.mp3"),
-	#"ittybitty": preload("res://assets/music/IttyBitty.wav")
+	"collect": preload("res://assets/sounds/pickup.wav"),
+	"click": preload("res://assets/sounds/click.wav"),
+	"bounce": preload("res://assets/sounds/bounce.wav"),
+	"slam": preload("res://assets/sounds/slam.wav"),
+	"death": preload("res://assets/sounds/damage.mp3"),
+	"main": preload("res://assets/music/Picture Paradox.wav")
 }
 
 var active_music_channels: Dictionary = {}
+
+func _ready() -> void: #plays even when game is paused
+	process_mode = Node.PROCESS_MODE_ALWAYS
 
 func play_music(sound_name: String, volume: float = 0.0) -> void:
 	if not sounds.has(sound_name): return
