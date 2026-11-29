@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmodqfajgfwk3"
-path="res://.godot/imported/Breakable_Blocks.png-b7a4cee0782350a0c0d5a37d4e454c93.ctex"
+uid="uid://d0ygdhdi7vu4e"
+path="res://.godot/imported/music_on_hover.png-3a95f02aa29dc2b4328514912533c88b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Breakable_Blocks.png"
-dest_files=["res://.godot/imported/Breakable_Blocks.png-b7a4cee0782350a0c0d5a37d4e454c93.ctex"]
+source_file="res://assets/sprites/pause_menu/music_on_hover.png"
+dest_files=["res://.godot/imported/music_on_hover.png-3a95f02aa29dc2b4328514912533c88b.ctex"]
 
 [params]
 

@@ -66,6 +66,11 @@ animations = [{
 "loop": 1,
 "name": &"slam",
 "speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"sleep",
+"speed": 5.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1jxqw"]
@@ -96,7 +101,7 @@ label_settings = ExtResource("3_tuyoq")
 position = Vector2(1.9999999, -23.999996)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_2hs0m")
-animation = &"idle"
+animation = &"sleep"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=265038417]
 position = Vector2(0, -23)

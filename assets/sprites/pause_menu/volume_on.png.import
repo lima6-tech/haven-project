@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de58qg2pbbb1a"
-path="res://.godot/imported/6.png-9775d4c692bd12d7e22f31edb7d46687.ctex"
+uid="uid://dsodotlincwu6"
+path="res://.godot/imported/volume_on.png-a8a577e5f690ee8fd5f221dd3b38c06c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/6.png"
-dest_files=["res://.godot/imported/6.png-9775d4c692bd12d7e22f31edb7d46687.ctex"]
+source_file="res://assets/sprites/pause_menu/volume_on.png"
+dest_files=["res://.godot/imported/volume_on.png-a8a577e5f690ee8fd5f221dd3b38c06c.ctex"]
 
 [params]
 

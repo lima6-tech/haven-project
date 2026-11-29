@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv2g851rvbgha"
-path="res://.godot/imported/Acorn.png-627bae792840ca0246a0a8d8e81d670d.ctex"
+uid="uid://cc8b2r0s1v3mo"
+path="res://.godot/imported/volume_off_hover.png-9b9c5d5240fbdc1400912c6bf85909dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Acorn.png"
-dest_files=["res://.godot/imported/Acorn.png-627bae792840ca0246a0a8d8e81d670d.ctex"]
+source_file="res://assets/sprites/pause_menu/volume_off_hover.png"
+dest_files=["res://.godot/imported/volume_off_hover.png-9b9c5d5240fbdc1400912c6bf85909dc.ctex"]
 
 [params]
 

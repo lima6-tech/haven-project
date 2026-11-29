@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bddqne408b2m2"]
 
 [ext_resource type="Script" uid="uid://bf3bk3wbv2rvi" path="res://scripts/acorn.gd" id="1_xwt5n"]
-[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/Acorn.png" id="2_3pykw"]
+[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/level/Acorn.png" id="2_3pykw"]
 [ext_resource type="AudioStream" uid="uid://dncfdfssrrmo3" path="res://assets/sounds/pickup.wav" id="3_1cqsa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i64fm"]

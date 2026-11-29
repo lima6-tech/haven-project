@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtca0d48c3ye0"
-path="res://.godot/imported/4.png-7442f7cc61151fe759d67b27862c334f.ctex"
+uid="uid://c86spmycowepr"
+path="res://.godot/imported/All_Tiles.png-5a916bbf573f2c8e5cc77137e438042b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/4.png"
-dest_files=["res://.godot/imported/4.png-7442f7cc61151fe759d67b27862c334f.ctex"]
+source_file="res://assets/sprites/level/All_Tiles.png"
+dest_files=["res://.godot/imported/All_Tiles.png-5a916bbf573f2c8e5cc77137e438042b.ctex"]
 
 [params]
 

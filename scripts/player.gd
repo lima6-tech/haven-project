@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-const SPEED = 300.0
+const SPEED = 330.0
 const ACCELERATION = 1200.0      # New: Smoothly increases up to max speed
 
 const AIR_DRAG = 600.0           # A little bit of low friction so momentum carries across bounces

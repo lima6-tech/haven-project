@@ -1,70 +1,98 @@
 extends CanvasLayer
 
+const MUSIC_BUS := "Music"
+const SFX_BUS := "SFX"
+const PAUSED_MUSIC_DB := -20.0
+const UNPAUSED_MUSIC_DB := -9.0
 
+@export_group("SFX Textures")
+@export var sfx_on_tex: Texture2D
+@export var sfx_on_hover_tex: Texture2D
+@export var sfx_off_tex: Texture2D
+@export var sfx_off_hover_tex: Texture2D
 
-@export var volume_on_tex: Texture2D
-@export var volume_on_hover_tex: Texture2D
-@export var volume_off_tex: Texture2D
-@export var volume_off_hover_tex: Texture2D
+@export_group("Music Textures")
+@export var music_on_tex: Texture2D
+@export var music_on_hover_tex: Texture2D
+@export var music_off_tex: Texture2D
+@export var music_off_hover_tex: Texture2D
 
-@onready var mute_button = $Mute 
-@onready var resume_button = $Resume
+@onready var music_button: TextureButton = $music_mute
+@onready var sfx_button: TextureButton = $sfx_mute
+@onready var resume_button: BaseButton = $Resume
 
-func _ready():
-	hide() 
+var _music_bus_idx: int
+var _sfx_bus_idx: int
 
-	mute_button.pressed.connect(_on_mute_toggled)
+func _ready() -> void:
+	hide()
+	
+	_music_bus_idx = AudioServer.get_bus_index(MUSIC_BUS)
+	_sfx_bus_idx = AudioServer.get_bus_index(SFX_BUS)
+
+	music_button.toggled.connect(_on_music_toggled)
+	sfx_button.toggled.connect(_on_sfx_toggled)
 	resume_button.pressed.connect(toggle_pause)
-	update_mute_icon()
 
-	var hud_pause_btn = get_tree().get_first_node_in_group("pause")
+	var hud_pause_btn := get_tree().get_first_node_in_group("pause") as BaseButton
 	if hud_pause_btn:
 		hud_pause_btn.pressed.connect(toggle_pause)
 
-func toggle_pause():
-	var new_pause_state = !get_tree().paused
-	get_tree().paused = new_pause_state
-	visible = new_pause_state
-	#SFX.play("Click")
+	_update_audio_ui()
 
-	if new_pause_state:
-		update_mute_icon()
+func toggle_pause() -> void:
+	var is_paused := not get_tree().paused
+	get_tree().paused = is_paused
+	visible = is_paused
+	# SFX.play("Click")
 
-	var music_bus_index = AudioServer.get_bus_index("Music")
-	if new_pause_state:
-		AudioServer.set_bus_volume_db(music_bus_index, -20.0)
+	if is_paused:
+		_update_audio_ui()
+		AudioServer.set_bus_volume_db(_music_bus_idx, PAUSED_MUSIC_DB)
 	else:
-		AudioServer.set_bus_volume_db(music_bus_index, -9.0)
+		AudioServer.set_bus_volume_db(_music_bus_idx, UNPAUSED_MUSIC_DB)
 
-func _on_mute_toggled():
-	#SFX.play("Click")
-	var is_muted = mute_button.button_pressed 
-	AudioServer.set_bus_mute(0, is_muted)
-	
-	if "is_muted" in Global:
-		Global.is_muted = is_muted
-		
-	update_mute_icon()
+func _on_music_toggled(toggled_on: bool) -> void:
+	# SFX.play("Click")
+	AudioServer.set_bus_mute(_music_bus_idx, toggled_on)
+	_update_music_icon(toggled_on)
 
-func update_mute_icon() -> void:
-	var is_muted = AudioServer.is_bus_mute(0)
-	mute_button.button_pressed = is_muted
+func _on_sfx_toggled(toggled_on: bool) -> void:
+	# SFX.play("Click")
+	AudioServer.set_bus_mute(_sfx_bus_idx, toggled_on)
+	_update_sfx_icon(toggled_on)
 
-	if is_muted:
-		mute_button.texture_normal = volume_off_tex
-		mute_button.texture_pressed = volume_off_tex
-		mute_button.texture_hover = volume_off_hover_tex
-	else:
-		mute_button.texture_normal = volume_on_tex
-		mute_button.texture_pressed = volume_on_tex
-		mute_button.texture_hover = volume_on_hover_tex
+func _update_audio_ui() -> void:
+	var music_muted := AudioServer.is_bus_mute(_music_bus_idx)
+	music_button.set_pressed_no_signal(music_muted)
+	_update_music_icon(music_muted)
 
-func _input(event):
-	if event.is_action_pressed("pause"):
-		#SFX.play("Click")
-		toggle_pause()
+	var sfx_muted := AudioServer.is_bus_mute(_sfx_bus_idx)
+	sfx_button.set_pressed_no_signal(sfx_muted)
+	_update_sfx_icon(sfx_muted)
 
+func _update_music_icon(is_muted: bool) -> void:
+	_apply_button_textures(
+		music_button, is_muted,
+		music_off_tex, music_off_hover_tex,
+		music_on_tex, music_on_hover_tex
+	)
 
-func _on_home_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/menu.tscn")
-	toggle_pause()
+func _update_sfx_icon(is_muted: bool) -> void:
+	_apply_button_textures(
+		sfx_button, is_muted,
+		sfx_off_tex, sfx_off_hover_tex,
+		sfx_on_tex, sfx_on_hover_tex
+	)
+
+func _apply_button_textures(
+	btn: TextureButton, is_muted: bool,
+	off_tex: Texture2D, off_hover: Texture2D,
+	on_tex: Texture2D, on_hover: Texture2D
+) -> void:
+	var main_tex := off_tex if is_muted else on_tex
+	var hover_tex := off_hover if is_muted else on_hover
+
+	btn.texture_normal = main_tex
+	btn.texture_pressed = main_tex
+	btn.texture_hover = hover_tex

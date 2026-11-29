@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsodotlincwu6"
-path="res://.godot/imported/volume on.png-47b1e00e6552553000d79e7105e02b5e.ctex"
+uid="uid://dtaud51w8ggm3"
+path="res://.godot/imported/Mushroom.png-a4f031c1181733c92ce8464aa4f4ee46.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/pause menu/volume on.png"
-dest_files=["res://.godot/imported/volume on.png-47b1e00e6552553000d79e7105e02b5e.ctex"]
+source_file="res://assets/sprites/level/Mushroom.png"
+dest_files=["res://.godot/imported/Mushroom.png-a4f031c1181733c92ce8464aa4f4ee46.ctex"]
 
 [params]
 

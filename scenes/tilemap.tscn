@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7du47m8v4tch"]
 
-[ext_resource type="Texture2D" uid="uid://c86spmycowepr" path="res://assets/sprites/All_Tiles.png" id="1_38yc0"]
+[ext_resource type="Texture2D" uid="uid://c86spmycowepr" path="res://assets/sprites/level/All_Tiles.png" id="1_38yc0"]
 [ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/breakable.tscn" id="2_38yc0"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_fofut"]

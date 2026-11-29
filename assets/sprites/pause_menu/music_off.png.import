@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c86spmycowepr"
-path="res://.godot/imported/All_Tiles.png-96ad6ed357534a8b8baaf970a2c328d7.ctex"
+uid="uid://cqvkna7a3l8fm"
+path="res://.godot/imported/music_off.png-124ab9ab609fb3605129076f90f7de05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/All_Tiles.png"
-dest_files=["res://.godot/imported/All_Tiles.png-96ad6ed357534a8b8baaf970a2c328d7.ctex"]
+source_file="res://assets/sprites/pause_menu/music_off.png"
+dest_files=["res://.godot/imported/music_off.png-124ab9ab609fb3605129076f90f7de05.ctex"]
 
 [params]
 

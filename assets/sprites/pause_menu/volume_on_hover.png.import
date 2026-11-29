@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dulr031kh7wmm"
-path="res://.godot/imported/2.png-9dfbd9d4136da87ff491e3d8f9a17576.ctex"
+uid="uid://x0exmrvr3c5f"
+path="res://.godot/imported/volume_on_hover.png-096c1c553de040d87b1e1a09056875ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/2.png"
-dest_files=["res://.godot/imported/2.png-9dfbd9d4136da87ff491e3d8f9a17576.ctex"]
+source_file="res://assets/sprites/pause_menu/volume_on_hover.png"
+dest_files=["res://.godot/imported/volume_on_hover.png-096c1c553de040d87b1e1a09056875ed.ctex"]
 
 [params]
 

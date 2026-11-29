@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cljwt38lmpu7g"
-path="res://.godot/imported/7.png-c1371a7206f5654da2f6ab54ce153352.ctex"
+uid="uid://bu1omb8m5xpr1"
+path="res://.godot/imported/music_off_hover.png-fcf8475821eb1d7e6acfe05ee958e2e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/7.png"
-dest_files=["res://.godot/imported/7.png-c1371a7206f5654da2f6ab54ce153352.ctex"]
+source_file="res://assets/sprites/pause_menu/music_off_hover.png"
+dest_files=["res://.godot/imported/music_off_hover.png-fcf8475821eb1d7e6acfe05ee958e2e5.ctex"]
 
 [params]
 

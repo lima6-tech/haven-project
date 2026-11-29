@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvutevvsrt03u"
-path="res://.godot/imported/3.png-7bb46afebe95324a7108585baba74988.ctex"
+uid="uid://cv2g851rvbgha"
+path="res://.godot/imported/Acorn.png-c7648fc60c9da9fde72221f7509242d0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/3.png"
-dest_files=["res://.godot/imported/3.png-7bb46afebe95324a7108585baba74988.ctex"]
+source_file="res://assets/sprites/level/Acorn.png"
+dest_files=["res://.godot/imported/Acorn.png-c7648fc60c9da9fde72221f7509242d0.ctex"]
 
 [params]
 

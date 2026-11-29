@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biwogim4noal4"
-path="res://.godot/imported/9.png-f78c13802bcbd279c88993251bf07d37.ctex"
+uid="uid://b02mtwhx1520i"
+path="res://.godot/imported/music_on.png-a04140443da2cb82c445f1a14c82f311.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Level Select/9.png"
-dest_files=["res://.godot/imported/9.png-f78c13802bcbd279c88993251bf07d37.ctex"]
+source_file="res://assets/sprites/pause_menu/music_on.png"
+dest_files=["res://.godot/imported/music_on.png-a04140443da2cb82c445f1a14c82f311.ctex"]
 
 [params]
 
