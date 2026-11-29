@@ -6,6 +6,7 @@ func _ready() -> void:
 	Hud.visible = false
 	Parallax2d.visible = false
 	settings_panel.visible = false
+	Audio.play_music("title")
 
 func _on_settingsbutton_pressed() -> void:
 	settings_panel.visible = !settings_panel.visible
@@ -31,6 +32,6 @@ func _on_playbutton_pressed() -> void:
 	await Fade.play("fade_out")
 
 	get_tree().change_scene_to_file("res://scenes/levels/1.tscn")
-	Audio.play_music("main")
+	Audio.crossfade_to_music("game")
 
 	await Fade.play("fade_in")

@@ -66,6 +66,7 @@ func _physics_process(delta: float) -> void:
 		state.SLEEP:
 			if Global.WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
 				change_state(state.JUMP)
+				Audio.crossfade_to_music("game")
 
 			apply_gravity(delta)
 		state.WIN:
@@ -207,6 +208,7 @@ func take_damage() -> void:
 
 func _on_timer_timeout() -> void:
 	await Fade.play("fade_out")
+
 	Engine.time_scale = 1
 	get_tree().reload_current_scene()
 	await Fade.play("fade_in")
@@ -218,6 +220,7 @@ func die() -> void:
 	change_state(state.DEAD)
 
 	Audio.play_sfx("death")
+	Audio.stop_music("game")
 	collision.set_deferred("disabled", true)
 
 	var knockback_dir := -1.0 if animated_sprite.flip_h else 1.0

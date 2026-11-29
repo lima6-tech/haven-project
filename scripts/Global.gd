@@ -9,6 +9,7 @@ var unlocked_level: int = 0
 
 var collected_acorns: Array[bool] = []
 var acorn_found_this_run: bool = false  # Set to true when the player picks up the acorn in a level
+var acorn_amount: int = 0
 
 var max_hearts: int = 3
 var hearts: int = 3
@@ -24,6 +25,7 @@ func reset_progress() -> void:
 
 	collected_acorns.resize(TOTAL_LEVELS)
 	collected_acorns.fill(false)
+	acorn_amount = 0
 
 func set_difficulty(heart_amount: int) -> void:
 	max_hearts = heart_amount
@@ -51,9 +53,9 @@ func _finish_level() -> void:
 
 	# Save the acorn for the level you just finished
 	if acorn_found_this_run: 
-		print("collected acorn")
 		if current_level >= 0 and current_level < TOTAL_LEVELS:
 			collected_acorns[current_level] = true
+			acorn_amount += 1
 			print("collected acorn set")
 
 	acorn_found_this_run = false
