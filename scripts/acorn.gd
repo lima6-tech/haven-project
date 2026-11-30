@@ -8,12 +8,9 @@ func _on_body_entered(body: Node2D) -> void:
 	animated_sprite.visible = false
 	collision_shape.set_deferred("disabled", true)
 
-	print("collected acorn")
-
 	Global.acorn_found_this_run = true
 
 	Audio.play_sfx("collect")
 	Fade.play("white_flash")
-	
-	await sfxplayer.finished
+
 	queue_free()
