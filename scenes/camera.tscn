@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://do60y1x8i2b"]
 
 [node name="Camera2D" type="Camera2D" unique_id=1951382366]
+zoom = Vector2(1.5, 1.5)
 limit_left = 0
 limit_top = -2000
 limit_right = 5064

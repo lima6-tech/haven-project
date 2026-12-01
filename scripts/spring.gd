@@ -10,6 +10,7 @@ func _on_body_entered(body: Node2D) -> void:
 			body.change_state(body.state.JUMP)
 			body.current_state = body.state.JUMP
 			body.velocity.y = body.JUMP_VELOCITY * spring_velocity
+			Audio.play_sfx("bounce")
 			animation.play("bounce")
 
 #func _physics_process(delta: float):
