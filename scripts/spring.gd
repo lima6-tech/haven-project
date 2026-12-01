@@ -11,3 +11,8 @@ func _on_body_entered(body: Node2D) -> void:
 			body.current_state = body.state.JUMP
 			body.velocity.y = body.JUMP_VELOCITY * spring_velocity
 			animation.play("bounce")
+
+#func _physics_process(delta: float):
+	#velocity.y += gravity * delta
+#
+	#move_and_slide()
