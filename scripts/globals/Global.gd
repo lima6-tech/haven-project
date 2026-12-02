@@ -34,6 +34,7 @@ func reset_progress() -> void:
 func set_difficulty(heart_amount: int) -> void:
 	max_hearts = heart_amount
 	hearts = heart_amount
+	Hud.update_hearts()
 
 func get_button_state(level_index: int) -> ButtonState:
 	# prevent levels that are past the bounds

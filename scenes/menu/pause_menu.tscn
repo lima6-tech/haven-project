@@ -11,6 +11,12 @@
 [ext_resource type="Texture2D" uid="uid://rvn4cvp0v1hy" path="res://assets/sprites/level_select/Blank_Text_Box.png" id="7_ofnjo"]
 [ext_resource type="Texture2D" uid="uid://cqvkna7a3l8fm" path="res://assets/sprites/pause_menu/music_off.png" id="8_cmnsq"]
 [ext_resource type="Texture2D" uid="uid://bu1omb8m5xpr1" path="res://assets/sprites/pause_menu/music_off_hover.png" id="9_4hnlu"]
+[ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="12_kwdbo"]
+[ext_resource type="Texture2D" uid="uid://1hfafradmrdk" path="res://assets/sprites/menu/easy.png" id="13_0dble"]
+[ext_resource type="Texture2D" uid="uid://dr3bvv41yycip" path="res://assets/sprites/menu/standard.png" id="14_pxr7b"]
+[ext_resource type="Texture2D" uid="uid://b7yfvnww8bwwh" path="res://assets/sprites/menu/hard.png" id="15_i4h4x"]
+[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="16_tpqvs"]
+[ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="17_xenc2"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kukqi"]
 font = ExtResource("2_myx47")
@@ -21,7 +27,11 @@ font = ExtResource("2_myx47")
 font_size = 64
 font_color = Color(0.973535, 0.9735351, 0.973535, 1)
 
-[sub_resource type="LabelSettings" id="LabelSettings_cmnsq"]
+[sub_resource type="LabelSettings" id="LabelSettings_0dble"]
+font = ExtResource("2_myx47")
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_pxr7b"]
 font = ExtResource("2_myx47")
 font_size = 32
 
@@ -37,7 +47,7 @@ music_on_hover_tex = ExtResource("7_1rgno")
 music_off_tex = ExtResource("8_cmnsq")
 music_off_hover_tex = ExtResource("9_4hnlu")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1933104910]
+[node name="Mask" type="ColorRect" parent="." unique_id=1933104910]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -48,9 +58,9 @@ scale = Vector2(1, 0.9985104)
 color = Color(0, 0, 0, 0.39215687)
 
 [node name="Paused" type="Label" parent="." unique_id=1589045271]
-offset_left = 416.0
+offset_left = 456.0
 offset_top = 144.0
-offset_right = 800.0
+offset_right = 840.0
 offset_bottom = 298.0
 theme_override_font_sizes/font_size = 64
 text = "Paused"
@@ -59,10 +69,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="sfx_mute" type="TextureButton" parent="." unique_id=614858946]
-offset_left = 488.0
-offset_top = 440.0
-offset_right = 988.0
-offset_bottom = 940.0
+offset_left = 608.0
+offset_top = 448.0
+offset_right = 1108.0
+offset_bottom = 948.0
 scale = Vector2(0.25, 0.25)
 toggle_mode = true
 texture_normal = ExtResource("2_88e76")
@@ -71,10 +81,10 @@ ignore_texture_size = true
 stretch_mode = 5
 
 [node name="music_mute" type="TextureButton" parent="." unique_id=117835292]
-offset_left = 608.0
-offset_top = 440.0
-offset_right = 1108.0
-offset_bottom = 940.0
+offset_left = 728.0
+offset_top = 448.0
+offset_right = 1228.0
+offset_bottom = 948.0
 scale = Vector2(0.25, 0.25)
 toggle_mode = true
 texture_normal = ExtResource("7_71k7c")
@@ -83,18 +93,18 @@ ignore_texture_size = true
 stretch_mode = 5
 
 [node name="Resume" type="TextureButton" parent="." unique_id=19128141]
-offset_left = 376.0
+offset_left = 416.0
 offset_top = 312.0
-offset_right = 842.0
+offset_right = 882.0
 offset_bottom = 583.0
 scale = Vector2(1, 0.5)
 texture_normal = ExtResource("7_ofnjo")
 metadata/_edit_group_ = true
 
 [node name="Label2" type="Label" parent="." unique_id=1111224374]
-offset_left = 424.0
+offset_left = 456.0
 offset_top = 336.0
-offset_right = 808.0
+offset_right = 840.0
 offset_bottom = 413.0
 theme_override_font_sizes/font_size = 64
 text = "Resume"
@@ -108,20 +118,92 @@ offset_left = 16.0
 offset_top = 16.0
 offset_right = 482.0
 offset_bottom = 287.0
-scale = Vector2(1, 0.5)
+scale = Vector2(0.5, 0.25)
 texture_normal = ExtResource("7_ofnjo")
 metadata/_edit_group_ = true
 
-[node name="Label" type="Label" parent="." unique_id=115143535]
-offset_left = 181.0
-offset_top = 42.0
-offset_right = 246.0
-offset_bottom = 81.0
-scale = Vector2(2, 2)
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "HOME"
-label_settings = SubResource("LabelSettings_cmnsq")
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="Label3" type="Label" parent="." unique_id=1164078297]
+offset_left = 96.0
+offset_top = 29.0
+offset_right = 162.0
+offset_bottom = 68.0
+text = "Home"
+label_settings = ExtResource("12_kwdbo")
+metadata/_edit_group_ = true
+
+[node name="settingsbutton" type="TextureButton" parent="." unique_id=1834133136]
+offset_left = 448.0
+offset_top = 472.0
+offset_right = 768.0
+offset_bottom = 597.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("16_tpqvs")
+texture_hover = ExtResource("17_xenc2")
+
+[node name="settingspanel" type="Panel" parent="." unique_id=929394050]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -642.0
+offset_top = -360.0
+offset_right = 639.0
+offset_bottom = 365.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="easy" type="TextureButton" parent="settingspanel" unique_id=395987293]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 128.0
+offset_right = 768.5
+offset_bottom = 333.0
+texture_normal = ExtResource("13_0dble")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="medium" type="TextureButton" parent="settingspanel" unique_id=1531969116]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 320.0
+offset_right = 768.5
+offset_bottom = 430.0
+texture_normal = ExtResource("14_pxr7b")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="hard" type="TextureButton" parent="settingspanel" unique_id=1908476452]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 456.0
+offset_right = 768.5
+offset_bottom = 566.0
+texture_normal = ExtResource("15_i4h4x")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="settingspanel" unique_id=353020513]
+layout_mode = 0
+offset_left = 402.0
+offset_top = 64.0
+offset_right = 905.0
+offset_bottom = 141.0
+text = "Difficulty adjustment"
+label_settings = SubResource("LabelSettings_0dble")
+
+[node name="Label2" type="Label" parent="settingspanel" unique_id=1600206248]
+layout_mode = 0
+offset_left = 370.0
+offset_top = 616.0
+offset_right = 938.0
+offset_bottom = 693.0
+text = "Gives you more chances if you get hit by enemies"
+label_settings = SubResource("LabelSettings_pxr7b")
 
 [connection signal="pressed" from="Home" to="." method="_on_home_pressed"]
+[connection signal="pressed" from="settingsbutton" to="." method="_on_settingsbutton_pressed"]
+[connection signal="pressed" from="settingspanel/easy" to="." method="_on_easy_pressed"]
+[connection signal="pressed" from="settingspanel/medium" to="." method="_on_medium_pressed"]
+[connection signal="pressed" from="settingspanel/hard" to="." method="_on_hard_pressed"]

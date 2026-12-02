@@ -13,6 +13,15 @@
 [ext_resource type="Texture2D" uid="uid://b7yfvnww8bwwh" path="res://assets/sprites/menu/hard.png" id="11_slodj"]
 [ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="12_ykqch"]
 [ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="13_f6o2t"]
+[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="14_gxfi0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_j1024"]
+font = ExtResource("14_gxfi0")
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_5vr1w"]
+font = ExtResource("14_gxfi0")
+font_size = 32
 
 [node name="menu" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -23,7 +32,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_mypj0")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=547048324]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
 [node name="TextureRect" type="TextureRect" parent="." unique_id=40155378]
+self_modulate = Color(1, 1, 1, 0.7058824)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -54,6 +69,7 @@ texture = ExtResource("3_j1024")
 expand_mode = 1
 
 [node name="foreground" type="TextureRect" parent="foreground" unique_id=314612092]
+modulate = Color(1, 1, 1, 0.78431374)
 layout_mode = 0
 offset_left = 790.0
 offset_top = 1049.0
@@ -65,20 +81,21 @@ expand_mode = 1
 
 [node name="title" type="TextureRect" parent="foreground" unique_id=1139431115]
 layout_mode = 0
-offset_left = 1014.0
-offset_top = 204.0
-offset_right = 2014.0
-offset_bottom = 938.0
+offset_left = 934.0
+offset_top = 76.0
+offset_right = 1934.0
+offset_bottom = 810.0
 mouse_filter = 2
 texture = ExtResource("5_ik8og")
 expand_mode = 1
 
 [node name="playbutton" type="TextureButton" parent="foreground" unique_id=320027857]
+self_modulate = Color(0.95271355, 0.8053953, 0.36573324, 1)
 layout_mode = 0
-offset_left = 1478.0
-offset_top = 892.0
-offset_right = 2118.0
-offset_bottom = 1142.0
+offset_left = 1446.0
+offset_top = 796.0
+offset_right = 2086.0
+offset_bottom = 1046.0
 texture_normal = ExtResource("6_8rv5u")
 texture_hover = ExtResource("7_4w54g")
 ignore_texture_size = true
@@ -93,7 +110,19 @@ offset_bottom = 1437.0
 mouse_filter = 2
 texture = ExtResource("8_3hg5k")
 
+[node name="settingsbutton" type="TextureButton" parent="." unique_id=155112520]
+self_modulate = Color(0.95271355, 0.8053953, 0.36573324, 1)
+layout_mode = 0
+offset_left = 824.0
+offset_top = 536.0
+offset_right = 1144.0
+offset_bottom = 661.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("12_ykqch")
+texture_hover = ExtResource("13_f6o2t")
+
 [node name="settingspanel" type="Panel" parent="." unique_id=1790027454]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -109,45 +138,54 @@ grow_vertical = 2
 
 [node name="easy" type="TextureButton" parent="settingspanel" unique_id=2000953615]
 layout_mode = 0
-offset_left = 260.0
-offset_top = 313.0
-offset_right = 482.5
-offset_bottom = 518.0
+offset_left = 562.0
+offset_top = 120.0
+offset_right = 784.5
+offset_bottom = 325.0
 texture_normal = ExtResource("9_ggijx")
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="medium" type="TextureButton" parent="settingspanel" unique_id=1997116324]
 layout_mode = 0
-offset_left = 566.0
-offset_top = 361.0
-offset_right = 788.5
-offset_bottom = 471.0
+offset_left = 562.0
+offset_top = 312.0
+offset_right = 784.5
+offset_bottom = 422.0
 texture_normal = ExtResource("10_fypwm")
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="hard" type="TextureButton" parent="settingspanel" unique_id=319768084]
 layout_mode = 0
-offset_left = 872.0
-offset_top = 361.0
-offset_right = 1094.5
-offset_bottom = 471.0
+offset_left = 562.0
+offset_top = 448.0
+offset_right = 784.5
+offset_bottom = 558.0
 texture_normal = ExtResource("11_slodj")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="settingsbutton" type="TextureButton" parent="." unique_id=155112520]
+[node name="Label" type="Label" parent="settingspanel" unique_id=178333090]
 layout_mode = 0
-offset_left = 880.0
-offset_top = 189.0
-offset_right = 1200.0
-offset_bottom = 314.0
-texture_normal = ExtResource("12_ykqch")
-texture_hover = ExtResource("13_f6o2t")
+offset_left = 410.0
+offset_top = 64.0
+offset_right = 913.0
+offset_bottom = 141.0
+text = "Difficulty adjustment"
+label_settings = SubResource("LabelSettings_j1024")
+
+[node name="Label2" type="Label" parent="settingspanel" unique_id=499605076]
+layout_mode = 0
+offset_left = 370.0
+offset_top = 600.0
+offset_right = 938.0
+offset_bottom = 677.0
+text = "Gives you more chances if you get hit by enemies"
+label_settings = SubResource("LabelSettings_5vr1w")
 
 [connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
+[connection signal="pressed" from="settingsbutton" to="." method="_on_settingsbutton_pressed"]
 [connection signal="pressed" from="settingspanel/easy" to="." method="_on_easy_pressed"]
 [connection signal="pressed" from="settingspanel/medium" to="." method="_on_medium_pressed"]
 [connection signal="pressed" from="settingspanel/hard" to="." method="_on_hard_pressed"]
-[connection signal="pressed" from="settingsbutton" to="." method="_on_settingsbutton_pressed"]

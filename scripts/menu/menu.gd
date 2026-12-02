@@ -29,10 +29,11 @@ func _on_playbutton_pressed() -> void:
 	Parallax2d.visible = true
 
 	Hud.update_hearts()
-	Hud.change_visible(true)
 
 	await Fade.play("fade_out")
 
+	Hud.change_visible(true)
+	
 	get_tree().change_scene_to_file("res://scenes/levels/1.tscn")
 
 	Audio.crossfade_to_music("game")

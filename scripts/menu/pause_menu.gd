@@ -20,13 +20,15 @@ const UNPAUSED_MUSIC_DB := -9.0
 @onready var music_button: TextureButton = $music_mute
 @onready var sfx_button: TextureButton = $sfx_mute
 @onready var resume_button: BaseButton = $Resume
+@onready var settings_panel: Panel = $settingspanel
 
 var _music_bus_idx: int
 var _sfx_bus_idx: int
 
 func _ready() -> void:
 	hide()
-	
+	$settingspanel.visible = false
+
 	_music_bus_idx = AudioServer.get_bus_index(MUSIC_BUS)
 	_sfx_bus_idx = AudioServer.get_bus_index(SFX_BUS)
 
@@ -105,3 +107,18 @@ func _on_home_pressed() -> void:
 	self.visible = false
 
 	get_tree().change_scene_to_file("res://scenes/menu/level_select.tscn")
+
+func _on_settingsbutton_pressed() -> void:
+	settings_panel.visible = !settings_panel.visible
+
+func _on_easy_pressed() -> void:
+	Global.set_difficulty(5)
+	settings_panel.visible = false
+
+func _on_medium_pressed() -> void:
+	Global.set_difficulty(3)
+	settings_panel.visible = false
+
+func _on_hard_pressed() -> void:
+	Global.set_difficulty(1)
+	settings_panel.visible = false
