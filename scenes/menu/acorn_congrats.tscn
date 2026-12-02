@@ -47,3 +47,5 @@ offset_bottom = 645.0
 text = "Back home"
 label_settings = SubResource("LabelSettings_io5dj")
 metadata/_edit_group_ = true
+
+[connection signal="pressed" from="acorn_button" to="." method="_on_acorn_button_pressed"]

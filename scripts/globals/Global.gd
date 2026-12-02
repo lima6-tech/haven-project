@@ -9,10 +9,12 @@ var unlocked_level: int = 0
 
 var collected_acorns: Array[bool] = []
 var acorn_found_this_run: bool = false  # Set to true when the player picks up the acorn in a level
-var acorn_amount: int = 0
+var acorn_amount: int = 10
 
 var max_hearts: int = 3
 var hearts: int = 3
+
+var congrats_shown: bool = false
 
 const WAKE_ACTIONS: Array[StringName] = ["move_left", "move_right", "press_down"]
 
@@ -25,7 +27,9 @@ func reset_progress() -> void:
 
 	collected_acorns.resize(TOTAL_LEVELS)
 	collected_acorns.fill(false)
-	acorn_amount = 0
+	acorn_amount = 10
+
+	congrats_shown = false
 
 func set_difficulty(heart_amount: int) -> void:
 	max_hearts = heart_amount
@@ -65,5 +69,3 @@ func _finish_level() -> void:
 	current_level = mini(current_level + 1, TOTAL_LEVELS - 1)
 
 	get_tree().change_scene_to_file("res://scenes/menu/level_select.tscn")
-
-	await Fade.play("fade_in")

@@ -22,12 +22,12 @@ buses/default_bus_layout="uid://cg2y5g6qel0ps"
 
 [autoload]
 
-Global="*uid://cfss2buyum8v6"
 Audio="*uid://bd5scpngrwiem"
 Hud="*uid://csauen1cdw4dh"
 Parallax2d="*uid://b1iemxran7rih"
 Fade="*uid://c7od8s4n5gw0e"
 PauseMenu="*uid://dulo0ngvlnmey"
+Global="*uid://cfss2buyum8v6"
 
 [display]
 
