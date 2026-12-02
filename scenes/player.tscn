@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://dbxxqbjj606hu" path="res://scripts/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://b07i7yypjqcxa" path="res://assets/sprites/Player_Sprites.png" id="2_g2els"]
-[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="2_qlg0r"]
 [ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="3_tuyoq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
@@ -24,6 +23,10 @@ region = Rect2(0, 128, 128, 128)
 [sub_resource type="AtlasTexture" id="AtlasTexture_qlg0r"]
 atlas = ExtResource("2_g2els")
 region = Rect2(128, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjrip"]
+atlas = ExtResource("2_g2els")
+region = Rect2(384, 128, 128, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2hs0m"]
 animations = [{
@@ -67,7 +70,10 @@ animations = [{
 "name": &"slam",
 "speed": 10.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjrip")
+}],
 "loop": 1,
 "name": &"sleep",
 "speed": 5.0
@@ -84,18 +90,16 @@ z_index = 5
 collision_layer = 2
 script = ExtResource("1_g2els")
 
-[node name="Arrow" type="Sprite2D" parent="." unique_id=1047230422]
-position = Vector2(0, -73)
-scale = Vector2(0.209375, 0.282)
-texture = ExtResource("2_qlg0r")
-
-[node name="Label" type="Label" parent="Arrow" unique_id=798226922]
-offset_left = -100.298515
-offset_top = -24.822695
-offset_right = 108.701485
-offset_bottom = 14.177305
-text = "arrow image here"
+[node name="Label" type="Label" parent="." unique_id=798226922]
+offset_left = -52.0
+offset_top = -72.0
+offset_right = 157.0
+offset_bottom = -33.0
+scale = Vector2(0.5, 0.5)
+text = "Press to start"
 label_settings = ExtResource("3_tuyoq")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=549937233 groups=["player"]]
 position = Vector2(1.9999999, -23.999996)

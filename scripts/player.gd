@@ -25,7 +25,7 @@ enum state { JUMP, FALL, SLAM, DEAD, SLEEP, WIN }
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var timer = $Timer
 @onready var collision: CollisionShape2D = $CollisionShape2D
-@onready var arrow: Sprite2D = $Arrow
+@onready var arrow = $Label
 
 var victory_target: Vector2 = Vector2.ZERO
 var has_landed_win: bool = false
@@ -178,7 +178,7 @@ func animate() -> void:
 		state.DEAD:
 			animated_sprite.play("die")
 		state.SLEEP:
-			animated_sprite.play("idle")
+			animated_sprite.play("sleep")
 		state.WIN:
 			animated_sprite.play("idle")
 	
