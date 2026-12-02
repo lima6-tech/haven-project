@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://conyy1hw0ryy5"]
 
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_klc73"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="1_klc73"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ljm8n"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/enemies/unkillable.tscn" id="3_n313d"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="4_klc73"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="6_ljm8n"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="4_klc73"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="6_ljm8n"]
 
 [node name="5" type="Node2D" unique_id=1109285222]
 

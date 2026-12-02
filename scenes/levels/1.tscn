@@ -1,11 +1,11 @@
 [gd_scene format=4 uid="uid://3rb0bp8r5rar"]
 
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="1_uiw71"]
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="2_t3mkv"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="2_t3mkv"]
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="3_cddsv"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="5_cddsv"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="6_sc0rx"]
-[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/camera.tscn" id="7_kpjit"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="5_cddsv"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="6_sc0rx"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/globals/camera.tscn" id="7_kpjit"]
 
 [node name="1" type="Node2D" unique_id=408521182]
 

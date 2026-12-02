@@ -64,6 +64,6 @@ func _finish_level() -> void:
 	unlocked_level = maxi(unlocked_level, current_level + 1)
 	current_level = mini(current_level + 1, TOTAL_LEVELS - 1)
 
-	get_tree().change_scene_to_file("res://scenes/level_select.tscn")
+	get_tree().change_scene_to_file("res://scenes/menu/level_select.tscn")
 
 	await Fade.play("fade_in")

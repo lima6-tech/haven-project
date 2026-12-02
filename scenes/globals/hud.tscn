@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://csauen1cdw4dh"]
 
-[ext_resource type="Script" uid="uid://btwhnxbay4vvk" path="res://scripts/hud.gd" id="1_5ysmq"]
+[ext_resource type="Script" uid="uid://btwhnxbay4vvk" path="res://scripts/globals/hud.gd" id="1_5ysmq"]
 [ext_resource type="Texture2D" uid="uid://dbuu6bqnhefmw" path="res://assets/sprites/UI/Heart Full.png" id="1_oo0fn"]
 [ext_resource type="Texture2D" uid="uid://dnd0php5deywo" path="res://assets/sprites/UI/Heart Empty.png" id="2_5ysmq"]
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="4_6fi6k"]
 [ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/level/Acorn.png" id="5_uo2fv"]
-[ext_resource type="PackedScene" uid="uid://s2ffd2ruckax" path="res://scenes/dialogue.tscn" id="6_047uy"]
+[ext_resource type="PackedScene" uid="uid://s2ffd2ruckax" path="res://scenes/globals/dialogue.tscn" id="6_047uy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5ysmq"]
 atlas = ExtResource("2_5ysmq")

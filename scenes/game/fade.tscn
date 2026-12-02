@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7od8s4n5gw0e"]
 
-[ext_resource type="Script" uid="uid://b3lb3qbvnfqun" path="res://scripts/fade.gd" id="1_nukjo"]
+[ext_resource type="Script" uid="uid://b3lb3qbvnfqun" path="res://scripts/game/fade.gd" id="1_nukjo"]
 
 [sub_resource type="Animation" id="Animation_gv43q"]
 length = 0.001

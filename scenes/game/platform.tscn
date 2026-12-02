@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://drvqlgr6mcdtb"]
 
-[ext_resource type="Script" uid="uid://ddbabclr0s27s" path="res://scripts/platform.gd" id="1_nlgqw"]
+[ext_resource type="Script" uid="uid://ddbabclr0s27s" path="res://scripts/game/platform.gd" id="1_nlgqw"]
 [ext_resource type="Texture2D" uid="uid://c86spmycowepr" path="res://assets/sprites/level/All_Tiles.png" id="2_nlgqw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]

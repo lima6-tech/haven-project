@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://gc4sdccwy6x0"]
 
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_ijh0y"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="1_ijh0y"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ql3nd"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="6_ijh0y"]
-[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/camera.tscn" id="6_mp0kl"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="8_g3chb"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="6_ijh0y"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/globals/camera.tscn" id="6_mp0kl"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="8_g3chb"]
 
 [node name="2" type="Node2D" unique_id=1109285222]
 

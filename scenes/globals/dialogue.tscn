@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://s2ffd2ruckax"]
 
-[ext_resource type="Script" uid="uid://bbf6tykuu11nf" path="res://scripts/dialogue.gd" id="1_3n4vj"]
+[ext_resource type="Script" uid="uid://bbf6tykuu11nf" path="res://scripts/globals/dialogue.gd" id="1_3n4vj"]
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="1_jwyou"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_3n4vj"]

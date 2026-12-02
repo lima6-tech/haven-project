@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://balrqxq2dmvwd"]
 
 [ext_resource type="Texture2D" uid="uid://dtaud51w8ggm3" path="res://assets/sprites/level/Mushroom.png" id="2_6vrsj"]
-[ext_resource type="Script" uid="uid://cgxtl41ptfnfg" path="res://scripts/spring.gd" id="2_f6w1c"]
+[ext_resource type="Script" uid="uid://cgxtl41ptfnfg" path="res://scripts/game/spring.gd" id="2_f6w1c"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pjw23"]
 size = Vector2(64, 55)

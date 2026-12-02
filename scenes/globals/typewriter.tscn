@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://o5hffu7wl8oh"]
 
-[ext_resource type="Script" uid="uid://cjuh4u1qt3sqc" path="res://scripts/typewriter.gd" id="1_knay3"]
+[ext_resource type="Script" uid="uid://cjuh4u1qt3sqc" path="res://scripts/globals/typewriter.gd" id="1_knay3"]
 
 [node name="Typewriter" type="Node2D" unique_id=239621150]
 script = ExtResource("1_knay3")

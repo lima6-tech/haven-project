@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://csormafq3kweu"]
 
-[ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu.gd" id="1_70i5f"]
-[ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/menu/menu_backdrop.png" id="1_mhnvy"]
-[ext_resource type="Texture2D" uid="uid://bmgecmxjclx0f" path="res://assets/sprites/menu/menu_title.png" id="2_4ytvr"]
-[ext_resource type="Texture2D" uid="uid://dfnmro03bdu4h" path="res://assets/sprites/menu/menu_daven.png" id="2_i6lef"]
-[ext_resource type="Texture2D" uid="uid://ddnevvmyb1ip" path="res://assets/sprites/menu/foreground 1.png" id="3_70i5f"]
-[ext_resource type="Texture2D" uid="uid://b4tuoqlceajtb" path="res://assets/sprites/menu/play click.png" id="3_g3eks"]
-[ext_resource type="Texture2D" uid="uid://bam76gmqmvow3" path="res://assets/sprites/menu/play_hover.png" id="4_v86rl"]
-[ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="6_mj5lg"]
-[ext_resource type="Texture2D" uid="uid://dxlvj4pfgolv6" path="res://assets/sprites/menu/menu_dino.png" id="8_ufwb2"]
-[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="9_6cdou"]
-[ext_resource type="Texture2D" uid="uid://1hfafradmrdk" path="res://assets/sprites/menu/easy.png" id="9_i42df"]
-[ext_resource type="Texture2D" uid="uid://dr3bvv41yycip" path="res://assets/sprites/menu/standard.png" id="10_7jp70"]
-[ext_resource type="Texture2D" uid="uid://b7yfvnww8bwwh" path="res://assets/sprites/menu/hard.png" id="11_mxgkd"]
+[ext_resource type="Script" uid="uid://djd2de4j6yn5a" path="res://scripts/menu/menu.gd" id="1_mypj0"]
+[ext_resource type="Texture2D" uid="uid://dalcyh2c4rk8w" path="res://assets/sprites/menu/menu_backdrop.png" id="2_gxfi0"]
+[ext_resource type="Texture2D" uid="uid://dfnmro03bdu4h" path="res://assets/sprites/menu/menu_daven.png" id="3_j1024"]
+[ext_resource type="Texture2D" uid="uid://ddnevvmyb1ip" path="res://assets/sprites/menu/foreground 1.png" id="4_5vr1w"]
+[ext_resource type="Texture2D" uid="uid://bmgecmxjclx0f" path="res://assets/sprites/menu/menu_title.png" id="5_ik8og"]
+[ext_resource type="Texture2D" uid="uid://b4tuoqlceajtb" path="res://assets/sprites/menu/play click.png" id="6_8rv5u"]
+[ext_resource type="Texture2D" uid="uid://bam76gmqmvow3" path="res://assets/sprites/menu/play_hover.png" id="7_4w54g"]
+[ext_resource type="Texture2D" uid="uid://dxlvj4pfgolv6" path="res://assets/sprites/menu/menu_dino.png" id="8_3hg5k"]
+[ext_resource type="Texture2D" uid="uid://1hfafradmrdk" path="res://assets/sprites/menu/easy.png" id="9_ggijx"]
+[ext_resource type="Texture2D" uid="uid://dr3bvv41yycip" path="res://assets/sprites/menu/standard.png" id="10_fypwm"]
+[ext_resource type="Texture2D" uid="uid://b7yfvnww8bwwh" path="res://assets/sprites/menu/hard.png" id="11_slodj"]
+[ext_resource type="Texture2D" uid="uid://cs4jk5uby4sbd" path="res://assets/sprites/menu/settings click.png" id="12_ykqch"]
+[ext_resource type="Texture2D" uid="uid://den8g08tr1arx" path="res://assets/sprites/menu/settings_hover.png" id="13_f6o2t"]
 
 [node name="menu" type="Control" unique_id=1802180330]
 layout_mode = 3
@@ -21,7 +21,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_70i5f")
+script = ExtResource("1_mypj0")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=40155378]
 layout_mode = 1
@@ -30,7 +30,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_mhnvy")
+texture = ExtResource("2_gxfi0")
 expand_mode = 1
 stretch_mode = 6
 
@@ -50,7 +50,7 @@ offset_top = 357.0
 offset_right = 1046.0
 offset_bottom = 1243.0
 mouse_filter = 2
-texture = ExtResource("2_i6lef")
+texture = ExtResource("3_j1024")
 expand_mode = 1
 
 [node name="foreground" type="TextureRect" parent="foreground" unique_id=314612092]
@@ -60,7 +60,7 @@ offset_top = 1049.0
 offset_right = 1920.625
 offset_bottom = 1437.125
 mouse_filter = 2
-texture = ExtResource("3_70i5f")
+texture = ExtResource("4_5vr1w")
 expand_mode = 1
 
 [node name="title" type="TextureRect" parent="foreground" unique_id=1139431115]
@@ -70,7 +70,7 @@ offset_top = 204.0
 offset_right = 2014.0
 offset_bottom = 938.0
 mouse_filter = 2
-texture = ExtResource("2_4ytvr")
+texture = ExtResource("5_ik8og")
 expand_mode = 1
 
 [node name="playbutton" type="TextureButton" parent="foreground" unique_id=320027857]
@@ -79,8 +79,8 @@ offset_left = 1478.0
 offset_top = 892.0
 offset_right = 2118.0
 offset_bottom = 1142.0
-texture_normal = ExtResource("3_g3eks")
-texture_hover = ExtResource("4_v86rl")
+texture_normal = ExtResource("6_8rv5u")
+texture_hover = ExtResource("7_4w54g")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -91,7 +91,7 @@ offset_top = 828.0
 offset_right = 2515.0
 offset_bottom = 1437.0
 mouse_filter = 2
-texture = ExtResource("8_ufwb2")
+texture = ExtResource("8_3hg5k")
 
 [node name="settingspanel" type="Panel" parent="." unique_id=1790027454]
 layout_mode = 1
@@ -113,7 +113,7 @@ offset_left = 260.0
 offset_top = 313.0
 offset_right = 482.5
 offset_bottom = 518.0
-texture_normal = ExtResource("9_i42df")
+texture_normal = ExtResource("9_ggijx")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -123,7 +123,7 @@ offset_left = 566.0
 offset_top = 361.0
 offset_right = 788.5
 offset_bottom = 471.0
-texture_normal = ExtResource("10_7jp70")
+texture_normal = ExtResource("10_fypwm")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -133,7 +133,7 @@ offset_left = 872.0
 offset_top = 361.0
 offset_right = 1094.5
 offset_bottom = 471.0
-texture_normal = ExtResource("11_mxgkd")
+texture_normal = ExtResource("11_slodj")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -143,8 +143,8 @@ offset_left = 880.0
 offset_top = 189.0
 offset_right = 1200.0
 offset_bottom = 314.0
-texture_normal = ExtResource("9_6cdou")
-texture_hover = ExtResource("6_mj5lg")
+texture_normal = ExtResource("12_ykqch")
+texture_hover = ExtResource("13_f6o2t")
 
 [connection signal="pressed" from="foreground/playbutton" to="." method="_on_playbutton_pressed"]
 [connection signal="pressed" from="settingspanel/easy" to="." method="_on_easy_pressed"]

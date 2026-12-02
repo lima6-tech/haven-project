@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://cg2mkh4ao2c8k"]
 
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="1_veeug"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="2_logfc"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="1_veeug"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="2_logfc"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_p4itv"]
-[ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/spring.tscn" id="3_veeug"]
-[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/platform.tscn" id="4_p4itv"]
+[ext_resource type="PackedScene" uid="uid://balrqxq2dmvwd" path="res://scenes/game/spring.tscn" id="3_veeug"]
+[ext_resource type="PackedScene" uid="uid://drvqlgr6mcdtb" path="res://scenes/game/platform.tscn" id="4_p4itv"]
 [ext_resource type="PackedScene" uid="uid://ci5505cxd3vhv" path="res://scenes/enemies/killzone.tscn" id="5_v7p68"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_csx81"]

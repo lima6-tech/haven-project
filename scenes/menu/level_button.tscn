@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b64ie12pfxouj"]
 
-[ext_resource type="Script" uid="uid://cltbh8cdsom1n" path="res://scripts/level_button.gd" id="2_o8246"]
+[ext_resource type="Script" uid="uid://cltbh8cdsom1n" path="res://scripts/menu/level_button.gd" id="2_o8246"]
 [ext_resource type="Texture2D" uid="uid://bvteo3pf3fl3j" path="res://assets/sprites/level_select/Select_Closed_Locked.png" id="3_nfgsp"]
 [ext_resource type="Texture2D" uid="uid://qwvliqqt8cts" path="res://assets/sprites/level_select/Select_Open_Next.png" id="4_b0rp6"]
 [ext_resource type="Texture2D" uid="uid://dn32drkie3mm2" path="res://assets/sprites/level_select/Select_Open_Locked_.png" id="5_6acxe"]

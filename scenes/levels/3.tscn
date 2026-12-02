@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://3rb0bp8r5rar"]
 
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="1_6k4c4"]
-[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/tilemap.tscn" id="2_mx7cr"]
+[ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="2_mx7cr"]
 [ext_resource type="LabelSettings" uid="uid://cm4fhwtli85nr" path="res://settings/new_label_settings.tres" id="3_s5tjy"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/enemies/unkillable.tscn" id="4_wk5vn"]
-[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/flag.tscn" id="5_kt1qv"]
+[ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="5_kt1qv"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/enemies/killable.tscn" id="6_souht"]
-[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/camera.tscn" id="8_s5tjy"]
-[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/acorn.tscn" id="8_wk5vn"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/globals/camera.tscn" id="8_s5tjy"]
+[ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="8_wk5vn"]
 
 [node name="3" type="Node2D" unique_id=1022860057]
 

@@ -1,45 +1,45 @@
 [gd_scene format=3 uid="uid://bu380x547kfn3"]
 
-[ext_resource type="Script" uid="uid://beqcrsy8u4c3b" path="res://scripts/level_select.gd" id="1_chg43"]
-[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_p0wlc"]
-[ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/level_button.tscn" id="3_2epne"]
-[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/level/Acorn.png" id="3_rif6e"]
-[ext_resource type="Texture2D" uid="uid://rvn4cvp0v1hy" path="res://assets/sprites/level_select/Blank_Text_Box.png" id="4_chg43"]
+[ext_resource type="Script" uid="uid://beqcrsy8u4c3b" path="res://scripts/menu/level_select.gd" id="1_omoxr"]
+[ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_uid7e"]
+[ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/menu/level_button.tscn" id="3_1a6j8"]
+[ext_resource type="Texture2D" uid="uid://rvn4cvp0v1hy" path="res://assets/sprites/level_select/Blank_Text_Box.png" id="4_6fmfl"]
+[ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/level/Acorn.png" id="5_4n0ro"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rif6e"]
-font = ExtResource("2_p0wlc")
+font = ExtResource("2_uid7e")
 font_size = 64
 
 [sub_resource type="LabelSettings" id="LabelSettings_2epne"]
-font = ExtResource("2_p0wlc")
+font = ExtResource("2_uid7e")
 font_size = 256
 
 [sub_resource type="LabelSettings" id="LabelSettings_chg43"]
-font = ExtResource("2_p0wlc")
+font = ExtResource("2_uid7e")
 font_size = 64
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r77uv"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(0, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4nqmc"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7plkq"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(128, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ckc44"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(128, 64, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o2xx4"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(64, 64, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_htctk"]
-atlas = ExtResource("3_rif6e")
+atlas = ExtResource("5_4n0ro")
 region = Rect2(0, 64, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6fjch"]
@@ -75,7 +75,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_chg43")
+script = ExtResource("1_omoxr")
 
 [node name="Title" type="Label" parent="." unique_id=1290061114]
 layout_mode = 0
@@ -104,7 +104,7 @@ scale = Vector2(0.25, 0.25)
 theme_override_constants/separation = 128
 metadata/_edit_group_ = true
 
-[node name="level_button" parent="Levels/Row1" unique_id=1642820629 instance=ExtResource("3_2epne")]
+[node name="level_button" parent="Levels/Row1" unique_id=1642820629 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_scene_path = "uid://3rb0bp8r5rar"
 metadata/_edit_group_ = true
@@ -118,7 +118,7 @@ offset_bottom = 468.0
 text = "1"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button2" parent="Levels/Row1" unique_id=436807093 instance=ExtResource("3_2epne")]
+[node name="level_button2" parent="Levels/Row1" unique_id=436807093 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 1
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -133,7 +133,7 @@ offset_bottom = 468.0
 text = "2"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button3" parent="Levels/Row1" unique_id=2026780687 instance=ExtResource("3_2epne")]
+[node name="level_button3" parent="Levels/Row1" unique_id=2026780687 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 2
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -148,7 +148,7 @@ offset_bottom = 468.0
 text = "3"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button4" parent="Levels/Row1" unique_id=1161342726 instance=ExtResource("3_2epne")]
+[node name="level_button4" parent="Levels/Row1" unique_id=1161342726 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 3
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -163,7 +163,7 @@ offset_bottom = 468.0
 text = "4"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button5" parent="Levels/Row1" unique_id=403263017 instance=ExtResource("3_2epne")]
+[node name="level_button5" parent="Levels/Row1" unique_id=403263017 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 4
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -188,7 +188,7 @@ scale = Vector2(0.25, 0.25)
 theme_override_constants/separation = 128
 metadata/_edit_group_ = true
 
-[node name="level_button6" parent="Levels/Row2" unique_id=1219766516 instance=ExtResource("3_2epne")]
+[node name="level_button6" parent="Levels/Row2" unique_id=1219766516 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 5
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -203,7 +203,7 @@ offset_bottom = 468.0
 text = "6"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button7" parent="Levels/Row2" unique_id=622096641 instance=ExtResource("3_2epne")]
+[node name="level_button7" parent="Levels/Row2" unique_id=622096641 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 6
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -218,7 +218,7 @@ offset_bottom = 468.0
 text = "7"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button8" parent="Levels/Row2" unique_id=1645343112 instance=ExtResource("3_2epne")]
+[node name="level_button8" parent="Levels/Row2" unique_id=1645343112 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 7
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -233,7 +233,7 @@ offset_bottom = 468.0
 text = "8"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button9" parent="Levels/Row2" unique_id=604115036 instance=ExtResource("3_2epne")]
+[node name="level_button9" parent="Levels/Row2" unique_id=604115036 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 8
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -248,7 +248,7 @@ offset_bottom = 468.0
 text = "9"
 label_settings = SubResource("LabelSettings_2epne")
 
-[node name="level_button10" parent="Levels/Row2" unique_id=893507059 instance=ExtResource("3_2epne")]
+[node name="level_button10" parent="Levels/Row2" unique_id=893507059 instance=ExtResource("3_1a6j8")]
 layout_mode = 2
 level_index = 9
 level_scene_path = "uid://3rb0bp8r5rar"
@@ -271,7 +271,7 @@ offset_top = 584.0
 offset_right = 1410.0
 offset_bottom = 855.0
 scale = Vector2(1, 0.5)
-texture_normal = ExtResource("4_chg43")
+texture_normal = ExtResource("4_6fmfl")
 
 [node name="Label" type="Label" parent="." unique_id=1411944541]
 layout_mode = 0

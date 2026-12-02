@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bg444vsseweyw"]
 
-[ext_resource type="Script" uid="uid://3im03jpia4ta" path="res://scripts/flag.gd" id="1_32e5v"]
+[ext_resource type="Script" uid="uid://3im03jpia4ta" path="res://scripts/game/flag.gd" id="1_32e5v"]
 [ext_resource type="Texture2D" uid="uid://hvekgibj3m7e" path="res://assets/sprites/level/Dino_Flag.png" id="2_32e5v"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_32e5v"]
