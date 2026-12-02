@@ -25,13 +25,16 @@ func _on_hard_pressed() -> void:
 
 func _on_playbutton_pressed() -> void:
 	Global.hearts = Global.max_hearts
-	Hud.update_hearts()
-	Hud.visible = true
+
 	Parallax2d.visible = true
-	
+
+	Hud.update_hearts()
+	Hud.change_visible(true)
+
 	await Fade.play("fade_out")
 
 	get_tree().change_scene_to_file("res://scenes/levels/1.tscn")
+
 	Audio.crossfade_to_music("game")
 
 	await Fade.play("fade_in")

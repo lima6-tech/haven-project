@@ -8,7 +8,6 @@ func _on_body_entered(body: Node2D) -> void:
 	collision_shape.set_deferred("disabled", true)
 
 	Global.acorn_found_this_run = true
-
 	Audio.play_sfx("collect")
 	Fade.play("white_flash")
 

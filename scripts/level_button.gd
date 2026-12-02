@@ -37,8 +37,9 @@ func _on_pressed() -> void:
 	await Fade.play("fade_out")
 
 	Global.current_level = level_index
-	print(level_index)
 	Global.acorn_found_this_run = false
+
+	Hud.change_visible(true)
 
 	if level_scene_path != "":
 		get_tree().change_scene_to_file("res://scenes/levels/" + str(level_index + 1) + ".tscn")

@@ -9,6 +9,7 @@ extends CanvasLayer
 ]
 
 func _ready() -> void:
+	self.visible = false
 	update_hearts()
 
 func update_hearts() -> void:
@@ -21,3 +22,6 @@ func update_hearts() -> void:
 				heart_nodes[i].play("empty")
 		else:
 			heart_nodes[i].visible = false
+
+func change_visible(is_visible: bool) -> void:
+	self.visible = is_visible

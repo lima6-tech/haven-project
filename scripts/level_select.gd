@@ -2,9 +2,9 @@ extends Control
 
 @onready var label: Label = $Label
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Audio.crossfade_to_music("menu")
+	Hud.change_visible(false)
 	update_acorn_label()
 
 func update_acorn_label() -> void:

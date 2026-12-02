@@ -97,3 +97,10 @@ func _apply_button_textures(
 	btn.texture_normal = main_tex
 	btn.texture_pressed = main_tex
 	btn.texture_hover = hover_tex
+
+func _on_home_pressed() -> void:
+	get_tree().paused = false
+
+	await Fade.play("fade_out")
+	get_tree().change_scene_to_file("res://scenes/level_select.tscn")
+	await Fade.play("fade_in")
