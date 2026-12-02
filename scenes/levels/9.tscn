@@ -47,7 +47,7 @@ spring_velocity = 2.0
 
 [node name="Platform2" parent="Level/Platforms" unique_id=1510876127 node_paths=PackedStringArray("rect") instance=ExtResource("5_fhc31")]
 position = Vector2(1824, -1352)
-speed = 300.0
+speed = 280.0
 rect = NodePath("ColorRect")
 
 [node name="ColorRect" type="ColorRect" parent="Level/Platforms/Platform2" unique_id=1966025195]
@@ -57,7 +57,7 @@ offset_right = 288.0
 offset_bottom = 56.0
 
 [node name="Platform3" parent="Level/Platforms" unique_id=2049616523 node_paths=PackedStringArray("rect") instance=ExtResource("5_fhc31")]
-position = Vector2(2568, -3144)
+position = Vector2(2568, -3064)
 speed = 120.0
 rect = NodePath("ColorRect")
 

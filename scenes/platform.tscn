@@ -6,6 +6,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
 size = Vector2(190, 30)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nlgqw"]
+size = Vector2(190, 17)
+
 [node name="Platform" type="AnimatableBody2D" unique_id=1851938602]
 script = ExtResource("1_nlgqw")
 
@@ -18,3 +21,13 @@ region_rect = Rect2(448, 160, 192, 32)
 position = Vector2(0.5, -1)
 shape = SubResource("RectangleShape2D_s8bxr")
 one_way_collision = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2009238358]
+position = Vector2(0.5, -1)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=200288331]
+position = Vector2(0.5, -22.5)
+shape = SubResource("RectangleShape2D_nlgqw")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_body_entered"]
