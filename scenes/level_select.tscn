@@ -4,10 +4,15 @@
 [ext_resource type="FontFile" uid="uid://dgasvvkeokfqn" path="res://assets/fonts/ATP-Pleasurize-Exfonta21d.otf" id="2_p0wlc"]
 [ext_resource type="PackedScene" uid="uid://b64ie12pfxouj" path="res://scenes/level_button.tscn" id="3_2epne"]
 [ext_resource type="Texture2D" uid="uid://cv2g851rvbgha" path="res://assets/sprites/level/Acorn.png" id="3_rif6e"]
+[ext_resource type="Texture2D" uid="uid://rvn4cvp0v1hy" path="res://assets/sprites/level_select/Blank_Text_Box.png" id="4_chg43"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_rif6e"]
 font = ExtResource("2_p0wlc")
 font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_2epne"]
+font = ExtResource("2_p0wlc")
+font_size = 256
 
 [sub_resource type="LabelSettings" id="LabelSettings_chg43"]
 font = ExtResource("2_p0wlc")
@@ -63,10 +68,6 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="LabelSettings" id="LabelSettings_2epne"]
-font = ExtResource("2_p0wlc")
-font_size = 256
-
 [node name="Level_select" type="Control" unique_id=1052490050]
 layout_mode = 3
 anchors_preset = 15
@@ -85,21 +86,6 @@ offset_bottom = 170.0
 text = "Haven forest"
 label_settings = SubResource("LabelSettings_rif6e")
 horizontal_alignment = 1
-
-[node name="Label" type="Label" parent="." unique_id=1411944541]
-layout_mode = 0
-offset_left = 1120.0
-offset_top = 624.0
-offset_right = 1267.0
-offset_bottom = 701.0
-text = "10/10"
-label_settings = SubResource("LabelSettings_chg43")
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Label" unique_id=1765250944]
-position = Vector2(-32, 40)
-sprite_frames = SubResource("SpriteFrames_6fjch")
-autoplay = "default"
-frame_progress = 0.30427706
 
 [node name="Levels" type="Control" parent="." unique_id=177645345]
 anchors_preset = 0
@@ -277,3 +263,29 @@ offset_bottom = 468.0
 text = "10"
 label_settings = SubResource("LabelSettings_2epne")
 horizontal_alignment = 1
+
+[node name="acorn_button" type="TextureButton" parent="." unique_id=1871996416]
+layout_mode = 0
+offset_left = 944.0
+offset_top = 584.0
+offset_right = 1410.0
+offset_bottom = 855.0
+scale = Vector2(1, 0.5)
+texture_normal = ExtResource("4_chg43")
+
+[node name="Label" type="Label" parent="." unique_id=1411944541]
+layout_mode = 0
+offset_left = 1079.0
+offset_top = 613.0
+offset_right = 1226.0
+offset_bottom = 690.0
+text = "10/10"
+label_settings = SubResource("LabelSettings_chg43")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Label" unique_id=1765250944]
+position = Vector2(-32, 40)
+sprite_frames = SubResource("SpriteFrames_6fjch")
+autoplay = "default"
+frame_progress = 0.30427706
+
+[connection signal="pressed" from="acorn_button" to="." method="_on_acorn_button_pressed"]
