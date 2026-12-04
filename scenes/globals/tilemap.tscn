@@ -3,6 +3,31 @@
 [ext_resource type="Texture2D" uid="uid://c86spmycowepr" path="res://assets/sprites/level/All_Tiles.png" id="1_38yc0"]
 [ext_resource type="PackedScene" uid="uid://cgns66wsiyg6q" path="res://scenes/game/breakable.tscn" id="2_38yc0"]
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ivn82"]
+texture = ExtResource("1_38yc0")
+texture_region_size = Vector2i(64, 64)
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+5:0/animation_frame_0/duration = 1.0
+5:0/animation_frame_1/duration = 1.0
+5:0/animation_frame_2/duration = 1.0
+5:0/animation_frame_3/duration = 1.0
+5:0/0 = 0
+
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_fofut"]
 resource_name = "breakable"
 scenes/1/scene = ExtResource("2_38yc0")
@@ -150,6 +175,22 @@ texture_region_size = Vector2i(64, 64)
 2:5/0/terrains_peering_bit/top_left_corner = 0
 2:5/0/terrains_peering_bit/top_side = 0
 2:5/0/terrains_peering_bit/top_right_corner = 0
+18:1/0 = 0
+18:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+17:4/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_xrivr"]
 tile_size = Vector2i(64, 64)
@@ -162,6 +203,7 @@ terrain_set_0/terrain_0/name = "Terrain 0"
 terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
 sources/1 = SubResource("TileSetScenesCollectionSource_fofut")
 sources/2 = SubResource("TileSetAtlasSource_fofut")
+sources/0 = SubResource("TileSetAtlasSource_ivn82")
 
 [node name="TileMapLayer" type="TileMapLayer" unique_id=1604808844]
 tile_set = SubResource("TileSet_xrivr")
