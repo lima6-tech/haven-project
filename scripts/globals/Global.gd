@@ -27,7 +27,7 @@ func reset_progress() -> void:
 
 	collected_acorns.resize(TOTAL_LEVELS)
 	collected_acorns.fill(false)
-	acorn_amount = 0
+	acorn_amount = 8
 
 	congrats_shown = false
 

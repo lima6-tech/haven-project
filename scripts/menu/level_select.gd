@@ -22,5 +22,11 @@ func update_acorn_label() -> void:
 
 func _on_acorn_button_pressed() -> void:
 	if Global.acorn_amount >= 8:
-		print("acorn button")
-		pass
+		await Fade.play("fade_out")
+
+		Global.acorn_found_this_run = false
+
+		Hud.change_visible(true)
+
+		get_tree().change_scene_to_file("res://scenes/levels/10.tscn")
+		await Fade.play("fade_in")
