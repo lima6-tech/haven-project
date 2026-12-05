@@ -28,3 +28,9 @@ Hey! You Know I Bounce Back Fast is officially published on itch.io, [Click to P
 |<img width="500" height="160" alt="image" src="https://github.com/user-attachments/assets/b0e6797a-105c-49f1-9863-781a2e1f1562" /> | <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/b70b8111-e19e-4256-a56c-135b801e771c" /> |
 |<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c37732e9-33c6-4dce-bf40-d41cb512158b" /> | <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/646c45a5-7eb3-4b3f-a556-64de45f56d84" />
 
+# Credits
+
+- Game by [Jason Lee](https://github.com/justtjasonn) , [Aiden Lim](https://github.com/lima6-tech) , And [Sophie Chan](https://github.com/vanilla-slugcat)
+- Art by [Sophie Chan](https://github.com/vanilla-slugcat)
+- Made for [Hack Club Haven](https://haven.hackclub.com/) and [Hack CLub Harvest](https://itch.io/jam/harvest)
+- Made with Godot
