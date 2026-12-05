@@ -67,9 +67,7 @@ func _physics_process(delta: float) -> void:
 		state.DEAD:
 			apply_gravity(delta)
 		state.SLEEP:
-			if Global.WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
-				change_state(state.JUMP)
-				Audio.crossfade_to_music("game")
+			apply_gravity(delta)
 
 			apply_gravity(delta)
 		state.WIN:
@@ -234,3 +232,14 @@ func die() -> void:
 	Engine.time_scale = 0.5
 
 	timer.start()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if current_state != state.SLEEP:
+		return
+
+	if event.is_pressed() and not event.is_echo():
+		if event is InputEventKey or event is InputEventMouseButton or event is InputEventJoypadButton:
+			if event.is_action("pause"):
+				return
+			change_state(state.JUMP)
+			Audio.crossfade_to_music("game")

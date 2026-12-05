@@ -36,6 +36,8 @@ func _ready() -> void:
 	music_button.toggled.connect(_on_music_toggled)
 	sfx_button.toggled.connect(_on_sfx_toggled)
 	resume_button.pressed.connect(toggle_pause)
+	if  Input.is_action_pressed("pause"):
+		toggle_pause()
 
 	_setup_hover_darken(resume_button)
 	_setup_hover_darken(level_select_button)
@@ -131,3 +133,7 @@ func _on_medium_pressed() -> void:
 func _on_hard_pressed() -> void:
 	Global.set_difficulty(1)
 	settings_panel.visible = false
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("pause"):
+		toggle_pause()
