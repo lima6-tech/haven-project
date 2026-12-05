@@ -1,6 +1,6 @@
 extends Node
 
-const TOTAL_LEVELS = 10
+const TOTAL_LEVELS = 8
 
 enum ButtonState { LOCKED, CURRENT, COMPLETED, COMPLETED_ACORN }
 

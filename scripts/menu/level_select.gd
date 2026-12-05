@@ -10,9 +10,9 @@ func _ready() -> void:
 	await Fade.play("fade_in")
 
 func update_acorn_label() -> void:
-	label.text = str(Global.acorn_amount) + "/10"
+	label.text = str(Global.acorn_amount) + "/8"
 
-	if Global.acorn_amount >= 10:
+	if Global.acorn_amount >= 8:
 		acorn_button.disabled = false
 		if Global.congrats_shown == false:
 			Global.congrats_shown = true
@@ -21,6 +21,6 @@ func update_acorn_label() -> void:
 		acorn_button.disabled = true
 
 func _on_acorn_button_pressed() -> void:
-	if Global.acorn_amount >= 10:
+	if Global.acorn_amount >= 8:
 		print("acorn button")
 		pass

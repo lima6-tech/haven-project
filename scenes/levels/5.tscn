@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="1_klc73"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_ljm8n"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/globals/camera.tscn" id="3_klc73"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/enemies/unkillable.tscn" id="3_n313d"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="4_klc73"]
 [ext_resource type="PackedScene" uid="uid://bg444vsseweyw" path="res://scenes/game/flag.tscn" id="6_ljm8n"]
@@ -19,18 +20,9 @@ tile_map_data = PackedByteArray("AAAAAOr/AgANAAMAAAAAAOv/AgANAAMAAAAAAOz/AgANAAM
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("2_ljm8n")]
 position = Vector2(608, -2032)
 
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=554433058]
-zoom = Vector2(2, 2)
-limit_left = -5
+[node name="Camera2D" parent="Player" unique_id=1951382366 instance=ExtResource("3_klc73")]
 limit_top = -2400
 limit_right = 4300
-limit_bottom = 1
-position_smoothing_enabled = true
-position_smoothing_speed = 15.0
-drag_horizontal_enabled = true
-drag_vertical_enabled = true
-drag_top_margin = 0.6
-drag_bottom_margin = 0.15
 
 [node name="Level" type="Node2D" parent="." unique_id=2129397863]
 

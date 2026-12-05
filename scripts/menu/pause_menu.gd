@@ -107,6 +107,7 @@ func _on_home_pressed() -> void:
 	self.visible = false
 
 	get_tree().change_scene_to_file("res://scenes/menu/level_select.tscn")
+	print(Global.current_level)
 
 func _on_settingsbutton_pressed() -> void:
 	settings_panel.visible = !settings_panel.visible

@@ -25,7 +25,7 @@ position = Vector2(5376, -1920)
 position = Vector2(3008, -1664)
 marker_2d = NodePath("Marker2D2")
 end_dialogue = Array[String](["Orpheus: Good job on making past those purple triangle things!", "Daven: I wonder what they are.
-", "Orpheus: I think they're a kind of pointy flower.", "Daven: Why are they so sharp then?", "Orpheus: Maybe they smell better that way?"])
+", "Orpheus: I think they're a kind of pointy flower.", "Daven: Why are they so sharp then?", "Orpheus: Those are it's thorns."])
 
 [node name="Marker2D2" type="Marker2D" parent="Level/Flag" unique_id=1936618765]
 position = Vector2(264, 0)

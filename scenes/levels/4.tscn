@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c7du47m8v4tch" path="res://scenes/globals/tilemap.tscn" id="1_dfqj4"]
 [ext_resource type="PackedScene" uid="uid://baje80lg3quet" path="res://scenes/player.tscn" id="2_3fgno"]
+[ext_resource type="PackedScene" uid="uid://do60y1x8i2b" path="res://scenes/globals/camera.tscn" id="3_8xqld"]
 [ext_resource type="PackedScene" uid="uid://dyq34ko0iq8gm" path="res://scenes/enemies/killable.tscn" id="5_gpjcc"]
 [ext_resource type="PackedScene" uid="uid://bddqne408b2m2" path="res://scenes/game/acorn.tscn" id="5_gtuic"]
 [ext_resource type="PackedScene" uid="uid://0joi718sgc4h" path="res://scenes/enemies/unkillable.tscn" id="6_0u0gx"]
@@ -19,6 +20,10 @@ tile_map_data = PackedByteArray("AAAEAP7/AgANAAMAAAAEAP//AgANAAMAAAACAP7/AgANAAM
 
 [node name="Player" parent="." unique_id=295882371 instance=ExtResource("2_3fgno")]
 position = Vector2(472, -224)
+
+[node name="Camera2D2" parent="Player" unique_id=1951382366 instance=ExtResource("3_8xqld")]
+limit_top = -1600
+limit_right = 3400
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1967567192]
 scale = Vector2(2, 2)
