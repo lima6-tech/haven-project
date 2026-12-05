@@ -27,8 +27,10 @@ offset_right = 872.0
 offset_bottom = 112.0
 
 [node name="Text" type="Label" parent="Control" unique_id=883629367]
+custom_maximum_size = Vector2(854, 94)
 layout_mode = 0
-offset_right = 97.0
-offset_bottom = 39.0
+offset_right = 854.0
+offset_bottom = 94.0
 text = "Dialogue"
 label_settings = SubResource("LabelSettings_3n4vj")
+autowrap_mode = 2

@@ -50,6 +50,7 @@ position = Vector2(1504, -1344)
 
 [node name="Flag" parent="Level" unique_id=1901133592 instance=ExtResource("5_kt1qv")]
 position = Vector2(3080, -1728)
+end_dialogue = Array[String](["Daven: Those are some bouncy mushrooms!", "Orpheus: you know, they kinda look like the ones that appear in that game with the plumber..", "Daven: what do you mean?", "Orpheus: nevermind."])
 
 [node name="Coin" parent="Level" unique_id=1032078497 instance=ExtResource("8_wk5vn")]
 position = Vector2(200, -744)

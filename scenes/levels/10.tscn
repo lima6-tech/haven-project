@@ -62,7 +62,7 @@ position = Vector2(5024, -1152)
 [node name="Flag" parent="." unique_id=1901133592 node_paths=PackedStringArray("marker_2d") instance=ExtResource("8_l6gyq")]
 position = Vector2(8360, -1408)
 marker_2d = NodePath("Marker2D2")
-end_dialogue = Array[String](["Orpheus: Hi there Daven! Thanks for finding me. ", "Daven: What are you doing in the forest?", "Orpheus: You know, just chilling here."])
+end_dialogue = Array[String](["Orpheus: This is really the actual last level!!", "Orpheus: Once again thanks for playing and getting this far!! ", "Daven: I still have no idea who your talking to."])
 
 [node name="Marker2D2" type="Marker2D" parent="Flag" unique_id=1047318219]
 position = Vector2(-168, 0)
