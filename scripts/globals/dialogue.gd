@@ -53,8 +53,8 @@ func _on_line_finished() -> void:
 
 func _process(delta: float) -> void:
 	if dialogue_active == false: return
-	
-	if Global.WAKE_ACTIONS.any(func(action): return Input.is_action_just_pressed(action)):
+
+	if Input.is_action_just_pressed("dialogue"):
 		if typewriter.is_typing:
 			typewriter.skip_typing()
 		else:
