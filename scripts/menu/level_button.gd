@@ -11,10 +11,13 @@ extends TextureButton
 
 func _ready() -> void:
 	pressed.connect(_on_pressed)
+	mouse_entered.connect(_on_mouse_entered)
+	mouse_exited.connect(_on_mouse_exited)
 	update_visuals()
 
 func update_visuals() -> void:
 	var state := Global.get_button_state(level_index)
+	self_modulate = Color(1.0, 1.0, 1.0)
 
 	match state:
 		Global.ButtonState.LOCKED:
@@ -32,6 +35,13 @@ func update_visuals() -> void:
 		Global.ButtonState.COMPLETED_ACORN:
 			disabled = false
 			texture_normal = completed_acorn_texture
+
+func _on_mouse_entered() -> void:
+	if not disabled:
+		self_modulate = Color(0.75, 0.75, 0.75)
+
+func _on_mouse_exited() -> void:
+	self_modulate = Color(1.0, 1.0, 1.0)
 
 func _on_pressed() -> void:
 	await Fade.play("fade_out")

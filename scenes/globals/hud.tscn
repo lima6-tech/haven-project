@@ -109,3 +109,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Dialogue" parent="." unique_id=1311986247 instance=ExtResource("6_047uy")]
+
+[connection signal="mouse_entered" from="TextureButton" to="." method="_on_texture_button_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton" to="." method="_on_texture_button_mouse_exited"]

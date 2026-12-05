@@ -21,6 +21,7 @@ const UNPAUSED_MUSIC_DB := -9.0
 @onready var sfx_button: TextureButton = $sfx_mute
 @onready var resume_button: BaseButton = $Resume
 @onready var settings_panel: Panel = $settingspanel
+@onready var level_select_button: TextureButton = $level_select
 
 var _music_bus_idx: int
 var _sfx_bus_idx: int
@@ -36,11 +37,18 @@ func _ready() -> void:
 	sfx_button.toggled.connect(_on_sfx_toggled)
 	resume_button.pressed.connect(toggle_pause)
 
+	_setup_hover_darken(resume_button)
+	_setup_hover_darken(level_select_button)
+
 	var hud_pause_btn := get_tree().get_first_node_in_group("pause") as BaseButton
 	if hud_pause_btn:
 		hud_pause_btn.pressed.connect(toggle_pause)
 
 	_update_audio_ui()
+
+func _setup_hover_darken(btn: TextureButton) -> void:
+	btn.mouse_entered.connect(func(): btn.self_modulate = Color(0.75, 0.75, 0.75))
+	btn.mouse_exited.connect(func(): btn.self_modulate = Color(1.0, 1.0, 1.0))
 
 func toggle_pause() -> void:
 	var is_paused := not get_tree().paused

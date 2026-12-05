@@ -113,7 +113,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_group_ = true
 
-[node name="Home" type="TextureButton" parent="." unique_id=1751179111]
+[node name="level_select" type="TextureButton" parent="." unique_id=1751179111]
 offset_left = 16.0
 offset_top = 16.0
 offset_right = 482.0
@@ -123,11 +123,11 @@ texture_normal = ExtResource("7_ofnjo")
 metadata/_edit_group_ = true
 
 [node name="Label3" type="Label" parent="." unique_id=1164078297]
-offset_left = 96.0
-offset_top = 29.0
-offset_right = 162.0
-offset_bottom = 68.0
-text = "Home"
+offset_left = 68.0
+offset_top = 30.0
+offset_right = 197.0
+offset_bottom = 69.0
+text = "Level Select"
 label_settings = ExtResource("12_kwdbo")
 metadata/_edit_group_ = true
 
@@ -202,7 +202,7 @@ offset_bottom = 693.0
 text = "Gives you more chances if you get hit by enemies"
 label_settings = SubResource("LabelSettings_pxr7b")
 
-[connection signal="pressed" from="Home" to="." method="_on_home_pressed"]
+[connection signal="pressed" from="level_select" to="." method="_on_home_pressed"]
 [connection signal="pressed" from="settingsbutton" to="." method="_on_settingsbutton_pressed"]
 [connection signal="pressed" from="settingspanel/easy" to="." method="_on_easy_pressed"]
 [connection signal="pressed" from="settingspanel/medium" to="." method="_on_medium_pressed"]

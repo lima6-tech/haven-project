@@ -7,9 +7,12 @@ extends CanvasLayer
 	$Heart4,
 	$Heart5
 ]
+@onready var pause_button: TextureButton = $TextureButton
 
 func _ready() -> void:
 	self.visible = false
+	pause_button.mouse_entered.connect(_on_texture_button_mouse_entered)
+	pause_button.mouse_exited.connect(_on_texture_button_mouse_exited)
 	update_hearts()
 
 func update_hearts() -> void:
@@ -25,3 +28,12 @@ func update_hearts() -> void:
 
 func change_visible(is_visible: bool) -> void:
 	self.visible = is_visible
+	pause_button.self_modulate = Color(1.0, 1.0, 1.0)
+
+
+func _on_texture_button_mouse_entered() -> void:
+	pause_button.self_modulate = Color(0.75, 0.75, 0.75)
+
+
+func _on_texture_button_mouse_exited() -> void:
+	pause_button.self_modulate = Color(1.0, 1.0, 1.0)
