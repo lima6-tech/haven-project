@@ -52,10 +52,10 @@ size = Vector2(128, 128)
 script = ExtResource("1_32e5v")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1542347747]
-position = Vector2(11, -56)
+position = Vector2(11, -58)
 sprite_frames = SubResource("SpriteFrames_jkyk4")
 autoplay = "default"
-frame_progress = 0.91938835
+frame_progress = 0.15550013
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929225934]
 collision_layer = 8

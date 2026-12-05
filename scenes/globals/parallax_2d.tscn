@@ -9,7 +9,8 @@ layer = -1
 offset_left = 1.0
 offset_top = -1.0
 offset_right = 1281.0
-offset_bottom = 639.0
+offset_bottom = 706.0
+color = Color(0.61960787, 0.9411765, 0.8862745, 1)
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=966533505]
 scroll_scale = Vector2(1.1, 1.1)
